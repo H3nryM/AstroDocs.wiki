@@ -10,7 +10,7 @@
 
 ## How to find stuff
 For the **GitHub Wikis**, your two main tools to find docs are the `Documentation Directory` sidebar and the search tool above that under `Pages`. This is where all of the updated "intentional documentation" lives.
-> Intentional documentation means documentation created with the express purpose to teach, explain, or otherwise transfer information.
+> Intentional documentation is any document created with the purpose to teach.
 
 In the shared **Google Drive**, the top-level folder has a `Documentation` subfolder. That subfolder has mostly been relocated here. Additionally, you can comb through the rest of the Google Drive folders for "unintentional documentation" which includes things like videos of past robots, papers, etc.
 
@@ -24,13 +24,13 @@ In the shared **Google Drive**, the top-level folder has a `Documentation` subfo
   - This helps keep the pages organized and easy for others to find what they need, including FutureYou.
 - Similarly, add your new page to the corresponding header page.
   - Please take care to order them the same. Some of us have OCD.
-> **IMPORTANT NOTE: Please do not upload pictures or videos to GitHub Wiki if possible. Repositories have a limit of 5 GB.**
-Any red-colored links are broken, which either means the page does not exist (yet) or the page has changed names.
+> Note: any red-colored links are broken, which either means the page does not exist (yet) or the page has changed names.
+
 
 ### Adding Media (PLEASE READ THIS)
-You can quite easily add an image by uploading it to the GitHub repository, but this eats up valuable GitHub repository space.
+You can quite easily add an image by uploading it to the GitHub repository, but this eats up valuable GitHub repository space (5GB limit).
 
-Instead, please **link to media from Google Drive.**
+Instead, please **link to media from Google Drive.** There is an example for how to do this on the [[Markdown for Wikis]] page.
 
 
 ***
