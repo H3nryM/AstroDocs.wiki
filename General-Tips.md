@@ -2,7 +2,7 @@
 
 ***
 # Contents
-  - [Ctrl-Q](#ctrlq)
+  - [Ctrl-Q](#ctrl-q)
   - [Ctrl-Tab](#ctrltab)
   - [Midplanes](#midplanes)
   - [Don't use "fix"](#dontusefix)
