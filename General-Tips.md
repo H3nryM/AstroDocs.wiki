@@ -3,7 +3,7 @@
 ***
 # Contents
   - [Ctrl-Q](#ctrl-q)
-  - [Ctrl-Tab](#ctrltab)
+  - [Ctrl-Tab](#ctrl-tab)
   - [Midplanes](#midplanes)
   - [Don't use "fix"](#dontusefix)
   - [Mouse Gestures](#mousegestures)
@@ -17,22 +17,10 @@ Some common uses:
   - Unexpectedly broken mates
   - Models not updating when features or mates are changed. 
 
-  ##Ctrl-Tab
-For an example here is the 2022-2023 chassis before and after using these tricks.
+  ## Ctrl-Tab
+Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasing will switch to the last open model. Holding down Ctrl opens this window where you can hit Tab to cycle through all the open models or click the one you want. 
 
-Before: (6+ min open time)
-
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/7baf395f-5427-4c2b-b24f-3a332be8f607)
-
-After: (4 second open time)
-
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/113459b3-5981-4be7-883e-4975785e1a26)
-
-These images use the assembly visualization function in SOLIDWORKS and show the **relative** rebuild time **not the open time** as we will see there are easy ways to reduce open time. Rebuild time is the best indicator of how much a file will slow you down while working with it. 
-
-**note that the two visualizations are relative to themselves not each other. The longest rebuild time before is 173 seconds and after is 15 seconds**
-
-*Assembly visualization can be used to view lots of properties like mass*. 
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/8ad9021a-c54e-41a7-9cc8-5dcbea84bd5f)
 
   ## Lightweight Mode
 Lightweight mode is a very easy way to speed up loading big assemblies. Lightweight mode changes how SOLIDWORKS loads component parts and assemblies. Subassemblies loaded this way don't load their components and parts don't load their features. Taking components out of light weight mode for measuring, mating, or editing is as easy as clicking on them or opening their drop down in the feature tree.
