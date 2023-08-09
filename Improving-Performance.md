@@ -17,7 +17,7 @@ The two computer things that SOLIDWORKS uses the most are RAM and your graphics 
 I'm a MechE. I don't know how computers work. This could all be wildly inaccurate, but the following tips do work. 
 </details>
 
-  ##Example
+  ## Example
 For an example here is the 2022-2023 chassis before and after using these tricks.
 
 Before: (6+ min open time)
