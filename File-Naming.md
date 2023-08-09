@@ -1,4 +1,4 @@
-<h2 align="center">Objective: Explain the use of our file naming system and it's benefits.</h>
+<h2 align="center">Objective: Explain the use of our file naming system and its benefits.</h>
 
 ***
 # Contents
