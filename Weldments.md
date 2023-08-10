@@ -46,6 +46,6 @@ The Standard and Type can both be folders the profile is under (Standard>Type>Si
 
 </details>
 
-Use one sketch make the custom profile that you want use the equation manager to change the profiles dimensions in different [[configurations]]. Also assign a  **Assign the material the profile is made from** 
+Use one sketch make the custom profile that you want use the equation manager to change the profiles dimensions in different [[configurations]]. Also assign a file configuration property "Description" that is the same as the configuration name or size. **Assign the material the profile is made from** 
 
-With the sketch selected do file>save as and save the file as a "Lib Feat Part" .sldlfp file. 
+With the sketch selected do file>save as and save the file as a "Lib Feat Part" .sldlfp file. Save the file to the appropriate folder and the custom profile has been created. 
