@@ -5,8 +5,8 @@
   - [Ctrl-Q](#ctrl-q)
   - [Ctrl-Tab](#ctrl-tab)
   - [Midplanes](#midplanes)
-  - [Don't use "fix"](#dontusefix)
-  - [Mouse Gestures](#mousegestures)
+  - [Don't use "fix"](#dont-use-fix)
+  - [Mouse Gestures](#mouse-gestures)
   - [Keyboard Commands](#keyboard-commands)
 
   ## Ctrl-Q
