@@ -1,4 +1,4 @@
-<h2 align="center">Objective: Provide good SOLIDWORKS practices to make parts load faster.</h>
+<h2 align="center">Objective: Provide ways to make using SOLIDWORKS faster and easier.</h>
 
 ***
 # Contents
