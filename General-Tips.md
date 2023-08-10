@@ -22,46 +22,15 @@ Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasi
 
 ![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/8ad9021a-c54e-41a7-9cc8-5dcbea84bd5f)
 
-  ## Lightweight Mode
-Lightweight mode is a very easy way to speed up loading big assemblies. Lightweight mode changes how SOLIDWORKS loads component parts and assemblies. Subassemblies loaded this way don't load their components and parts don't load their features. Taking components out of light weight mode for measuring, mating, or editing is as easy as clicking on them or opening their drop down in the feature tree.
+  ## Midplanes
+Always use the "from midplane" option when making the first extrusion of a part. This automatically gives you a midplane which can make mating things in assemblies easier. If you center the first sketch around the origin you can start with up to 3 midplanes. 
 
-The best way to open things in lightweight mode is to change the large assembly settings. Set the lightweight cutoff based on your computer performance. For reference each subsystem will be about 100 components. 
-
-![CAD documentation images (4)](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/f69bf301-50f5-4357-88da-040519b6a966)
-
-You can also specify the mode in which you want to open an assembly in the open dialogue. 
-
-![CAD documentation images (5)](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/e20ca053-247f-46ab-a165-d9ebcff01dd5)
-
-  ## Mates
-
-Reducing the number of mates SOLIDWORKS has to solve in an assembly is a good way to improve performance. The two best ways to do this are [subassemblies](#subassemblies) and lock rotation. Using subassemblies reduces the number of mates SOLIDWORKS has to solve in the top level assembly. 
-
-Lock Rotation:
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/bb259771-3696-45af-9828-0064707a563c)
-
-When making a concentric mate you can check the "lock rotation" option. This locks the current rotation of the faces relative to each other. If the parts aren't currently in the correct orientation you can us a parallel mate to alight them then delete that mate and change the the concentric mate to lock rotation. 
-
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/542131ff-2888-47da-8518-065b7a76e93c)
-
-Locked rotation concentric mates show up with a filled in middle and rotation lock can be applied by right clicking
-
-**Don't remove mates at the expense of functionality or leave assemblies under defined. Under defined assemblies are worse for performance than adding more mates to fully define them.** (see [[Configurations]] for how to make movable and fully defined assemblies)
+  ## Don't use "fix"
+Never use the "fix" option to lock a part or assembly in place when making an assembly. Instead use coincident mates between the reference planes (front, right, top) of the component and the assembly. This ensures that all the standard view orientations are correct and makes it easier to import the assembly into other assemblies.
   
-  ### Parasolids
+  ### Mouse Gestures
 
-Parts with lots of features can be simplified by saving them as Parasolids then saving those Parasolids back to parts. This creates what I call a PARA file (*not a Parasolid the actual file type is still .prt*).
 
-Original: (179 second rebuild time)
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/3c8ff489-ec76-4c5c-a53e-dcc05bd0fb4c)
-
-PARA: (.13 second rebuild time)
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/a94d1277-40b4-4fc1-8c8a-4ab44a8ba338)
-
-As you can see this improves the RAM performance of the part although it does not improve the graphics performance as SOLIDWORKS still has to draw all the edges the same. In doing this you loose the ability to change the features that created the model. **Always keep the original model!** When doing this always use an index number (see [[File Naming]]) and include "PARA" in the description. The new PARA file is not linked to the original file so if you make changes to the original you need to repeat the process to update the PARA file. You can also make new features in the PARA file just like any part file. 
-
-Save as dialogue:
-![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/5fc9777d-f5ee-40c2-8a9d-97ec0e951ddd)
 
   ## Getting Files from Suppliers
 
