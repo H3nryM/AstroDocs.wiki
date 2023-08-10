@@ -52,6 +52,7 @@ Recommendations:
   - Put commands in places that are easy to remember based on the motion to select them (cutting motion to the right for "Cut Extrude" pulling a plane down toward you for "Normal to"
 
   ## Keyboard Commands
+
 You can bind keys on your keyboard to different commands to access them quicker. 
 
 Some suggestions
