@@ -39,7 +39,12 @@ Things to note:
 
 As we saw above profiles are sorted by "Standard" "Type" and "Size". When creating a custom profile the standard is file the template file is under. The Type is the name of the template file name. The Size is the configuration name. 
 
+<details>
+<summary>If this doesn't work for your situation</summary>
 
+The Standard and Type can both be folders the profile is under (Standard>Type>Size.sldlfp). **Don't be lazy and do this when you can do a configuration as that is the best practice.**
+
+</details>
 
 Using one sketch make the custom profile that you want. **Assign the material the profile is made from** 
 With the sketch selected do file>save as and save the file as a "Lib Feat Part" .sldlfp file. 
