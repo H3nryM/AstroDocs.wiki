@@ -42,9 +42,10 @@ As we saw above profiles are sorted by "Standard" "Type" and "Size". When creati
 <details>
 <summary>If this doesn't work for your situation</summary>
 
-The Standard and Type can both be folders the profile is under (Standard>Type>Size.sldlfp). **Don't be lazy and do this when you can do a configuration as that is the best practice.**
+The Standard and Type can both be folders the profile is under (Standard>Type>Size.sldlfp). **Don't be lazy and do this when you can do a configuration as this would make it hard to add similar profiles.**
 
 </details>
 
-Using one sketch make the custom profile that you want. **Assign the material the profile is made from** 
+Use one sketch make the custom profile that you want use the equation manager to change the profiles dimensions in different configurations ##configurations. **Assign the material the profile is made from** 
+
 With the sketch selected do file>save as and save the file as a "Lib Feat Part" .sldlfp file. 
