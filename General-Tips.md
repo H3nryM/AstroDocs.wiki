@@ -52,4 +52,14 @@ Recommendations:
   - Put commands in places that are easy to remember based on the motion to select them (cutting motion to the right for "Cut Extrude" pulling a plane down toward you for "Normal to"
 
   ## Keyboard Commands
+You can bind keys on your keyboard to different commands to access them quicker. 
 
+Some suggestions
+  - D for dimension
+  - L for line
+  - R for rectangle
+  - C for circle
+  - P for point
+  - M for midpoint line
+
+I use keyboard commands for sketches because I used to use AutoCAD which uses lots of keyboard shortcuts and is primarily used for 2D drafting. Bind you keyboard however you like although I highly recommend using d for dimension.
