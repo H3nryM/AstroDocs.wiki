@@ -15,6 +15,24 @@ Weldments are for designing frame made from tubes of a common cross section. Usi
 
   ## Sketch
 
+To make a weldment start with a sketch (or multiple sketches) that has lines for each member of the frame (you don't have to use all the lines of the sketch). The sketch can be 2D or 3D depending on the application. By default the members will be centered around the lines although this can be changed. 
+
   ## Creating Weldment
+
+Use the "Structural Member" command to start a weldment. 
+
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/e7cca8a9-aefc-4c4f-b5f2-3310ebd92f5e)
+
+The "Standard" "Type" and "Size" to select the type of profile you want. This example uses a custom profile, something we will typically use, which will be explained later. 
+
+Groups are used to apply settings like profile location and angle to members in that group.
+
+Things to note:
+  - The trip order is determined by default based on when the groups are made.
+  - Solid works automatically extends members to be flush to one another.
+  - Members in groups have to be either all connected or all disconnected.
+  - You can change the trim order by clicking on the nodes where members meet. Members with a higher trim order number get cut to make way for members with lower numbers. 
+
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/828443c6-c422-4112-a163-6148a026dad3)
 
   ## Custom Profiles
