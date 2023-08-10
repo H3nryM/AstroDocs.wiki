@@ -25,12 +25,18 @@ Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasi
   ## Midplanes
 Always use the "from midplane" option when making the first extrusion of a part. This automatically gives you a midplane which can make mating things in assemblies easier. If you center the first sketch around the origin you can start with up to 3 midplanes. 
 
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/be908ac6-4e70-42d9-bcbb-e4ee2371fdcf)
+
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/bd988b7b-8ce1-4138-8b54-5050d7b103d3)
+
   ## Don't use "fix"
 Never use the "fix" option to lock a part or assembly in place when making an assembly. Instead use coincident mates between the reference planes (front, right, top) of the component and the assembly. This ensures that all the standard view orientations are correct and makes it easier to import the assembly into other assemblies.
   
   ## Mouse Gestures
 
 Mouse gestures are a great way to speed up how you use SOLIDWORKS. The setup for mouse gestures is shown below. For each file type you set up a wheel with commands. When you are modeling hold down right click to bring up the wheel and drag you curser in a direction to select the command you want. As you get more familiar with you mouse gestures you can quickly select commands without looking at the wheel. This lets you focus on the model when using common commands rather than looking at the tool bar. 
+
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/0f542032-a9d7-4849-af36-8a1a7aec6147)
 
 Recommendations: 
   - Start using Mouse gestures ASAP. They take time to get used to. If you're just starting with SOLIDWORKS best to start the habit early. 
@@ -45,6 +51,5 @@ Recommendations:
   - Commands that are on multiple wheels should be in the same place
   - Put commands in places that are easy to remember based on the motion to select them (cutting motion to the right for "Cut Extrude" pulling a plane down toward you for "Normal to"
 
-
-  ## Getting Files from Suppliers
+  ## Keyboard Commands
 
