@@ -28,8 +28,22 @@ Always use the "from midplane" option when making the first extrusion of a part.
   ## Don't use "fix"
 Never use the "fix" option to lock a part or assembly in place when making an assembly. Instead use coincident mates between the reference planes (front, right, top) of the component and the assembly. This ensures that all the standard view orientations are correct and makes it easier to import the assembly into other assemblies.
   
-  ### Mouse Gestures
+  ## Mouse Gestures
 
+Mouse gestures are a great way to speed up how you use SOLIDWORKS. The setup for mouse gestures is shown below. For each file type you set up a wheel with commands. When you are modeling hold down right click to bring up the wheel and drag you curser in a direction to select the command you want. As you get more familiar with you mouse gestures you can quickly select commands without looking at the wheel. This lets you focus on the model when using common commands rather than looking at the tool bar. 
+
+Recommendations: 
+  - Start using Mouse gestures ASAP. They take time to get used to. If you're just starting with SOLIDWORKS best to start the habit early. 
+  - I recommend including the following commands 
+    - "Normal to"
+    - "Measure"
+    - "Extrude"
+    - "Extrude Cut"
+    - "Move"
+    - "Mate"
+  - You can have up to 12 commands on a wheel. I've stuck to 8 because with 12 they are hard to select.
+  - Commands that are on multiple wheels should be in the same place
+  - Put commands in places that are easy to remember based on the motion to select them (cutting motion to the right for "Cut Extrude" pulling a plane down toward you for "Normal to"
 
 
   ## Getting Files from Suppliers
