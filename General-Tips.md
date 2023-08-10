@@ -7,7 +7,7 @@
   - [Midplanes](#midplanes)
   - [Don't use "fix"](#dontusefix)
   - [Mouse Gestures](#mousegestures)
-  - [Keyboard Commands](#keyboardcommands)
+  - [Keyboard Commands](#keyboard-commands)
 
   ## Ctrl-Q
 Whenever a something looks wrong with a model hit Ctrl-Q. This is by default bound to "force rebuild" which means it will make SOLIDWORKS rethink the model. 
