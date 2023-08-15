@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To provide docs on systems engineering as it pertains to the NASA RMC.</h>
+<h2 align="center">Objective: To document systems engineering as it pertains to the NASA RMC.</h>
 
 ***
 ## Contents
