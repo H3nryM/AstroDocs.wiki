@@ -1,7 +1,7 @@
 <h2 align="center">Objective: To summarize the 2023-2024 NASA RMC guidebook</h>
 
 ***
-Content based on the 2024 guidebook draft released 8-11-23.
+Version Note: from the 2024 guidebook draft released 8-11-23.
 ### Contents
 - [Deliverables](#deliverables)
   - [Project Management Plan (PMP)](#project-management-plan-pmp)
@@ -14,6 +14,7 @@ Content based on the 2024 guidebook draft released 8-11-23.
     - [Additional Notes](#additional-notes)
   - [Presentation and Demonstration (PD)](#presentation-and-demonstration-pd)
     - [Safety Plan](#safety-plan)
+    - [Additional Notes](#additional-notes)
   - [Systems Engineering Paper (SEP)](#systems-engineering-paper-sep)
   - [Proof of Life Video (POL)](#proof-of-life-video-pol)
 - [Robot Requirements](#robot-requirements)
@@ -75,10 +76,15 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 - Submission is a slideshow as a PDF
   - **Judges pre-score the content of the slideshow**
 - Presentation lasts 20 minutes with a 5-minute Q&A
-- I think we could have both a video and live demo
-  - Live demo the robot functioning but have a video in the background showing it actually in the environment
+- I think we could have both a video and a live demo
+  - Demo the robot live functioning but have a video in the background showing it actually in the environment
 
 ## Systems Engineering Paper (SEP)
+
+- 25-page limit
+  - Appendices count towards this limit, but not cover page or table of contents
+- 1 or 2-column format
+- **Need external reviewers for each review (SRR, PDR, CDR)
 
 ## Proof of Life Video (POL)
 
