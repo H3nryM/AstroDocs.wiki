@@ -84,9 +84,16 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 - 25-page limit
   - Appendices count towards this limit, but not cover page or table of contents
 - 1 or 2-column format
-- **Need external reviewers for each review (SRR, PDR, CDR)
+- **Need external reviewers for each review (SRR, PDR, CDR)**
 
 ## Proof of Life Video (POL)
+
+- No points, but a required deliverable. Else, disqualification (DQ).
+- Proof of weight
+  - The video must show the robot meets the 80kg mass limit, certified by the faculty advisor in the video
+- Proof of dimensions
+  - The video must show the robot meets the dimensions, certified by the faculty advisor using a measuring tape in the video
+- Show one complete cycle or 15 minutes of continuous operations
 
 # Robot Requirements
 
