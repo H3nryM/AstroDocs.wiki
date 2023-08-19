@@ -23,6 +23,10 @@ Version Note: from the 2024 guidebook draft released 8-11-23.
 - [Competition Information](#competition-information)
   - [Arena Specs](#arena-specs)
   - [Scoring Need-To-Knows](#scoring-need-to-knows)
+    - [Berm Construction Points](#berm-construction-points)
+    - [Dust Points](#dust-points)
+    - [Mechanical Point Reductions](#mechanical-point-reductions)
+    - [Controls Point Reductions](#controls-point-reductions)
 
 
 # Deliverables
@@ -129,5 +133,46 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 # Competition Information
 
 ## Arena Specs
+- About 6.88m x 5.0m
+- Filled with BP-1, about 45cm deep
+  - Small rocks (~2cm in diameter) mixed in throughout
+  - Large rocks may be mixed in
+  - At least 3 boulders, 30-40cm diameter
+  - At least 2 craters, up to 40cm depth/diameter
+- Berm building area is 1.5m x 0.75m
+  - In some pictures it has a radius on the ends (looks like two semicircles on the ends of a rectangle, pill-shaped). Unsure if this is the shape of the zone.
 
 ## Scoring Need-To-Knows
+
+### Berm Construction Points
+Scored based on a **volumetric** scan of the berm building area only.
+- 1st: 25 points
+- 2nd: 20 points
+- 3rd: 15 points
+- Else: 10 points **max**
+  - 25000pts per m^3 of berm constructed up to 0.026m^3
+  - 1 pt per 0.013m^3 of berm constructed up to 0.026m^3
+  - 1000pts per m^3 of berm constructed after 0.026m^3
+^^^ In progress. Gotta get on a plane. They are super confusing about this/they might be contradicting themselves atm. Takeaway is build big berm ok?
+
+### Dust Points
+- 30pts max for dust tolerant design
+  - 10pts for drivetrain
+  - 10pts for active dust control (brushing, electrostatics, etc.)
+  - 10pts for custom sealing features (bellows, seals, etc.)
+  - Encouraged to point out dust tolerant features to judges during setup
+    - **This means tell them or they might miss it and give us less points**
+- 70pts max for dust-free operation
+  - 20pts for driving without creating dust
+  - 30pts for digging without creating dust
+  - 20pts for not dumping on your own bot
+
+### Mechanical Point Reductions
+- Lose 8pts per 1kg
+
+### Controls Point Reductions
+- Lose 1pt for every kb/sec of data used (bit not byte)
+- Lose 200pts per camera
+  - Again, this is one of those parts of the guidebook that isn't super clear. Pretty sure you lose 200 points outright for each camera streaming back to Mission Control.
+- Lose 1pt per Wh
+- 
