@@ -10,8 +10,10 @@ Content based on the 2024 guidebook draft released 8-11-23.
     - [Activity 1 Requirements](#activity-1-requirements)
     - [Activity 2 Requirements](#activity-2-requirements)
     - [NASA's Suggestions](#nasas-suggestions)
+    - [The Report](#the-report)
     - [Additional Notes](#additional-notes)
   - [Presentation and Demonstration (PD)](#presentation-and-demonstration-pd)
+    - [Safety Plan](#safety-plan)
   - [Systems Engineering Paper (SEP)](#systems-engineering-paper-sep)
   - [Proof of Life Video (POL)](#proof-of-life-video-pol)
 - [Robot Requirements](#robot-requirements)
@@ -49,6 +51,12 @@ Don't get mad at me, NASA chose the acronyms. I would've been consistent and cho
 ### Activity 2 Requirements
 - Must be hands-on with a direct connection to NASA and the Artemis missions
 
+### The Report
+- 5-page limit (cover page and appendix not included)
+- Include a table with the individual team members' time logged
+- Identifies lessons learned and plans for improvement
+- Identifies students' experience level prior to the activity
+
 ### Additional Notes
 - NASA suggests including pictures in the body of the report or in the appendix
 - NASA suggests including links to video clips
@@ -56,6 +64,19 @@ Don't get mad at me, NASA chose the acronyms. I would've been consistent and cho
   - Not sure if they'll be useful, but worth a look if stuck or confused.
 
 ## Presentation and Demonstration (PD)
+Make a slide presentation to NASA and industry judges and (preferably) a live demo (a video is an acceptable alternative).
+
+### Safety Plan
+The most important part of the PD is the safety plan. 
+
+Without one, we are ineligible to demonstrate. With a poor one, we will be docked points. And obviously, safety is important, or something.
+
+### Additional Notes
+- Submission is a slideshow as a PDF
+  - **Judges pre-score the content of the slideshow**
+- Presentation lasts 20 minutes with a 5-minute Q&A
+- I think we could have both a video and live demo
+  - Live demo the robot functioning but have a video in the background showing it actually in the environment
 
 ## Systems Engineering Paper (SEP)
 
