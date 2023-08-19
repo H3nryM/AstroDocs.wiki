@@ -82,6 +82,7 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 - Presentation lasts 20 minutes with a 5-minute Q&A
 - I think we could have both a video and a live demo
   - Demo the robot live functioning but have a video in the background showing it actually in the environment
+- Identify reuse of structure and systems
 
 ## Systems Engineering Paper (SEP)
 
@@ -89,6 +90,7 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
   - Appendices count towards this limit, but not cover page or table of contents
 - 1 or 2-column format
 - **Need external reviewers for each review (SRR, PDR, CDR)**
+- Identify reuse of structure and systems
 
 ## Proof of Life Video (POL)
 
@@ -176,3 +178,14 @@ Scored based on a **volumetric** scan of the berm building area only.
   - Again, this is one of those parts of the guidebook that isn't super clear. Pretty sure you lose 200 points outright for each camera streaming back to Mission Control.
 - Lose 1pt per Wh
 - 
+
+## Attending Competition Need To Knows
+
+- Radios will be provided by NASA for communication between mission control and arena team **during setup only**
+- I *think* that NASA provides an overhead camera of the arena for mission control
+- Arena team members wear "bunny suits" to place the robot in the arena
+- **One 30-minute attempt**
+  - Although there are some parts that say 15 minutes, I think those are just an artifact from last year. I mean the guidebook's file name is still 2023 v3 so it's obviously a rush job.
+- "Assume you cannot drive over obstacles"
+  - I don't know if this means we are not allowed to, or if they expect it will be difficult
+- Arena team members cannot point out obstacles to mission control
