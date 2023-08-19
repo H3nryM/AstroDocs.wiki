@@ -13,7 +13,7 @@
 
 ### [[Competition]]
 - [[What Is The Competition?]]
-- [[Rule Summary]]
+- [[Guidebook Summary]]
 - [[Logistics]]
 
 ### [[Ware Lab]]
