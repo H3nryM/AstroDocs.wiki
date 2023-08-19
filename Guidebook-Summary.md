@@ -91,6 +91,8 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 - No points, but a required deliverable. Else, disqualification (DQ).
 - Proof of weight
   - The video must show the robot meets the 80kg mass limit, certified by the faculty advisor in the video
+  - Include navigation targets
+    - This would include the posts that stick into the ground to navigate to the berm building area
 - Proof of dimensions
   - The video must show the robot meets the dimensions, certified by the faculty advisor using a measuring tape in the video
 - Show one complete cycle or 15 minutes of continuous operations
@@ -98,8 +100,31 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 # Robot Requirements
 
 ## Mechanical Need-To-Knows
+- Dimensions within 1.0m x 0.75m x 0.75m bounding box
+  - May expand but may not exceed 1.5m height
+    - Though the robot may expand, note the stipulation of no "far-reaching" mechanisms
+- Weight under 80kg
+  - Less mass --> more points. Minimize mass.
+- Hoist point around the bot's center of gravity
+  - Allows the robot to be lifted by an overhead crane to be placed into the arena
+- At least 4 lifting points for human hands and clearly marked
+  - 1 person required per 20kg
+- Reference point arrow to the front of the robot for orientation at competition
+- Kill switch at least 40mm in diameter, red, easily accessible, and commercial-off-the-shelf (COTS)
 
 ## Controls Need-To-Knows
+- No using the boundary (walls). This means
+  - No touch sensors
+  - No using the wall with CV
+- Kill switch at least 40mm in diameter, red, easily accessible, and commercial-off-the-shelf (COTS)
+  - May have a small battery that only powers the microcontroller(s) ONLY that bypasses the kill switch
+- Log energy consumed during each attempt (Wattmeter)
+- Teams can tape targets (i.e. April tags) to the designated frame area for navigation only
+  - 90cm maximum width, 4kg mass limit, length limited by the frame area
+  - Included in the mass limit and must be in the POL video during weighing
+  - May send a signal, light beam, or use an unmodified laser-based detection system (Class I or Class II—less than 5mW)
+- May use an IMU, but disable the compass feature
+- No GPS
 
 # Competition Information
 
