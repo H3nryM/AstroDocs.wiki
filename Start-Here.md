@@ -9,6 +9,10 @@
 
   ## Required!
 
+**The following sections are required reading before you start using CAD for the team!** The sections are short and necessary for the team to collaborate effectively.
+
+  - 
+
   ## Help!
 
   ## Disclaimer
