@@ -40,3 +40,5 @@ The following need to be linked to ~Astrobotics/Customize/TEMPLATES
 For the above you don't need to remove the existing folder links
 
 You need to remove existing link for "Weldment Profiles" and replace it with ~Astrobotics/Customize/weldment profiles
+
+Once you have finished linking the files you need to save your SOLIDWORKS settings by going to save/restore settings. Save the file under a new name and preferably outside the ~Astrobotics folder where you can find it easily.
