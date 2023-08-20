@@ -13,7 +13,8 @@
 
   - [[File Naming]]
   - [[File Properties]]
-  - [[
+  - [[Setup]]
+  - [[Improving Performance]]
 
   ## Help!
 
