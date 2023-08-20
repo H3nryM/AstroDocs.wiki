@@ -29,7 +29,14 @@ Once you have the the settings you want loaded you need to change the file locat
 
 Use the "Show folders for:" to select the type of template the linked folder is for and use "add..." to choose the relevant folder. 
 
+The following need to be linked to ~Astrobotics/Customize/TEMPLATES
   - Document Templates
   - BOM Templates
   - Custom Property Files
-  - 
+  - Sheet Formats
+  - Title Block Table Template
+  - Weldment Cut List Templates
+
+For the above you don't need to remove the existing folder links
+
+You need to remove existing link for "Weldment Profiles" and replace it with ~Astrobotics/Customize/weldment profiles
