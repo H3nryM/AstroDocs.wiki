@@ -5,6 +5,8 @@ Version Note: from the 2024 guidebook draft released 8-11-23.
 ### Contents
 - [Deliverables](#deliverables)
   - [Project Management Plan (PMP)](#project-management-plan-pmp)
+    - [Format](#format)
+    - [Tips](#tips)
   - [STEM Engagement Report (STEM)](#stem-engagement-report-stem)
     - [Activity Requirements](#activity-requirements)
     - [Activity 1 Requirements](#activity-1-requirements)
@@ -27,11 +29,28 @@ Version Note: from the 2024 guidebook draft released 8-11-23.
     - [Dust Points](#dust-points)
     - [Mechanical Point Reductions](#mechanical-point-reductions)
     - [Controls Point Reductions](#controls-point-reductions)
+  - [Attending Competition Neet-To-Knows](#attending-competition-need-to-knows)
 
 
 # Deliverables
 
 ## Project Management Plan (PMP)
+
+### Format
+- The Project Management Plan is due **9/22/23**.
+- Submitted as 1 PDF
+- A 5-page maximum, not including the cover page
+- "[O]rganized clearly so that each required rubric element is easy to find"
+  - This means "do not be fancy." Straightforward addressing the rubric gets points.
+- Minumum font size 12
+
+### Tips
+- Ensure Gantt chart and tables are readable
+  - If any graphic has smaller than 9-point font (as viewed in the submission pdf), they cannot and will not read it.
+  - If any rubric elements are unreadable, OK to discuss them in the main body.
+- Ensure all three major reviews show up on your schedule (SRR, PDR, CDR)
+- Document your decisions and reasoning as you make them!
+- Set up reviews for your budget to account for changes that will need to be made
 
 ## STEM Engagement Report (STEM)
 Don't get mad at me, NASA chose the acronyms. I would've been consistent and chosen "SER" for this since that's how PMP, PD, SEP, and POL (literally all the others) are. But this is what they chose, so this is what we use.
@@ -129,8 +148,11 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
   - 90cm maximum width, 4kg mass limit, length limited by the frame area
   - Included in the mass limit and must be in the POL video during weighing
   - May send a signal, light beam, or use an unmodified laser-based detection system (Class I or Class II—less than 5mW)
+  - "may be attached to any of the 4 corners of the berm box, which will be marked on the regolith by chalk. they may be mounted on rods pushed into the regolith for anchoring."
 - May use an IMU, but disable the compass feature
 - No GPS
+- May not "use any aspect of the arena (wall, floor, etc.)"
+  - I do not know what they mean we cannot use the floor, lol
 
 # Competition Information
 
@@ -179,8 +201,24 @@ Scored based on a **volumetric** scan of the berm building area only.
 - Lose 1pt per Wh
 - 
 
-## Attending Competition Need To Knows
+## Attending Competition Need-To-Knows
 
+- **ANY ALCOHOL OR DRUGS AT COMPETITION DISQUALIFIES THE TEAM**
+- **ANY WEAPONS (i.e. pocketknives) DISQUALIFIES THE TEAM**
+- Everyone must wear
+  - Safety glasses (the team brings them)
+  - N95s as a COVID precaution
+    - This may be an outdated rule that gets updated, but who knows? We have like 20 N95s on top of the shelf with the red/blue bins
+    - Team members must be clean shaven (for the masks)
+  - Respirator masks (exact type suggested by NASA in guidebook) for arena team members only
+  - Long pants
+  - Closed-toe, preferably leather, shoes
+  - Hearing protection, if applicable
+- Long hair must be tied back
+- Responsible for our own good lighting for the pit
+- Responsible to bring a first-aid kit
+- Probably smart to bring extension cords and power strips, though NASA claims to provide power strips
+- Advised to protect the robot from the elements, bring covering
 - Radios will be provided by NASA for communication between mission control and arena team **during setup only**
 - I *think* that NASA provides an overhead camera of the arena for mission control
 - Arena team members wear "bunny suits" to place the robot in the arena
@@ -189,3 +227,6 @@ Scored based on a **volumetric** scan of the berm building area only.
 - "Assume you cannot drive over obstacles"
   - I don't know if this means we are not allowed to, or if they expect it will be difficult
 - Arena team members cannot point out obstacles to mission control
+- "The NASA Prototype Development Laboratory’s (PDL) Bot Shop is a “mobile machine shop” with grinding, sanding, mini-mill and mini-lathe, band saw, drill press and hand tools. There is no welding capability."
+  - Only NASA machinists can use the equipment
+
