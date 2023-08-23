@@ -37,3 +37,4 @@
 - [[Video Series Summary]]
 
 ### [[Admin]]
+- [[Private Resource Directory]]
