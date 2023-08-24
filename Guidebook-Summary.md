@@ -65,9 +65,9 @@ Don't get mad at me, NASA chose the acronyms. I would've been consistent and cho
   - Activity 1: may choose to use a quiz before/after
   - Activity 2: may choose to show examples of their work
 - Use the 5e model of instruction
-  - NASA does not explain what this is. According to Google, the 5 E's are: Engage, Explore, Explain, Elaborate, and Evaluate
+  - The 5 E's are: Engage, Explore, Explain, Elaborate, and Evaluate. More info shown [here](https://www.nasa.gov/sites/default/files/atoms/files/the_5e_instructional_model.pdf).
 - Show statistics on the participants
-  - Not sure what this means. The full excerpt is: "The report must show statistics on the participants." As a line item in the rubric.
+  - Nasa wants data on the age, gender, race, etc. of students so they can evaluate how many minorities they reached through this program. These questions should be in a Google form at the beginning or end of the presentation/event.
 
 ### Activity 1 Requirements
 - Must teach students about NASA and how they can get involved at their current age.
