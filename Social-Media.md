@@ -1,5 +1,4 @@
-Social Media Links: 
-[Website](https://www.vtastrobotics.com/),
+[Website](https://www.vtastrobotics.com/), 
 [Instagram](https://www.instagram.com/vtastrobotics/ ),
 [Twitter (X)](https://twitter.com/VTAstrobotics ),
 [Facebook](https://www.facebook.com/profile.php?id=100086561705762),
