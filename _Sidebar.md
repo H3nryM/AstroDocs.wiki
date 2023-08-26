@@ -40,3 +40,5 @@
 - [[Private Resource Directory]]
 
 ### [[Marketing]]
+- [[Social Media]]
+- [[Useful Marketing Tools]]
