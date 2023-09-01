@@ -3,3 +3,4 @@ Welcome to the Marketing Section! Here are links to our social media pages as we
 ## Pages
 - [[Social Media]]
 - [[Useful Marketing Tools]]
+- [[Recruiting Guide]]
