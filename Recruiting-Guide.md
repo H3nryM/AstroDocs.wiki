@@ -1,0 +1,2 @@
+- Summer: Recruiting Posts, Book rooms for Interest Meetings, Finalize returning numbers.
+- Fall: Two Interest meetings, one following O-Show and one following Gobbler Fest
