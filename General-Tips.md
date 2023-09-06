@@ -8,6 +8,7 @@
   - [Don't use "fix"](#dont-use-fix)
   - [Mouse Gestures](#mouse-gestures)
   - [Keyboard Commands](#keyboard-commands)
+  - [Width Mate](#width-mate)
 
   ## Ctrl-Q
 Whenever a something looks wrong with a model hit Ctrl-Q. This is by default bound to "force rebuild" which means it will make SOLIDWORKS rethink the model. 
@@ -64,3 +65,11 @@ Some suggestions
   - M for midpoint line
 
 I use keyboard commands for sketches because I used to use AutoCAD which uses lots of keyboard shortcuts and is primarily used for 2D drafting. Bind you keyboard however you like although I highly recommend using d for dimension.
+
+  ## Width Mate
+
+Use the width mate when centering two parts with respect to each other. 
+
+![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/d0501d34-5984-4aec-a9b2-f677178e4a78)
+
+Here the belt is centered within the pulley by selecting the two side faces of the pully in the first (or second) selection field, and the two side faces of the belt in the second (or first) selection field. The width mate essentially makes a midplane in each part between the two selected faces then mates the two midplanes together. Very handy!
