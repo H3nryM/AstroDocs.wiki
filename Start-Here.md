@@ -31,3 +31,7 @@ Put a message in #general-mechteam or reach out directly.
  :P Lasciate ogne speranza, voi
 
   ## Feedback
+
+If there are issues with the wiki (typos, something isn't clear, suggested additions) please let someone know. The hope is that the wikis will be a useful resource for current and future team members and feedback is the most important thing to making that happen. 
+
+If you have feedback please also fill out [this](https://forms.gle/sZ2o4nJ61MSprLWa7) short form so the feedback is organized. The form is anonymous (if you don't input your name) if you prefer. 
