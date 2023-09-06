@@ -27,7 +27,7 @@ Good people to contact:
 
 Put a message in #general-mechteam or reach out directly. 
 
-[SOLIDWORKS documentation](https://help.solidworks.com/)
+[SOLIDWORKS documentation](#https://help.solidworks.com/)
 
   ## Disclaimer
 
