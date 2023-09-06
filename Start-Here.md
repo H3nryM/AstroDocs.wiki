@@ -10,7 +10,6 @@
   ## Required!
 
 **The following sections are required reading before you start using CAD for the team!** The sections are short and necessary for the team to collaborate effectively.
-
   - [[File Naming]]
   - [[File Properties]]
   - [[Setup]]
@@ -27,6 +26,8 @@ Good people to contact:
   - Anthony Del Coro (Drive/Chassis Lead)
 
 Put a message in #general-mechteam or reach out directly. 
+
+[SOLIDWORKS documentation](https://help.solidworks.com/)
 
   ## Disclaimer
 
