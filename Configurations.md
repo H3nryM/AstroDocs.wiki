@@ -12,6 +12,8 @@
 
   ## Basics
 
+Configurations are a great way for visualizing potential changes to a model without making a copy or permanently changing the model. See
+
   ## Motion
 
   ## Changing Dimensions
