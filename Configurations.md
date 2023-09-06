@@ -24,6 +24,13 @@ Configurations are a great way for visualizing potential changes to a model with
 
   ## Motion
 
+Motion can be achieved with assemblies or multibody parts using configurations. Both are better than the usual method using flexible assemblies. Flexible assemblies are terrible for [performance](##improving-performance) and behave unpredictably.
+
+Assemblies:
+Simply constrain the components in one position using mates in one configuration. In another configuration suppress those mates and reposition the components using different mates in another configuration. 
+
+Multibody parts. 
+
   ## Changing Dimensions
 
   ## Assemblies
