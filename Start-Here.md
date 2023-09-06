@@ -30,6 +30,4 @@ Put a message in #general-mechteam or reach out directly.
 [SOLIDWORKS documentation](https://help.solidworks.com/2024/English/SolidWorks/sldworks/r_welcome_sw_online_help.htm)
  :P Lasciate ogne speranza, voi
 
-  ## Disclaimer
-
   ## Feedback
