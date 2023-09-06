@@ -18,6 +18,16 @@
 
   ## Help!
 
+You are of course welcome to try to figure things out yourself, but be warned that SOLIDWORKS' documentation is terrible. **Your best bet is to reach out to someone for help** instead of getting frustrated by SOLIDWORKS documentation. 
+
+Good people to contact:
+  - Jack Leland (Hi I wrote the CAD wikis)
+  - Thomas Geattino (Manufacturing and Systems Lead)
+  - Henry Mazaika (Team Lead)
+  - Anthony Del Coro (Drive/Chassis Lead)
+
+Put a message in #general-mechteam or reach out directly. 
+
   ## Disclaimer
 
   ## Feedback
