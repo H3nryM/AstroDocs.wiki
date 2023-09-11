@@ -4,6 +4,7 @@
 # Contents
   - [Ctrl-Q](#ctrl-q)
   - [Ctrl-Tab](#ctrl-tab)
+  - [Shift-C](#shift-c)
   - [Midplanes](#midplanes)
   - [Don't use "fix"](#dont-use-fix)
   - [Mouse Gestures](#mouse-gestures)
@@ -22,6 +23,10 @@ Some common uses:
 Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasing will switch to the last open model. Holding down Ctrl opens this window where you can hit Tab to cycle through all the open models or click the one you want. 
 
 ![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/8ad9021a-c54e-41a7-9cc8-5dcbea84bd5f)
+
+  ## Shift-C
+
+This command collapses all the items in the feature tree. Great when working with assemblies and you have to start scrolling in the feature tree.
 
   ## Midplanes
 Always use the "from midplane" option when making the first extrusion of a part. This automatically gives you a midplane which can make mating things in assemblies easier. If you center the first sketch around the origin you can start with up to 3 midplanes. 
