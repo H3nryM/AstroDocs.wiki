@@ -15,9 +15,9 @@
 
   ## Template Files
 
-Download the "~Astrobotics" File from the shared drive and move it to your "Documents" folder. 
+Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
 
-https://drive.google.com/drive/folders/1E0RtIVn3rhWKk7ONidSTAviJHxnrk0SF?usp=drive_link 
+https://drive.google.com/drive/folders/1wl4Kmy80IVg5p3FUv05hu4SU2rb3FXdQ?usp=drive_link
 
 At this point if you want to load existing SOLIDWORKS settings you can go to save/restore settings and select the settings you want to use. My settings are under ~Astrobotics\Customize\Jack082023.sldreg if you want to use those. Or you can continue with the default/current settings. 
 
@@ -29,7 +29,7 @@ Once you have the the settings you want loaded you need to change the file locat
 
 Use the "Show folders for:" to select the type of template the linked folder is for and use "add..." to choose the relevant folder. 
 
-The following need to be linked to ~Astrobotics/Customize/TEMPLATES
+The following need to be linked to Customize/TEMPLATES
   - Document Templates
   - BOM Templates
   - Custom Property Files
@@ -39,6 +39,6 @@ The following need to be linked to ~Astrobotics/Customize/TEMPLATES
 
 For the above you don't need to remove the existing folder links
 
-You need to remove existing link for "Weldment Profiles" and replace it with ~Astrobotics/Customize/weldment profiles
+You need to remove existing link for "Weldment Profiles" and replace it with Customize/weldment profiles
 
-Once you have finished linking the files you need to save your SOLIDWORKS settings by going to save/restore settings. Save the file under a new name and preferably outside the ~Astrobotics folder where you can find it easily.
+Once you have finished linking the files you need to save your SOLIDWORKS settings by going to save/restore settings. Save the file under a new name and preferably outside the "Customize" folder where you can find it easily.
