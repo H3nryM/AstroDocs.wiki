@@ -125,7 +125,7 @@ Without one, we are ineligible to demonstrate. With a poor one, we will be docke
 # Robot Requirements
 
 ## Mechanical Need-To-Knows
-- Dimensions within 1.0m x 0.75m x 0.75m bounding box
+- Dimensions within 1.5m x 0.75m x 0.75m bounding box
   - May expand but may not exceed 1.5m height
     - Though the robot may expand, note the stipulation of no "far-reaching" mechanisms
 - Weight under 80kg
