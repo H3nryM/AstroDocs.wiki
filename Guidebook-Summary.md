@@ -1,7 +1,7 @@
 <h2 align="center">Objective: To summarize the 2023-2024 NASA RMC guidebook</h>
 
 ***
-Version Note: from the 2024 guidebook draft released 8-11-23.
+Version Note: from the 2024 guidebook draft released 8-11-23. **This means this document is currently outdated! Please help update it :)**
 ### Contents
 - [Deliverables](#deliverables)
   - [Project Management Plan (PMP)](#project-management-plan-pmp)
