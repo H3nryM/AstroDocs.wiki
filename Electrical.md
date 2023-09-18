@@ -1,4 +1,4 @@
-<h2 align="center">Objective: Collect documentation, resources, tips, and tricks for the electrical subteam.</h>
+<h2 align="center">Objective: To collect documentation, resources, and guides for electrical work.</h2>
 
 ***
 ## Contents
