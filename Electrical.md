@@ -2,4 +2,4 @@
 
 ***
 ## Contents
-- [[Template Page]]
+- [[Battery Guide]]
