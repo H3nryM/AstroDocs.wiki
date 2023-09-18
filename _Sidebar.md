@@ -32,6 +32,9 @@
 - [[Configurations]]
 - [[Drawings]]
 
+### [[Electrical]]
+- [[Battery Guide]]
+
 ### [[Systems Engineering]]
 - [[Overview]]
 - [[Video Series Summary]]
