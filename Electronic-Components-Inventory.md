@@ -1,9 +1,8 @@
 <h2 align="center">This page lists the electronic components available in the lab.</h>
 
 ***
-### Contents
 <html><body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Part number/label | Description | Specifications | Notes | Link
 -- | -- | -- | -- | --
