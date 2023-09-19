@@ -1,9 +1,6 @@
 <h2 align="center">This page lists the electronic components available in the lab.</h>
 
 ***
-<html><body>
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 Part number/label | Description | Specifications | Notes | Link
 -- | -- | -- | -- | --
 4988ET | Stepper motor driver | 8V - 35V | On Board | https://www.pololu.com/product/1182
@@ -22,7 +19,7 @@ DRV11873 | BLDC Controller | 12V, 2A | On Board | https://www.ti.com/product/DRV
 E336755 | LCD Backpack | 14 I/O Pins; I2C / SPI | On Board | https://www.adafruit.com/product/292
 MCP2515 | CAN Controller | SPI Interface | 18-pin, through-hole | https://www.microchip.com/en-us/product/MCP2515
 MCP2515 | CAN Controller | SPI Interface | 18-pin, surface mount | https://www.microchip.com/en-us/product/MCP2515
-MCP2551E | CAN Transceiver | 12V and 24V systems | 8-pin, surface mount"Not recommended for new designs" | https://www.microchip.com/en-us/product/MCP2551
+MCP2551E | CAN Transceiver | 12V and 24V systems | 8-pin, surface mount; "Not recommended for new designs" | https://www.microchip.com/en-us/product/MCP2551
 LM339N | Comparator | 4 channels | 14-pin, through-hole | https://www.ti.com/product/LM339-N
 CD4029BE | Counter | 4-bit; Binary or Decade | 16-pin, through-hole | https://www.digikey.com/en/products/detail/texas-instruments/CD4029BE/67275
 MCO-1510A | Crystal Oscillator | 1.0MHz to 100.0MHz | 4-pin, through-hole | https://www.opel.ece.vt.edu/reference/DataSheets/MCO-1510A-szgreat.pdf
@@ -39,7 +36,7 @@ PCA9685 | LED Controller | 16-channel, 12-bit; PWM, I2C | 28-pin, surface mount 
 CD4011BE | Logic Gate | NAND; 4 channels | 14-pin, through-hole | https://www.digikey.com/en/products/detail/texas-instruments/CD4011BE/67241
 CD4049UBE | Logic Gate | Inverter; 7 channels | 16-pin, through-hole | https://www.digikey.com/en/products/detail/texas-instruments/CD4049UBE/67301
 CD4070BE | Logic Gate | XOR; 4 channels | 14-pin, through-hole | https://www.digikey.com/en/products/detail/texas-instruments/CD4070BE/525938
-DV74HC00AN | Logic Gate | NAND; 4 channels | 14-pin, through-holeObsolete part | https://www.mouser.com/ProductDetail/Texas-Instruments/SN74HC00AN?qs=6ZVwTuetbD7YqMbSpl34ug%3D%3D
+DV74HC00AN | Logic Gate | NAND; 4 channels | 14-pin, through-hole; Obsolete part | https://www.mouser.com/ProductDetail/Texas-Instruments/SN74HC00AN?qs=6ZVwTuetbD7YqMbSpl34ug%3D%3D
 HD74LS00P | Logic Gate | NAND; 4 channels | 14-pin, through-hole | https://www.allaboutcircuits.com/electronic-components/datasheet/HD74LS00P--Hitachi/
 MC14001BCP | Logic Gate | NOR; 4 channels | 14-pin, through-hole | https://www.mouser.com/ProductDetail/onsemi/MC14001BCP?qs=k%252B8dvkBktS0Fk3%2FW1IvQww%3D%3D
 MC74HC00AN | Logic Gate | NAND; 4 channels | 14-pin, through-hole | https://www.onsemi.com/pdf/datasheet/mc74hc00a-d.pdf
@@ -49,8 +46,8 @@ ATMEGA328P-PU | Microcontroller | AVR; 8-bit | 28-pin, through-hole | https://ww
 ATTINY85 | Microcontroller | AVR; 8-bit | 8-pin, through-hole | https://www.microchip.com/en-us/product/ATtiny85
 JRC386D | Op Amp |   | 8-pin, through-hole | https://www.jotrin.com/product/parts/JRC386D
 LF356N | Op Amp | 5-MHz, 36V | 8-pin, through-hole | https://www.ti.com/product/LF356
-LM324N | Op Amp | 1.2-MHz, 30V | 14-pin, through-holeQuad Op Amp | https://www.ti.com/product/LM324-N
-TLC272 | Op Amp | 1.1-MHz, 16-V, 80-mA | 8-pin, through-holeQty: 1 | https://www.ti.com/product/TLC272
+LM324N | Op Amp | 1.2-MHz, 30V | 14-pin, through-hole; Quad Op Amp | https://www.ti.com/product/LM324-N
+TLC272 | Op Amp | 1.1-MHz, 16-V, 80-mA | 8-pin, through-hole; Qty: 1 | https://www.ti.com/product/TLC272
 UA741CN | Op Amp |   | 8-pin, through-hole | https://www.mouser.com/ProductDetail/STMicroelectronics/UA741CN?qs=wnz1wyZ0ZnWrt9WAQ171Aw%3D%3D
 UA741CP | Op Amp |   | 8-pin, through-hole | https://www.digikey.com/en/products/detail/texas-instruments/UA741CP/382197
 MCP6031E | Op Amp | High precision | 8-pin, surface mount | https://www.microchip.com/en-us/product/MCP6031
@@ -62,8 +59,5 @@ SN74HC595 | Shift Register | 8-bit | 16-pin, through-hole | https://www.ti.com/p
 NE555P | Timer | 100kHz | 8-pin, through-hole | https://www.digikey.com/en/products/detail/texas-instruments/NE555P/277057
 TLC555CP | Timer | 2.1-MHz, 250-uA | 8-pin, through-hole | https://www.ti.com/product/TLC555
 FT231XS | USB to UART interface |   | 20-pin, surface mount | https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT231X.pdf
-MAX1044 | Voltage Converter | 1.5V - 10V Supply Voltage | 8-pin, through-hole"Invert, Double, Divide, or Multiply Input Voltages" | https://www.analog.com/en/products/max1044.html#product-overview
+MAX1044 | Voltage Converter | 1.5V - 10V Supply Voltage | 8-pin, through-hole; "Invert, Double, Divide, or Multiply Input Voltages" | https://www.analog.com/en/products/max1044.html#product-overview
 YE08 | Voltage-Level Translator | 8-bit; Bidirectional | 20-pin, surface mount | https://cdn-shop.adafruit.com/datasheets/txb0108.pdf
-<!--EndFragment-->
-</body>
-</html>
