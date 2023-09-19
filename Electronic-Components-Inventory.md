@@ -1,4 +1,4 @@
-<h2 align="center">This page lists the electronic components available in the lab.</h>
+<h2 align="center">Objective: To list the electronic components available in the lab.</h>
 
 ***
 Part number/label | Description | Specifications | Notes | Link
