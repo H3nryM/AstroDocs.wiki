@@ -34,6 +34,7 @@
 
 ### [[Electrical]]
 - [[Battery Guide]]
+- [[Electronic Components Inventory]]
 
 ### [[Systems Engineering]]
 - [[Overview]]
