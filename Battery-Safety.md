@@ -16,10 +16,10 @@
   - [Voltage Rating](#V-rating)
 
 # <a name="prerequisites">Prerequisites</a>
-To understand the content in this page, you should know how to
-- Read
+None needed.
 
 # <a name="overview">Overview of LiPo Batteries</a>
+![image-alt-text](https://drive.google.com/uc?export=view&id=1VP57u6UEHSano3c133HUwfTiMbs--qQ8)
 Oh yeah, this is content time.
 
 # <a name="specs">LiPo Specifications</a>
@@ -35,3 +35,4 @@ Oh yeah, this is content time.
 ## <a name="connections">Connecting to the Battery</a>
 ## <a name="storage">Battery Storage</a>
 ## <a name="charging">Battery Charging</a>
+See [here](https://docs.google.com/document/d/1qr5ral3mODAKEtLZy0p7xjbgo5y_LMNmsvl073Ho62o/edit#heading=h.gjdgxs) (will make full wiki page later).
