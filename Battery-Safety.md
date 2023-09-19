@@ -19,7 +19,7 @@
 None needed.
 
 # <a name="overview">Overview of LiPo Batteries</a>
-![image-alt-text](https://drive.google.com/uc?export=view&id=1VP57u6UEHSano3c133HUwfTiMbs--qQ8)
+![lipo-diagram](https://drive.google.com/file/d/19trAEWFtWiA546G9ZQJ6_JlbMqfjKT0I/view?usp=sharing)
 Oh yeah, this is content time.
 
 # <a name="specs">LiPo Specifications</a>
