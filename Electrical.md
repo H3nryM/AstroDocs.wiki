@@ -2,5 +2,5 @@
 
 ***
 ## Contents
-- [[Battery Guide]]
+- [[Battery Safety]]
 - [[Electronic Components Inventory]]
