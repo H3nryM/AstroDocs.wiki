@@ -33,7 +33,7 @@
 - [[Drawings]]
 
 ### [[Electrical]]
-- [[Battery Guide]]
+- [[Battery Safety]]
 - [[Electronic Components Inventory]]
 
 ### [[Systems Engineering]]
