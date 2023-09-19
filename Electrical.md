@@ -3,4 +3,5 @@
 ***
 ## Contents
 - [[Battery Safety]]
+  - [[Using the Balanced LiPo Charger]]
 - [[Electronic Components Inventory]]
