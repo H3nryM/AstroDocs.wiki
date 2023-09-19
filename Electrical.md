@@ -3,3 +3,4 @@
 ***
 ## Contents
 - [[Battery Guide]]
+- [[Electronic Components Inventory]]
