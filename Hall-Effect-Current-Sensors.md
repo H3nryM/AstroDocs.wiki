@@ -22,4 +22,5 @@ More content goes here.
 
 # References
 https://www.tamuracorp.com/file.jsp?id=18591
+
 https://en.wikipedia.org/wiki/Hall_effect
