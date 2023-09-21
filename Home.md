@@ -9,6 +9,7 @@ If you are new here, please check out the pages under [[Getting Started]]. They 
 - [[Competition]]
 - [[Ware Lab]]
 - [[CAD and Data Management]]
+- [[Electrical]]
 - [[Systems Engineering]]
 - [[Admin]]
 - [[Marketing]]
