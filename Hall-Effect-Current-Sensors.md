@@ -19,6 +19,7 @@ Note an Image is supposed to be above this line but for some reason is not appea
 Above is an example of a current sensor of that type. The pin to the far right is not a true pin, but is used for balance. Otherwise, the pins from left to right in that image are Vout, GND, Vcc (maximum 5 Volts) respectively. The Vcc is essentially the Vinput and above 5 volts the current sensor stops being of as much use. 
 
 ## <a name="custom-tag">Charts</a>
+
 I would add charts but as it currently stands I can't functionally get images into the gitwiki.
 
 # References
