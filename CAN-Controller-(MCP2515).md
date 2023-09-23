@@ -21,3 +21,5 @@ https://drive.google.com/file/d/1c7R2yeWNLHg-uY0JV8uYLcs4-znU-HZY/view?usp=shari
 
 Github for the programming the module:
 github.com/autowp/arduino-mcp2515
+
+The module uses SPI interfacing
