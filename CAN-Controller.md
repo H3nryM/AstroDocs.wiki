@@ -3,7 +3,7 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Pinout(#Pinout)
+- [Pinout](#Pinout)
 
 # Prerequisites
 To understand the content in this page, you should know
