@@ -37,6 +37,7 @@
   - [[Using the Balanced LiPo Charger]]
 - [[Electronic Components Inventory]]
 - [[Hall Effect Current Sensors]]
+- [[CAN Communication]]
 
 ### [[Systems Engineering]]
 - [[Overview]]
