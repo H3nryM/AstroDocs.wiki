@@ -3,5 +3,5 @@
 ***
 ## Contents
 - [[CAN Overview]]
-- [[CAN Controller]]
+- [[CAN Controller (MCP2515)]]
 - [[CAN Tranceiver]]
