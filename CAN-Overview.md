@@ -17,3 +17,6 @@ This protocol comes with some downsides, however. While the different components
 In a CAN network, each node is connected in parallel with all other nodes by a high-voltage line ("CAN High") and a low-voltage line ("CAN Low"). The relationship between a component's electrical output to these two lines determines whether the message is dominant or recessive.
 
 Each node connected on the CAN network requires a CAN controller, a CAN transceiver, and whatever component/sensor/microcontroller/etc. you want to connect to the network.
+
+See the graphic below:
+https://drive.google.com/file/d/1rkK78oCzAyo_ptJNzqOjM8RRJUBb-PdT/view?usp=sharing
