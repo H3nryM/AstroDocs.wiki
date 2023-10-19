@@ -20,7 +20,7 @@ You will need to complete a 1 credit class in order to gain weld lab access. Thi
 ## Weld Lab Access
 After you have completed the course, the instructor will send an email to let Phil know you have finished. You will need to do the following:
 - Make sure your ware lab badge is current
-- Make sure you EHS certifications are up-to-date
+- Make sure you EHS certifications are up-to-date, if you don't already have machine shop access you will need to complete the following: Machine Shop Safety. In addition to that, everyone will have to complete: Compressed Gas Cylinder Safety and Welding and Cutting Safety.
 - Complete the "Weld Shop Quiz" in canvas
 - Fill out and email the last page of the "WL machine, welding users manual" under, Files > Policy Manuals
 - Set up a time for Phil to show you around the lab
