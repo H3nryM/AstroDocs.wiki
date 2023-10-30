@@ -7,4 +7,5 @@ Since that folder is large, the [[Private Resource Directory]] aims to help you 
 
 ## Contents
 - [[Private Resource Directory]]
+- [[PM Advice]]
 - [[PMP Advice]]
