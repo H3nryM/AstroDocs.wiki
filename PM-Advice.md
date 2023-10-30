@@ -1,0 +1,17 @@
+<h2 align="center">Objective: To help you facilitate the whole project development</h>
+
+***
+### Contents
+- [Prerequisites](#prerequisites)
+- [Meetings](#meetings)
+
+# Prerequisites
+To understand the content in this page, you should know how to
+- Read
+
+# Meetings
+Weekly subteam meetings have always been the go-to, but this year we held additional "work-in-lab" meetings (scheduled as needed) which were more effective than the normal meetings.
+
+As far as admin meetings go, beginning the year with one admin meeting a week until the PMP was submitted, and then stepping back to one every 2 weeks worked well.
+
+This is because we also met with our advisor weekly, which I also strongly recommend. If you think about the admin team as a subteam, we were meeting 3 times a fortnight. 1.5x a week.
