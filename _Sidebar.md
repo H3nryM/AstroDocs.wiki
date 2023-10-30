@@ -45,6 +45,8 @@
 
 ### [[Admin]]
 - [[Private Resource Directory]]
+- [[PM Advice]]
+- [[PMP Advice]]
 
 ### [[Marketing]]
 - [[Social Media]]
