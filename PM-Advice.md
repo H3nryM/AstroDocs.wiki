@@ -14,4 +14,4 @@ Weekly subteam meetings have always been the go-to, but this year we held additi
 
 As far as admin meetings go, beginning the year with one admin meeting a week until the PMP was submitted, and then stepping back to one every 2 weeks worked well.
 
-This is because we also met with our advisor weekly, which I also strongly recommend. If you think about the admin team as a subteam, we were meeting 3 times a fortnight. 1.5x a week.
+This is because we also met with our advisor weekly, which I also strongly recommend. If you think about the admin team as a subteam, we were meeting 3 times a fortnight. 1.5x a week. This helped reduce the impact of absences immensely.
