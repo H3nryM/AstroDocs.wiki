@@ -10,7 +10,7 @@ To understand the content in this page, you should know how to
 - Read
 
 # Meetings
-Weekly subteam meetings have always been the go-to, but this year we held additional "work-in-lab" meetings (scheduled as needed) which were more effective than the normal meetings.
+Weekly subteam meetings have always been the go-to, but this year we held additional "work-in-lab" meetings (scheduled as needed) which were more effective than the normal meetings. Additionally, meetings have been best when the first 15 minutes were announcements and the remaining was group work time.
 
 As far as admin meetings go, beginning the year with one admin meeting a week until the PMP was submitted, and then stepping back to one every 2 weeks worked well.
 
