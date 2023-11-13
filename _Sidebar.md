@@ -39,6 +39,11 @@
 - [[Hall Effect Current Sensors]]
 - [[CAN Communication]]
 
+### [[Software]]
+- [[Setup]]
+- [[How To Drive It]]
+- [[Communication with UART]]
+
 ### [[Systems Engineering]]
 - [[Overview]]
 - [[Video Series Summary]]
