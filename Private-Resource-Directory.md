@@ -4,7 +4,9 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Resources](#resources)
-- [Reimbursement](#reimbursement)
+- [Money](#money)
+  - [AOE Office Info](#aoe-office-info)
+  - [Reimbursement](#reimbursement)
 
 # Prerequisites
 Anyone may read this page, but you must be on the admin team to access the team email (which has sole access to [the Drive folder](https://drive.google.com/drive/u/0/folders/1zaRPYj_Ak4goBTJT5B5RnEE38wrqAOLV)).
@@ -16,5 +18,10 @@ Note this page contains only some of the resources and is not all-encompassing. 
 
 The goal is that this can help you find what you're looking for more easily since Google Drive can get a little cluttered.
 
-# Reimbursement
+# Money
+
+## AOE Office Info
+The AOE Office location**s**, availability, and order form can be found [here](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit).
+
+## Reimbursement
 To get reimbursed, see directions [here](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit).
