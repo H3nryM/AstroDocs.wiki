@@ -40,7 +40,7 @@
 - [[CAN Communication]]
 
 ### [[Software]]
-- [[Setup]]
+- [[Software Setup]]
 - [[How To Drive It]]
 - [[Communication with UART]]
 
