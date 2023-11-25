@@ -4,6 +4,11 @@
 - [[Competition]]
 - [[Ware Lab]]
 - [[CAD and Data Management]]
+- [[Electrical]]
+- [[Software]]
+- [[Systems Engineering]]
+- [[Admin]]
+- [[Marketing]]
 
 ### [[Getting Started]]
 - [[How To Use (START HERE!)]]
