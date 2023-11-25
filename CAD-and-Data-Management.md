@@ -10,4 +10,4 @@
 - [[General Tips]]
 - [[Weldments]]
 - [[Configurations]]
-- [[Drawings]]
+- [[Technical Drawings]]
