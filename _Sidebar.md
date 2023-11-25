@@ -45,7 +45,7 @@
 - [[Communication with UART]]
 
 ### [[Systems Engineering]]
-- [[Overview]]
+- [[SE Overview]]
 - [[Video Series Summary]]
 
 ### [[Admin]]
