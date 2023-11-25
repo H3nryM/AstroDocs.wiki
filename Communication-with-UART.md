@@ -126,7 +126,7 @@ String message = Serial1.readStringUntil('\n');
 ```
 > Note: Serial1.readString() == Serial1.readStringUntil('\0');
 
-The downside to using Strings over C strings is some turbonerds will look down on you, but if you need there's alwas the c_str() function which can convert a String to a C string:
+The downside to using Strings over C strings is some turbonerds will look down on you, but if you need there's always the c_str() function which can convert a String to a C string:
 ```
 String myString = "Astrobotics";
 char* myCString = myString.c_str();
