@@ -30,7 +30,7 @@
 - [[General Tips]]
 - [[Weldments]]
 - [[Configurations]]
-- [[Drawings]]
+- [[Technical Drawings]]
 
 ### [[Electrical]]
 - [[Battery Safety]]
