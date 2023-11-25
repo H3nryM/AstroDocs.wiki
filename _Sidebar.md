@@ -6,9 +6,10 @@
 - [[CAD and Data Management]]
 - [[Electrical]]
 - [[Software]]
+- [[Marketing]]
+- [[Research]]
 - [[Systems Engineering]]
 - [[Admin]]
-- [[Marketing]]
 
 ### [[Getting Started]]
 - [[How To Use (START HERE!)]]
@@ -49,6 +50,14 @@
 - [[How To Drive It]]
 - [[Communication with UART]]
 
+### [[Marketing]]
+- [[Social Media]]
+- [[Useful Marketing Tools]]
+- [[Recruiting Guide]]
+
+### [[Research]]
+- [[Sensors]]
+
 ### [[Systems Engineering]]
 - [[SE Overview]]
 - [[Video Series Summary]]
@@ -57,8 +66,3 @@
 - [[Private Resource Directory]]
 - [[PM Advice]]
 - [[PMP Advice]]
-
-### [[Marketing]]
-- [[Social Media]]
-- [[Useful Marketing Tools]]
-- [[Recruiting Guide]]
