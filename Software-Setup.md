@@ -43,14 +43,14 @@ For now, just google how to clone a git repo and then go to the current repo.
 # How to run it
 For now, just ask someone in the Discord.
 
-## Why is this so complicated?
+# Why is this so complicated?
 The most basic command you can give a robot is to make a motor move. To do that, all you need is some way to power the motor. You could stick your laptop on the robot, but there are several issues with that; namely, your laptop is not made to control a robot. Instead, we use a microcontroller. A microcontroller is a small, lightweight computer that can power many motors.
 
 We write code on our computer and then "copy" that code to the microcontroller, which will execute it. If our chosen microcontroller is an Arduino, all we really need is to install Arduino IDE.
 
 So why can't we just do that?
 
-### Why we can't just use Arduino IDE for everything
+## Why we can't just use Arduino IDE for everything
 
 Some problems arise when we need to do more than move a motor. What about when we have to control multiple motors as part of multiple subsystems? Do image processing? Path planning? Many of these things need to be known to each other (for example, the drivetrain needs to receive data from the path planner). That is the role of ROS.
 
@@ -66,7 +66,7 @@ Linux has a steep learning curve, but it is worth it. Linux is an OS like Window
 
 So we have a VM with Ubuntu, but why git?
 
-### Why git
+## Why git
 
 Git is a version control software. I really can't do a better job explaining this than [this article does](https://geo-python-site.readthedocs.io/en/latest/lessons/L2/intro-to-GitHub.html).
 
@@ -74,7 +74,7 @@ The one addition I'll make is that branching is incredibly important. This is ho
 
 So we need version control, but why Docker?
 
-### Why Docker
+## Why Docker
 Docker is a containerization tool, which is kind of like a virtual machine except it only virtualizes the software (OS and up). So your VM actually has pretend USB ports (which your real USB port data can be forwarded to), but a container just needs permission to use your real USB ports.
 
 We actually *need* Docker because the Jetson Nano, our main onboard computer, can't run any version of Ubuntu compatible with ROS2. Docker allows us to containerize and run whatever version of Ubuntu we want. To be honest, I don't fully understand why that works but running the same version of Ubuntu on the Jetson Nano doesn't. I mentioned that workaround in an interview, my interviewers laughed because they could relate and I ended up interning there.
