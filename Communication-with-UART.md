@@ -42,7 +42,7 @@ First, establish a serial object using the PySerial library we installed earlier
 import serial
 serial = serial.Serial(port="/dev/ttyTHS1", baudrate=115200, bytesize=serial.EIGHTBITS, parity=serial.PARITY_NONE)
 ```
-> Note that your baud rate may be different. You can choose any baud rate so long as it is consistent across both microcontrollers with which you want to communicate.
+> Note: Your baud rate may be different. You can choose any baud rate so long as it is consistent across both microcontrollers with which you want to communicate.
 
 Then, to write simply:
 
