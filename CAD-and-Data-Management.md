@@ -1,4 +1,4 @@
-<p align="center"><b>Objective:</b> Provide methods for using CAD to better organize files and information, and improve file load times.</p>
+<h2 align="center"><b>Objective:</b> To improve CAD organization, usage, and load times.</h>
 
 ***
 ## Contents
