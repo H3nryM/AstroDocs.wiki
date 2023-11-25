@@ -11,6 +11,7 @@ If you are new here, please check out the pages under [[Getting Started]]. They 
 - [[CAD and Data Management]]
 - [[Electrical]]
 - [[Software]]
+- [[Marketing]]
 - [[Systems Engineering]]
 - [[Admin]]
-- [[Marketing]]
+- [[Research]]
