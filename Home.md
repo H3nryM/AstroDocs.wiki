@@ -12,6 +12,6 @@ If you are new here, please check out the pages under [[Getting Started]]. They 
 - [[Electrical]]
 - [[Software]]
 - [[Marketing]]
+- [[Research]]
 - [[Systems Engineering]]
 - [[Admin]]
-- [[Research]]
