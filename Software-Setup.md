@@ -4,18 +4,44 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Overview](#overview)
-  - [Why is this so complicated?](#why-is-this-so-complicated)
-    - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
-    - [Why git](#why-git)
-    - [Why Docker](#why-docker)
+- [How to get a working VM](#how-to-get-a-working-vm)
+- [How to install Docker](#how-to-install-docker)
+- [How to clone our git repo](#how-to-clone-our-git-repo)
+- [How to run it](#how-to-run-it)
+- [Why is this so complicated?](#why-is-this-so-complicated)
+  - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
+  - [Why git](#why-git)
+  - [Why Docker](#why-docker)
 
 # Prerequisites
-You will need a personal computer (preferably a laptop so it is physically portable).
+You will need
+- A personal computer (preferably a laptop so it is physically portable)
+- A bit of space (preferably a decent amount of storage space, like 32GB)
+  - You can purchase an external hard drive with 2 TB of space for under $50 nowadays, that's what I did
 
 This is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
 
 # Overview
-We are going to install a virtual machine onto your computer, which will use an operating system called Ubuntu (a Linux distribution). In that VM, we will install Docker and then clone our git repository. Finally, we will run our Docker container which will get you ready to go.
+We are going to install a virtual machine (VM) onto your computer, which will use an operating system called Ubuntu (a Linux distribution). In that VM, we will install Docker and then clone our git repository. Finally, we will run our Docker container which will get you ready to go.
+
+# How to get a working VM
+- Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
+  - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer
+- Download the latest LTS (Long Term Service) version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
+  - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
+- Create a new VM using VMWare and select your operating system disk image (`.iso`)
+- Click next until you hit install
+  - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
+- Once it's done, you should have a fully functioning virtual machine!
+
+# How to install Docker
+For now, just google how to install docker on ubuntu.
+
+# How to clone our git repo
+For now, just google how to clone a git repo and then go to the current repo.
+
+# How to run it
+For now, just ask someone in the Discord.
 
 ## Why is this so complicated?
 The most basic command you can give a robot is to make a motor move. To do that, all you need is some way to power the motor. You could stick your laptop on the robot, but there are several issues with that; namely, your laptop is not made to control a robot. Instead, we use a microcontroller. A microcontroller is a small, lightweight computer that can power many motors.
@@ -60,3 +86,5 @@ For example, let's say there are 10 people on our software subteam, and I branch
 Now none of you can compile because you don't have those updated dependencies. So all of you have to figure out which libraries I downloaded, download them, then figure out the new versions you need of your libraries and update those. Oh, and while you were doing that 2 other people also merged to main with their own changes.
 
 Instead, we containerize the entire codebase, so all the dependencies live in one place. You always have whatever dependencies you need, because they are managed by git and loaded in your container. Further, we can choose only the dependencies we need to go on the Jetson versus any other microcontroller, which will make our application in the end more lightweight.
+
+So you see, Docker makes the setup process infinitely quicker and easier, and you should be glad you don't have to download a zillion dependencies manually.
