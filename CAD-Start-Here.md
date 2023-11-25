@@ -16,6 +16,12 @@
   - [[Improving Performance]]
 
   ## Help!
+If you are like "I have no idea where to start," you should watch (some of) the following videos. These will also help you get CAD/SolidWorks certifications for your resume, which stands out a TON.
+- [Basic Modeling for Beginners Tutorial with Training Guide](https://www.youtube.com/watch?v=h2xbNBKyTgA&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=1)
+- [Basic Modeling for Beginners Pt 2](https://www.youtube.com/watch?v=SvY8VspH9WI&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=3)
+- [SOLIDWORKS Fundamentals: Global Variables](https://www.youtube.com/watch?v=0AX2kMAc6dU)
+- [SolidWorks Certification Exam Guide & Practice Test](https://www.youtube.com/watch?v=CWbDrbiepSE)
+- [Updated SolidWorks Certification Practice Test](https://www.youtube.com/watch?v=DwU6yV_RSUo)
 
 You are of course welcome to try to figure things out yourself, but be warned that SOLIDWORKS' documentation is terrible. **Your best bet is to reach out to someone for help** instead of getting frustrated by SOLIDWORKS documentation. 
 
@@ -25,7 +31,7 @@ Good people to contact:
   - Henry Mazaika (Team Lead)
   - Anthony Del Coro (Drive/Chassis Lead)
 
-Put a message in #general-mechteam or reach out directly. 
+Put a message in #general-mechteam or reach out directly.
 
 [SOLIDWORKS documentation](https://help.solidworks.com/2024/English/SolidWorks/sldworks/r_welcome_sw_online_help.htm)
  :P Lasciate ogne speranza, voi
