@@ -56,7 +56,7 @@
 - [[Recruiting Guide]]
 
 ### [[Research]]
-- [[Sensors]]
+- [[Sensor Research]]
 
 ### [[Systems Engineering]]
 - [[SE Overview]]
