@@ -22,7 +22,7 @@
 - [[Getting Weld Lab Access]]
 
 ### [[CAD and Data Management]]
-- [[Start Here]]
+- [[CAD Start Here]]
 - [[File Naming]]
 - [[File Properties]]
 - [[Setup]]
