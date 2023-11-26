@@ -57,7 +57,8 @@
 
 ### [[Research]]
 - [[Mechanical Research]]
-  - [[Box tube vs. 80/20]]
+  - [[Box Tube vs. 80/20]]
+  - [[Carbon Fiber]]
 - [[Controls Research]]
   - [[Sensor Research]]
   - [[Battery Research]]
