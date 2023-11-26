@@ -2,6 +2,9 @@
 
 ***
 ## Contents
-- [[Sensor Research]]
-- [[Battery Research]]
-  - [[Single Cell Research]]
+- [[Mechanical Research]]
+  - [[Box Tube vs. 80/20]]
+- [[Controls Research]]
+  - [[Sensor Research]]
+  - [[Battery Research]]
+    - [[Single Cell Research]]
