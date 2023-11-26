@@ -59,6 +59,7 @@
 - [[Mechanical Research]]
   - [[Box Tube vs. 80/20 Research]]
   - [[Carbon Fiber Research]]
+  - [[Brecoflex Catalog]]
 - [[Controls Research]]
   - [[Sensor Research]]
   - [[Battery Research]]
