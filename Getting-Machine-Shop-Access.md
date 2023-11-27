@@ -13,7 +13,7 @@ To continue with the process outlined in this page, you should
 # Machine Shop Access
 In order to gain machine shop access you must complete ISE 2214, Manufacturing Processes Laboratory. This is a 1 credit class which is also a required class for many engineering students.
 
-## Weld Lab Access
+## Machine Shop Access
 After you have completed the course, you will need to do the following:
 - Make sure your ware lab badge is current
 -Print out the “” page on canvas and get it filled out by the ISE lab instructor.
