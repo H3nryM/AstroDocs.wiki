@@ -31,3 +31,5 @@ After you have completed the course, you will need to do the following:
 
 - Turn the parts in to Phil. If you met the tolerances then you are done. 
 - Leave your machine shop access card on the gate above the badges.
+
+> Note: you need to **wear your machine shop badge** when using the shop.
