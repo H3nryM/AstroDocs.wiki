@@ -3,5 +3,6 @@
 ***
 ## Contents
 - [[Software Setup]]
+- [[Router Troubleshooting]]
 - [[How To Drive It]]
 - [[Communication with UART]]
