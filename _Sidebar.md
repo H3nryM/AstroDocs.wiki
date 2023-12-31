@@ -38,6 +38,8 @@
 - [[Configurations]]
 - [[Technical Drawings]]
 
+### [[Manufacturing]]
+
 ### [[Electrical]]
 - [[Battery Safety]]
   - [[Using the Balanced LiPo Charger]]
