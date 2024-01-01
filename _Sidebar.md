@@ -49,8 +49,9 @@
 
 ### [[Software]]
 - [[Software Setup]]
-- [[Router Troubleshooting]]
 - [[How To Drive It]]
+- [[Writing a Basic Teleop]]
+- [[Router Troubleshooting]]
 - [[Communication with UART]]
 
 ### [[Marketing]]
