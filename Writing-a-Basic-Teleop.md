@@ -17,7 +17,7 @@
 # Prerequisites
 To understand the content in this page, you should know
 - Teleop means teleoperation, or telerobotic operation in the Lunabotics guidebook, which can be broken into tele (far away) and operation (functioning robot).
-- Basic Linux commands (`cd`, `ls`, etc. (no pun intended))
+- Basic Linux (`cd`, `ls`, etc. (no pun intended))
 - Basic object-oriented programming (C++ or Python are preferred)
 - The majority of the content in the ROS2 tutorials up *through* [Writing a simple publisher and subscriber](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html).
   - If you don't walk through the recommended ROS2 tutorials before this one, be prepared to reference the following pages
@@ -28,7 +28,9 @@ To understand the content in this page, you should know
     - [Creating a workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)
     - [Creating a package](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html) and of course,
     - [Writing a simple publisher and subscriber](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
-- What [tank drive](https://xiaoxiae.github.io/Robotics-Simplified-Website/drivetrain-control/tank-drive/) and [arcade drive](https://frc1756-argos.github.io/ArgoBot-Drive-Training/tutorials/2/) are
+- [Tank drive](https://xiaoxiae.github.io/Robotics-Simplified-Website/drivetrain-control/tank-drive/). [Arcade drive](https://frc1756-argos.github.io/ArgoBot-Drive-Training/tutorials/2/) is a bonus# 
+
+and (of course), you should have completed [[Software Setup]].
 
 # Big picture
 To drive a robot, we need some way of telling it what we want it to do (i.e. go forward, turn, etc.). So the driver will hold a controller to direct the robot, whose commands are transmitted by a router from the device the controller is connected to --> the device controlling the robot. In practice, this may look like [this](https://docs.google.com/drawings/d/1HT3lQXEr-uI8kOzqQ2JinW0u8NdJnaiJYXuVlN5J8Cc/edit).
@@ -36,7 +38,7 @@ To drive a robot, we need some way of telling it what we want it to do (i.e. go 
 # Driver side
 
 ## Connect the controller to your computer via USB
-If you have set up your computer using a VMWare Ubuntu virtual machine, as recommended in [[Software Setup]], first you should launch this VM. After it has *finished* launching, plug in the controller. You should see a prompt to connect it to your host or virtual machine. Choose the latter.
+If you have set up your computer using a VMWare Ubuntu virtual machine (as recommended in [[Software Setup]]), begin by launching this VM. After it has *finished launching,* plug in the controller. You should see a prompt to allow you to connect it to your virtual machine.
 
 ## Run the builtin joy publisher node
 In a terminal with ros2 sourced, run `ros2 run joy joy_node`.
@@ -81,18 +83,50 @@ def listener_callback(self, msg):
   resp = self.uart.getAllFeedback()
   self.uart.send(("2:" + str(rY) + ";").encode())
   resp = self.uart.getAllFeedback()
+...
 ```
 
 ## Configure the microcontroller
 Now we have the controller's message going to the robot's main computer (i.e. Jetson Nano), but the Jetson does not (atm) directly interact with motor controllers. So, in my example I merely send, via UART, messages to the microcontroller encoding which motor I want an adjusted value from the joystick. So now we have to program that microcontroller to tell it how to interpret these messages and have it explain to the motor controllers what we want.
 
+In my case, I used an Arduino RP2040 Connect board, so I just went to the Arduino IDE and wrote some basic code. Here's the important bit:
+```
+...
+void loop() {
+  if (Serial1.available() > 0) {
+    String message = Serial1.readStringUntil(';');
 
+    const char* cid = message.c_str();
+    char* separator = strchr(cid, ':');
+    *separator++ = '\0';  // separate c strings, then move to the next
+
+    const char* cval = separator;
+    separator = strchr(cval, ';');
+    *separator = '\0';
+
+    const int id = atoi(cid);
+    const float val = atof(cval);
+
+    switch (id) {
+      case LD:
+        moveServo(leftDrive, val);
+        break;
+      case RD:
+        moveServo(rightDrive, val);
+        break;
+      case UNDEF:
+      default:
+        Serial1.println("Error, unable to parse motor ID");
+...
+```
+
+For more help on Jetson <--> Arduino communication over UART, see [[Communication with UART]].
 
 ## Run it on test bot
 Get test bot and power its OBC (Jetson Nano atm). Either connect a monitor, keyboard, and mouse to its HDMI and USB ports or `ssh` over our network. Run your ROS2 node. Then, run the `joy` node on your VM.
 
 ### Networking troubleshooting
-If you are unable to see the `joy` topic being published on the robot using `ros2 topic list`, may I first provide you with a very warm welcome to hell.
+If you are unable to see the `joy` topic being published on the robot using `ros2 topic list`, may I first extend to you a very warm welcome to hell before we begin.
 
 First, on both machines confirm the firewall is down. Typically, you may use `sudo ufw disable`. Kill all processes and try to publish the message across the network again.
 
