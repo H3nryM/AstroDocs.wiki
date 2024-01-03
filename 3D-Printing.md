@@ -29,7 +29,15 @@ The first step in 3D printing is getting your 3D part file into the correct file
 You now have an .stl file.
 
 ## Slicing
+All slicers do the same thing: they create a set of instructions for how to print the part that you made in CAD. Some have more features then others and some work better with certain printers. On this team we use two slicer programs: UltiMaker Cura and Bambu Studio. Each has their advantages. For this tutorial, we are going to focus on the Bambu Studio slicer because it integrates wirelessly with the Carbon X1. 
 
+To begin slicing open the program. You can download Bambu Studio [here](https://bambulab.com/en/download/studio), and Cura [here](https://ultimaker.com/software/ultimaker-cura/). 
+
+In Bambu Studio you can login in to the team account using the login information found on the printer. This is only necessary if you want to wirelessly send / monitor prints. You can still use the printer by using a microSD card. 
+
+Once you have logged in press the "Prepare" Button in top menu bar.
+
+Now, to add you .stl file into the program press the first button (a 3D cube with a plus in the bottom right ) in the toolbar centered towards the top of the screen
 ## Starting a Print
 
 ## Tips
