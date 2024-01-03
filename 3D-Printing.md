@@ -5,10 +5,10 @@
 - [Getting Started](#Getting-Started)
 - [Printing](#Printing)
   - [Exporting a File](#Exporting-a-File)
-  - [Slicing]
-  - [Starting a Print]
-  - [Tips]
-- [Troubleshooting]
+  - [Slicing](#Slicing)
+  - [Starting a Print](#Starting-a-Print)
+  - [Tips](#Tips)
+- [Troubleshooting](#Troubleshooting)
 
 # Getting Started
 To understand the content in this page, you should know how to
