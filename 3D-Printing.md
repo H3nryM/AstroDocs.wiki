@@ -37,7 +37,12 @@ In Bambu Studio you can login in to the team account using the login information
 
 Once you have logged in press the "Prepare" Button in top menu bar.
 
-Now, to add you .stl file into the program press the first button (a 3D cube with a plus in the bottom right ) in the toolbar centered towards the top of the screen
+Now, to add you .stl file into the program press the first button in the toolbar centered towards the top of the screen.
+![image](https://github.com/VTAstrobotics/Documentation/assets/116444811/f6d99226-7eba-4e00-b532-e08806b90888)
+Then select the .stl file you saved earlier. The object will then be added to your build plate. You can use the other tools in the toolbar to manipulate the placement of the object, as well as the scale. YOu can also add multiple objects to the build plate to print them at the same time.
+
+
+
 ## Starting a Print
 
 ## Tips
