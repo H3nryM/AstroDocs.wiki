@@ -4,6 +4,7 @@
 - [[Competition]]
 - [[Ware Lab]]
 - [[CAD and Data Management]]
+- [[Manufacturing]]
 - [[Electrical]]
 - [[Software]]
 - [[Marketing]]
