@@ -65,8 +65,20 @@ If you are not satisfied with the preview you should go back to the "prepare" ta
 
 
 ## Starting a Print
-Now that you have sliced the file you have two options to print. 
+Now that you have sliced the file you have two options to print. You can save it to a microSD card and insert it into the printer. You can then start the print from the printer. The second way is to send the print from your computer.
+
+Saving to a microSD card: You can save the file to a SD card by pressing the drop down arrow next to the "Print plate" button and selecting "Export plate sliced file". Then go to the printer and start the print.
+
+Send from computer: You can send a print to the printer by pressing the "Print plate" button. A window called "Send print job to" will come up. Here you can select the filament to use from the AMS (Automatic Material System). It will automatically switch to the filament you select. You do not need to do anything on the printer itself. Make sure the printer selected is "Astrobotics". You should turn off "bed leveling" and "flow dynamics" as they are not necessary to do every time.
+
+Then press send. It should bring you to the "Device" tab.
+
+Make sure you monitor the first layer to make sure it goes down correctly. It does not work every time. 
+
+In order to view the live video, you have to press the green play button in the bottom left of the video. 
 
 ## Tips
+First Layer Defects:
+
 
 # Troubleshooting
