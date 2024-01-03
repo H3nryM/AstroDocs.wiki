@@ -35,13 +35,22 @@ We are going to install a virtual machine (VM) onto your computer, which will us
 - Once it's done, you should have a fully functioning virtual machine!
 
 # How to install Docker
-For now, just google how to install docker on ubuntu.
+Navigate to the Ubuntu Docker Engine page [here](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository). The rest of this section is merely supplementary to those instructions.
+
+- Install Docker Engine using `apt`
+  - Confirm it works with `sudo docker run hello-world`
+  - Relieve yourself of the need to use `sudo` for each docker command with `sudo usermod -aG docker $USER`, followed by a restart
+- [Install VSC](https://code.visualstudio.com/)
+- Install the dev containers extension in VSC
+
+> Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's just a GUI, but the CLI is plenty for us.
 
 # How to clone our git repo
-For now, just google how to clone a git repo and then go to the current repo.
+Run `git clone` and paste the url of the current repository. Example: `git clone https://github.com/VTAstrobotics/PHOENIX.git`. You may need to authenticate via `gh auth login`.
 
 # How to run it
-For now, just ask someone in the Discord.
+- Run the `Open Folder in Container` using the VSC command palette (`ctrl+shift+p`) and select the repository's top folder
+  - Select the Dockerfile to build from (right now, `from Dockerfile`)
 
 # Why is this so complicated?
 The most basic command you can give a robot is to make a motor move. To do that, all you need is some way to power the motor. You could stick your laptop on the robot, but there are several issues with that; namely, your laptop is not made to control a robot. Instead, we use a microcontroller. A microcontroller is a small, lightweight computer that can power many motors.
