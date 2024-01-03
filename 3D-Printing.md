@@ -33,17 +33,39 @@ All slicers do the same thing: they create a set of instructions for how to prin
 
 To begin slicing open the program. You can download Bambu Studio [here](https://bambulab.com/en/download/studio), and Cura [here](https://ultimaker.com/software/ultimaker-cura/). 
 
+The first time you open the program it will ask you what printer you are using. We have the "Bambu Lab X1 Carbon 0.4 nozzle" You can unselect everything else. 
+
 In Bambu Studio you can login in to the team account using the login information found on the printer. This is only necessary if you want to wirelessly send / monitor prints. You can still use the printer by using a microSD card. 
 
 Once you have logged in press the "Prepare" Button in top menu bar.
 
 Now, to add you .stl file into the program press the first button in the toolbar centered towards the top of the screen.
-![image](https://github.com/VTAstrobotics/Documentation/assets/116444811/f6d99226-7eba-4e00-b532-e08806b90888)
-Then select the .stl file you saved earlier. The object will then be added to your build plate. You can use the other tools in the toolbar to manipulate the placement of the object, as well as the scale. YOu can also add multiple objects to the build plate to print them at the same time.
 
+![image](https://github.com/VTAstrobotics/Documentation/assets/116444811/f6d99226-7eba-4e00-b532-e08806b90888)
+
+Then select the .stl file you saved earlier. The object will then be added to your build plate. You can use the other tools in the toolbar to manipulate the placement of the object, as well as the scale. You can also add multiple objects to the build plate to print them at the same time.
+
+Once you are satisfied with the placement of the object we can change the slicing settings. This is how you can control aspects of how the printer prints the object. There are lots of options and they can be overwhelming, but the best way to learn them is by trying them. The two that you should change are the speed and supports.
+
+Start by turning on the "Advanced" options a the top of the menu on the left hand side of your screen.
+
+Then go to the 3rd menu, "Speed". The most common time for a print to fail is on the first layer. To combat this I turn the the first layer speed to 50 for both the first layer and the first layer infill.
+
+The other problem that can occur is with unsupported material. If you have any parts of your object that come out at an angle shallower than 45 degrees than you should add supports. 
+
+To do this, go to the 4th menu, "Support". Press "Enable support". And in the drop down menu for "Type" select, "Tree Auto". Finally, check, "On build plate only". These are the setting I have found to give me the best results. But other settings my be more appropriate depending on the print. 
+
+Finally, make sure the correct printer is selected in the top left. It should say, "Bambu Lab X1 Carbon 0.4 nozzle". And right under that it should say "Cool Plate / PLA Plate". You can use a different plate if you are printing with a different material. However, almost all the filament we have is PLA.
+
+Now press the "Slice plate" button in the top right. This will generate the instructions for the printer and bring you to the "Preview" tab. If you are satisfied with the preview generated and the total time then you are ready to print. 
+
+You can use the slider on the right and bottom to view the different layers and the path of the tool head. 
+
+If you are not satisfied with the preview you should go back to the "prepare" tab and change the settings to fix what is wrong. It is impossible to lay out every setting and configuration that you might encounter. The easiest way for you to learn is to just do it. 
 
 
 ## Starting a Print
+Now that you have sliced the file you have two options to print. 
 
 ## Tips
 
