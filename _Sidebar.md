@@ -55,6 +55,7 @@
 - [[Writing a Basic Teleop]]
 - [[Router Troubleshooting]]
 - [[Communication with UART]]
+- [[How To Flash A Jetson Nano]]
 
 ### [[Marketing]]
 - [[Social Media]]
