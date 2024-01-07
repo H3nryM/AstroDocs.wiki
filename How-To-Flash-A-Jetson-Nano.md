@@ -8,6 +8,7 @@
   - [Format your drive](#format-your-drive)
 - [Flash](#flash)
 - [Troubleshooting](#troubleshooting)
+  - [Useful stats](#useful-stats)
   - [Corrupted MicroSD card](#corrupted-microsd-card)
   - [Jetson doesn't boot](#jetson-doesnt-boot)
 
@@ -43,6 +44,11 @@ When this is finished, put the MicroSD card in the Jetson Nano. Then, power the 
 > Note: [Jetson Nano's MicroSD port location](https://drive.google.com/file/d/1cUdbOgA-WzNP1nIQRKFYbsLX2fOm1djD/view?usp=drive_link)
 
 # Troubleshooting
+## Useful stats
+Current Nano flashed with `L4T` version `32.6.1` and JetPack version `4.6.0` in 2023.
+
+[Why not JetPack version `5` and beyond?](https://forums.developer.nvidia.com/t/jetson-software-roadmap-for-2h-2021-and-2022/177724)
+
 ## Corrupted MicroSD card
 If you corrupted a MicroSD card, that sucks. That happened to me (my vm crashed while copying files). You can google to find troubleshooting steps until you can access your old files within the SD card, and copy those into your Documents folder or something, but then you’ll need to wipe the SD card and start again.
 
