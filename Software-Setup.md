@@ -42,6 +42,7 @@ Navigate to the Ubuntu Docker Engine page [here](https://docs.docker.com/engine/
   - Relieve yourself of the need to use `sudo` for each docker command with `sudo usermod -aG docker $USER`, followed by a restart
 - [Install VSC](https://code.visualstudio.com/)
 - Install the dev containers extension in VSC
+  - [Helpful screenshot](https://drive.google.com/file/d/1TRckGB3BruRVE5MEdEnuyp_1G04xIk_R/view?usp=drive_link)
 
 > Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's just a GUI, but the CLI is plenty for us.
 
