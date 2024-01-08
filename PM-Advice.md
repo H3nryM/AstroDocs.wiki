@@ -14,7 +14,8 @@ To understand the content in this page, you should know how to
 # Scheduling
 
 ## Microsoft Project tips
-To create a subtask, select it and then `Alt + Shift + Right Arrow Key`. The preceding task is now a Summary task.
+- To create a subtask, select it and then `Alt + Shift + Right Arrow Key`. The preceding task is now a Summary task.
+- To mark a task as complete, the top menu bar under `Task` has buttons for 0%, 25%, 50%, 75% and 100%. Simply select the task and button. I have not been able to find a keyboard shortcut to do this unfortunately.
 
 # Meetings
 Weekly subteam meetings have always been the go-to, but this year we held additional "work-in-lab" meetings (scheduled as needed) which were more effective than the normal meetings. Additionally, meetings have been best when the first 15 minutes were announcements and the remaining was group work time.
