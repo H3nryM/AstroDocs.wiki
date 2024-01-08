@@ -46,6 +46,8 @@ Navigate to the Ubuntu Docker Engine page [here](https://docs.docker.com/engine/
 
 > Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's just a GUI, but the CLI is plenty for us.
 
+> Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
+
 # How to clone our git repo
 Run `git clone` and paste the url of the current repository. Example: `git clone https://github.com/VTAstrobotics/PHOENIX.git`. You may need to authenticate via `gh auth login`.
 
