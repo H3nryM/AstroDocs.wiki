@@ -3,11 +3,18 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
+- [Scheduling](#scheduling)
+  - [Microsoft Project tips](#microsoft-project-tips)
 - [Meetings](#meetings)
 
 # Prerequisites
 To understand the content in this page, you should know how to
 - Read
+
+# Scheduling
+
+## Microsoft Project tips
+To create a subtask, select it and then `Alt + Shift + Right Arrow Key`. The preceding task is now a Summary task.
 
 # Meetings
 Weekly subteam meetings have always been the go-to, but this year we held additional "work-in-lab" meetings (scheduled as needed) which were more effective than the normal meetings. Additionally, meetings have been best when the first 15 minutes were announcements and the remaining was group work time.
