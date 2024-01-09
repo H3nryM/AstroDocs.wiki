@@ -4,6 +4,7 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Scheduling](#scheduling)
+  - [Why Microsoft Project](#why-microsoft-project)
   - [Microsoft Project tips](#microsoft-project-tips)
 - [Meetings](#meetings)
 
@@ -13,7 +14,17 @@ To understand the content in this page, you should know how to
 
 # Scheduling
 
+## Why Microsoft Project
+Microsoft Project was the software chosen as the project management scheduling tool. It has been used by the team since at least 2021. Here are the main reasons why we decided it remained the best option available:
+- It's free to us as VT students.
+- Collaboration is easy.
+  - A lot of the PM software available is free, but only for 1-3 people to use. Of course, one could use the shared email account for everyone to have access, but it was decided that this method of collaboration was too clunky. This point could be revisited.
+- The resulting Gantt chart is compact and aesthetically pleasing. This makes us look professional and shows off our extensive planning.
+- It's industry standard. The software is just, good.
+  - It has more features and capabilities than we will ever need. The downside is the software is not as user friendly or easy-to-use at first, but the upside is in the end it has more functionality.
+
 ## Microsoft Project tips
+- To create a new task, press `insert`.
 - To create a subtask, select it and then `Alt + Shift + Right Arrow Key`. The preceding task is now a Summary task.
 - To mark a task as complete, the top menu bar under `Task` has buttons for 0%, 25%, 50%, 75% and 100%. Simply select the task and button. I have not been able to find a keyboard shortcut to do this unfortunately.
 
