@@ -6,8 +6,8 @@
 - [Overview](#overview)
 - [Download VSC and Docker](#download-vsc-and-docker)
 - [VSC setup](#vsc-setup)
-- [How to get a working VM](#how-to-get-a-working-vm)
 - [How to run it](#how-to-run-it)
+- [How to get a working VM](#how-to-get-a-working-vm)
 - [Why is this so complicated?](#why-is-this-so-complicated)
   - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
   - [Why git](#why-git)
@@ -19,27 +19,29 @@ You will need
 - A bit of storage space (a few GB)
   - You can purchase an external hard drive with 2 TB of space for under $50 if needed
 
-> Note: this is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
+> Note: you may, at some point, need a terminal that is not embedded in VSCode. Git Bash is a common choice. Additionally, a Linux VM may come in handy, so those instructions remain on this page as optional.
 
 # Overview
 The goal is to set you up to be able to write and run code using our full software stack. Rather than installing a virtual machine and each dependency manually, you only need
 - an IDE (place for you to write code)
 - Docker Desktop (a tool that lets you run that code as if you had a different computer)
-- The current Astrobotics repository
+- The current Astrobotics repository (our codebase)
 
-> Note: you may, at some point, need a terminal that is not embedded in VSCode. Git Bash is a common choice. Additionally, a Linux VM may come in handy, so those instructions remain on this page as optional.
+> Note: this is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
 
 # Download VSC and Docker
-https://code.visualstudio.com/download/
+Download [Visual Studio Code](https://code.visualstudio.com/download/)
 
-https://docs.docker.com/desktop/install/mac-install/
-https://docs.docker.com/desktop/install/windows-install/
-https://docs.docker.com/desktop/install/linux-install/
+Download Docker Desktop for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), or [Linux](https://docs.docker.com/desktop/install/linux-install/)
 
 # VSC setup
-Turn on auto save
-Install remote development extension pack
-Clone repo in container volume
+- Turn on auto save
+- Install remote development extension pack
+- Clone repo (PHOENIX) in container volume
+  - Choose the `main` branch. You can switch branches in the container itself.
+
+# How to run it
+After you've cloned, you'll be in a running container. Next time though, launch Docker Desktop and run the container. Now, in VSC, select `Attach to Running Containers`.
 
 # How to get a working VM
 *Optional*
@@ -55,10 +57,6 @@ Clone repo in container volume
 > Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's just a GUI, but the CLI is plenty for us.
 
 > Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
-
-# How to run it
-- Run the `Open Folder in Container` using the VSC command palette (`ctrl+shift+p`) and select the repository's top folder
-  - Select the Dockerfile to build from (right now, `from Dockerfile`)
 
 # Why is this so complicated?
 The most basic command you can give a robot is to make a motor move. To do that, all you need is some way to power the motor. You could stick your laptop on the robot, but there are several issues with that; namely, your laptop is not made to control a robot. Instead, we use a microcontroller. A microcontroller is a small, lightweight computer that can power many motors.
