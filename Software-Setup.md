@@ -4,9 +4,9 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Overview](#overview)
+- [Download VSC and Docker](#download-vsc-and-docker)
+- [VSC setup](#vsc-setup)
 - [How to get a working VM](#how-to-get-a-working-vm)
-- [How to install Docker](#how-to-install-docker)
-- [How to clone our git repo](#how-to-clone-our-git-repo)
 - [How to run it](#how-to-run-it)
 - [Why is this so complicated?](#why-is-this-so-complicated)
   - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
@@ -16,15 +16,33 @@
 # Prerequisites
 You will need
 - A personal computer (preferably a laptop so it is physically portable)
-- A bit of space (preferably a decent amount of storage space, like 32GB)
-  - You can purchase an external hard drive with 2 TB of space for under $50 nowadays, that's what I did
+- A bit of storage space (a few GB)
+  - You can purchase an external hard drive with 2 TB of space for under $50 if needed
 
-This is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
+> Note: this is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
 
 # Overview
-We are going to install a virtual machine (VM) onto your computer, which will use an operating system called Ubuntu (a Linux distribution). In that VM, we will install Docker and then clone our git repository. Finally, we will run our Docker container which will get you ready to go.
+The goal is to set you up to be able to write and run code using our full software stack. Rather than installing a virtual machine and each dependency manually, you only need
+- an IDE (place for you to write code)
+- Docker Desktop (a tool that lets you run that code as if you had a different computer)
+- The current Astrobotics repository
+
+> Note: you may, at some point, need a terminal that is not embedded in VSCode. Git Bash is a common choice. Additionally, a Linux VM may come in handy, so those instructions remain on this page as optional.
+
+# Download VSC and Docker
+https://code.visualstudio.com/download/
+
+https://docs.docker.com/desktop/install/mac-install/
+https://docs.docker.com/desktop/install/windows-install/
+https://docs.docker.com/desktop/install/linux-install/
+
+# VSC setup
+Turn on auto save
+Install remote development extension pack
+Clone repo in container volume
 
 # How to get a working VM
+*Optional*
 - Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
   - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer
 - Download the latest LTS (Long Term Service) version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
@@ -34,22 +52,9 @@ We are going to install a virtual machine (VM) onto your computer, which will us
   - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
 - Once it's done, you should have a fully functioning virtual machine!
 
-# How to install Docker
-Navigate to the Ubuntu Docker Engine page [here](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository). The rest of this section is merely supplementary to those instructions.
-
-- Install Docker Engine using `apt`
-  - Confirm it works with `sudo docker run hello-world`
-  - Relieve yourself of the need to use `sudo` for each docker command with `sudo usermod -aG docker $USER`, followed by a restart
-- [Install VSC](https://code.visualstudio.com/)
-- Install the dev containers extension in VSC
-  - [Helpful screenshot](https://drive.google.com/file/d/1TRckGB3BruRVE5MEdEnuyp_1G04xIk_R/view?usp=drive_link)
-
 > Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's just a GUI, but the CLI is plenty for us.
 
 > Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
-
-# How to clone our git repo
-Run `git clone` and paste the url of the current repository. Example: `git clone https://github.com/VTAstrobotics/PHOENIX.git`. You may need to authenticate via `gh auth login`.
 
 # How to run it
 - Run the `Open Folder in Container` using the VSC command palette (`ctrl+shift+p`) and select the repository's top folder
