@@ -10,7 +10,7 @@
   - [VSC setup](#vsc-setup)
   - [How to run it](#how-to-run-it)
   - [How to get a working VM](#how-to-get-a-working-vm)
-- [Why is this so complicated?](#why-is-this-so-complicated)
+- [What is all this stuff?](#what-is-all-this-stuff)
   - [Why Arduino IDE](#why-arduino-ide)
   - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
   - [Why Linux](#why-linux)
@@ -40,7 +40,7 @@ For our high-level programming, rather than installing a virtual machine and eac
 # Low-level programming
 Download [Arduino IDE](https://www.arduino.cc/en/software). Install it. Open it.
 
-Yes that's it.
+Yes, that's it.
 
 # High-level programming
 ## Download VSC and Docker
@@ -70,11 +70,11 @@ After you've cloned, you'll be in a running container. Next time though, launch 
 
 > Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
 
-# Why is this so complicated?
-The goal of this section is to provide an intuiton for this setup, to explain the need for all the software in this document.
+# What is all this stuff?
+The goal of this section is to provide an intuition for this setup and to explain the need for all the software in this document.
 
 ## Why Arduino IDE
-The most basic action of a robot is to move a motor. To do that, you just need to power the motor (assume brushed DC). But we'd also like to tell it to stop at some point, so we need some kind of input. You could stick your laptop on the robot (the input is the keyboard, the output a USB port). Obviously, there are several issues with that, so we use a [microcontroller](https://www.google.com/search?sca_esv=597300995&q=microcontroller&tbm=isch&source=lnms&prmd=isvnbmhtz&sa=X&ved=2ahUKEwjF64jz19ODAxXKIEQIHbHGBTgQ0pQJegQIDhAB&biw=1536&bih=726&dpr=1.25#imgrc=CYQrLHe_bsA61M) instead. A microcontroller is a small, lightweight computer designed to power motors and read sensor inputs.
+The most basic action of a robot is to move a motor. To do that, you just need to power the motor (assume brushed DC). But we'd also like to tell it to stop at some point, so we need some kind of input. You could stick your laptop on the robot (the input is the keyboard and the output is a USB port). Obviously, there are several issues with that, so we use a [microcontroller](https://www.google.com/search?sca_esv=597300995&q=microcontroller&tbm=isch&source=lnms&prmd=isvnbmhtz&sa=X&ved=2ahUKEwjF64jz19ODAxXKIEQIHbHGBTgQ0pQJegQIDhAB&biw=1536&bih=726&dpr=1.25#imgrc=CYQrLHe_bsA61M) instead. A microcontroller is a small, lightweight computer designed to power motors and read sensor inputs.
 
 We write code on our computer and then "copy" that code to the microcontroller, which will execute it. If our microcontroller is an Arduino, all we need is Arduino IDE.
 
@@ -82,7 +82,7 @@ So why can't we just use Arduino IDE and be done with it?
 
 ## Why we can't just use Arduino IDE for everything
 
-Some problems arise when we need to do more than move a motor or get some basic sensor data. For example, Arduinos can't really support real-time image processing.
+Some problems arise when we need to do more than move a motor or get some basic sensor data. For example, Arduinos can't support real-time image processing.
 
 So we need a bigger onboard computer, such as a Jetson Nano. The Jetson can do the heavy lifting and send the Arduino simple instructions to move motors (and vice versa: the Arduino can send sensor data to the Jetson).
 
@@ -102,23 +102,23 @@ Unless you have multiple computers **or** are already experienced with Linux **a
 So we need to virtualize, either via a VM or a container.
 
 ## Why containers
-A container is kind of like a virtual machine except it only virtualizes the software (OS and up). So your VM actually has pretend USB ports (which your real USB port data can be forwarded to), but a container just needs permission to use your real USB ports.
+A container is kind of like a virtual machine except it only virtualizes the software (OS and up). So your VM has pretend USB ports (to which your real USB port data can be forwarded), but a container just needs permission to use your real USB ports.
 
 Containers are the better choice here because they are faster, use much less space, are more *portable* (meaning they can run on almost any device), and accelerate development.
 
-For example, let's say there are 10 people on our software subteam, and I create this awesome feature that uses some new libraries and updates the versions of some current libraries. Then, I share my awesome code with the rest of the software subteam.
+For example, let's say after the software subteam is set up I create a feature that uses some new libraries and updates the versions of some current libraries. Then, I share my code with the rest of the software subteam.
 
 Now nobody besides me can compile anymore because nobody else has those updated dependencies. Now the whole subteam has to figure out which libraries—and which versions—I used, then download and install them on top of figuring out the correct versions of their existing libraries.
 
-There must be a solution to this. What if we all used the same machine? That way, when I share my code with you, I share the exact library updates I made, too.
+There must be a solution to this. What if we all used the same machine? That way, when I share my code with you, I share the library updates I made, too.
 
 We do this by putting the entire codebase in a container. You always have whatever dependencies you need because my updated code gave you my container, my machine.
 
 So containers make the setup process infinitely quicker and easier on top of saving you from headaches in the long run.
 
-> Note: we actually *need* containers because the Jetson Nano, our main onboard computer, can't run any version of Ubuntu compatible with ROS2, but Docker allows us to containerize and run whatever version of Ubuntu we want. To be honest, I don't fully understand why that works but running the same version of Ubuntu on the Jetson Nano doesn't. It's magic.
+> Note: we actually *need* containers because the Jetson Nano, our main onboard computer, can't run any version of Ubuntu compatible with ROS2, but Docker allows us to containerize and run whatever version of Ubuntu we want. I don't fully understand why that works but running the same version of Ubuntu on the Jetson Nano doesn't. It's magic.
 
-This is great, but how do you actually get the codebase with the container? And then how do you stay updated? How do you share your changes with the rest of the team?
+This is great, but how do you get the codebase with the container? And then how do you stay updated? How do you share your changes with the rest of the team?
 
 ## Why git
 Git is a version control software. Why re-explain the wheel? [Read this short article](https://geo-python-site.readthedocs.io/en/latest/lessons/L2/intro-to-GitHub.html) on why version control is great.
