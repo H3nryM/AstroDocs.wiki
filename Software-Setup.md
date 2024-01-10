@@ -4,14 +4,18 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Overview](#overview)
-- [Download VSC and Docker](#download-vsc-and-docker)
-- [VSC setup](#vsc-setup)
-- [How to run it](#how-to-run-it)
-- [How to get a working VM](#how-to-get-a-working-vm)
+- [Low-level programming](#low-level-programming)
+- [High-level programming](#high-level-programming)
+  - [Download VSC and Docker](#download-vsc-and-docker)
+  - [VSC setup](#vsc-setup)
+  - [How to run it](#how-to-run-it)
+  - [How to get a working VM](#how-to-get-a-working-vm)
 - [Why is this so complicated?](#why-is-this-so-complicated)
+  - [Why Arduino IDE](#why-arduino-ide)
   - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
+  - [Why Linux](#why-linux)
+  - [Why containers](#why-containers)
   - [Why git](#why-git)
-  - [Why Docker](#why-docker)
 
 # Prerequisites
 You will need
@@ -22,28 +26,36 @@ You will need
 > Note: you may, at some point, need a terminal that is not embedded in VSCode. Git Bash is a common choice. Additionally, a Linux VM may come in handy, so those instructions remain on this page as optional.
 
 # Overview
-The goal is to set you up to be able to write and run code using our full software stack. Rather than installing a virtual machine and each dependency manually, you only need
+The goal is to set you up to be able to write and run code using our software stack. It is divided into high-level programming and low-level programming. 
+
+For our low-level programming, all you need is an IDE to put code on a microcontroller.
+
+For our high-level programming, rather than installing a virtual machine and each dependency manually, you only need
 - an IDE (place for you to write code)
 - Docker Desktop (a tool that lets you run that code as if you had a different computer)
 - The current Astrobotics repository (our codebase)
 
 > Note: this is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
 
-# Download VSC and Docker
-Download [Visual Studio Code](https://code.visualstudio.com/download/)
+# Low-level programming
+Download [Arduino IDE](https://www.arduino.cc/en/software). Install it. Open it.
 
-Download Docker Desktop for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), or [Linux](https://docs.docker.com/desktop/install/linux-install/)
+Yes that's it.
 
-# VSC setup
-- Turn on auto save
+# High-level programming
+## Download VSC and Docker
+Download [Visual Studio Code](https://code.visualstudio.com/download/) and download Docker Desktop for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), or [Linux](https://docs.docker.com/desktop/install/linux-install/)
+
+## VSC setup
+- Turn on autosave
 - Install remote development extension pack
 - Clone repo (PHOENIX) in container volume
   - Choose the `main` branch. You can switch branches in the container itself.
 
-# How to run it
+## How to run it
 After you've cloned, you'll be in a running container. Next time though, launch Docker Desktop and run the container. Now, in VSC, select `Attach to Running Containers`.
 
-# How to get a working VM
+## How to get a working VM
 *Optional*
 - Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
   - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer
@@ -54,52 +66,65 @@ After you've cloned, you'll be in a running container. Next time though, launch 
   - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
 - Once it's done, you should have a fully functioning virtual machine!
 
-> Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's just a GUI, but the CLI is plenty for us.
+> Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's mostly just a GUI, but the CLI is plenty.
 
 > Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
 
 # Why is this so complicated?
-The most basic command you can give a robot is to make a motor move. To do that, all you need is some way to power the motor. You could stick your laptop on the robot, but there are several issues with that; namely, your laptop is not made to control a robot. Instead, we use a microcontroller. A microcontroller is a small, lightweight computer that can power many motors.
+The goal of this section is to provide an intuiton for this setup, to explain the need for all the software in this document.
 
-We write code on our computer and then "copy" that code to the microcontroller, which will execute it. If our chosen microcontroller is an Arduino, all we really need is to install Arduino IDE.
+## Why Arduino IDE
+The most basic action of a robot is to move a motor. To do that, you just need to power the motor (assume brushed DC). But we'd also like to tell it to stop at some point, so we need some kind of input. You could stick your laptop on the robot (the input is the keyboard, the output a USB port). Obviously, there are several issues with that, so we use a [microcontroller](https://www.google.com/search?sca_esv=597300995&q=microcontroller&tbm=isch&source=lnms&prmd=isvnbmhtz&sa=X&ved=2ahUKEwjF64jz19ODAxXKIEQIHbHGBTgQ0pQJegQIDhAB&biw=1536&bih=726&dpr=1.25#imgrc=CYQrLHe_bsA61M) instead. A microcontroller is a small, lightweight computer designed to power motors and read sensor inputs.
 
-So why can't we just do that?
+We write code on our computer and then "copy" that code to the microcontroller, which will execute it. If our microcontroller is an Arduino, all we need is Arduino IDE.
+
+So why can't we just use Arduino IDE and be done with it?
 
 ## Why we can't just use Arduino IDE for everything
 
-Some problems arise when we need to do more than move a motor. What about when we have to control multiple motors as part of multiple subsystems? Do image processing? Path planning? Many of these things need to be known to each other (for example, the drivetrain needs to receive data from the path planner). That is the role of ROS.
+Some problems arise when we need to do more than move a motor or get some basic sensor data. For example, Arduinos can't really support real-time image processing.
 
-ROS (Robot Operating System) is just like Windows or MacOS for a robot. You may think of it as a management tool or a script manager.
+So we need a bigger onboard computer, such as a Jetson Nano. The Jetson can do the heavy lifting and send the Arduino simple instructions to move motors (and vice versa: the Arduino can send sensor data to the Jetson).
 
-To use ROS, we need to use Linux. Technically, they have a Windows-compatible version, but it sucks for many reasons. To use Linux, your two options are
-1. Replace Windows or MacOS with Ubuntu
-2. Install Ubuntu on top of Windows or MacOS and let it think it is its own machine (a "virtual machine")
+As things get more complicated though, we need [abstraction](https://www.geeksforgeeks.org/why-are-abstractions-important-in-system-design/). That is the role of ROS: to help us live at a higher level of abstraction.
 
-Unless you are already experienced with Linux and have no need for Windows or MacOS-specific applications or have multiple computers, the first option is not suitable. It will do more harm than good.
+ROS (Robot Operating System) is just like Windows or MacOS for a robot. Like your OS, ROS is a management tool. It manages when a script ("node") runs ("spins") and facilitates inter-node communication.
 
-Linux has a steep learning curve, but it is worth it. Linux is an OS like Windows or Mac designed for programmers. It makes work as a programmer much faster and easier. Once you get used to it, you won't want to go back.
+## Why Linux
+To use ROS, we need to use a Linux distribution called Ubuntu. Technically, now they have a Windows-compatible version, but it's not viable. Linux has a steep learning curve, but it is worth it. Linux is an OS like Windows or Mac designed for programmers. It makes work as a programmer much faster and easier. Once you get used to it you won't want to go back.
 
-So we have a VM with Ubuntu, but why git?
+To use Linux, your options are
+1. Replace your OS with Ubuntu
+2. Install Ubuntu on top of your OS (virtualization)
+
+Unless you have multiple computers **or** are already experienced with Linux **and** have no need for Windows or MacOS-specific applications, the first option is not suitable. It will do more harm than good.
+
+So we need to virtualize, either via a VM or a container.
+
+## Why containers
+A container is kind of like a virtual machine except it only virtualizes the software (OS and up). So your VM actually has pretend USB ports (which your real USB port data can be forwarded to), but a container just needs permission to use your real USB ports.
+
+Containers are the better choice here because they are faster, use much less space, are more *portable* (meaning they can run on almost any device), and accelerate development.
+
+For example, let's say there are 10 people on our software subteam, and I create this awesome feature that uses some new libraries and updates the versions of some current libraries. Then, I share my awesome code with the rest of the software subteam.
+
+Now nobody besides me can compile anymore because nobody else has those updated dependencies. Now the whole subteam has to figure out which libraries—and which versions—I used, then download and install them on top of figuring out the correct versions of their existing libraries.
+
+There must be a solution to this. What if we all used the same machine? That way, when I share my code with you, I share the exact library updates I made, too.
+
+We do this by putting the entire codebase in a container. You always have whatever dependencies you need because my updated code gave you my container, my machine.
+
+So containers make the setup process infinitely quicker and easier on top of saving you from headaches in the long run.
+
+> Note: we actually *need* containers because the Jetson Nano, our main onboard computer, can't run any version of Ubuntu compatible with ROS2, but Docker allows us to containerize and run whatever version of Ubuntu we want. To be honest, I don't fully understand why that works but running the same version of Ubuntu on the Jetson Nano doesn't. It's magic.
+
+This is great, but how do you actually get the codebase with the container? And then how do you stay updated? How do you share your changes with the rest of the team?
 
 ## Why git
+Git is a version control software. Why re-explain the wheel? [Read this short article](https://geo-python-site.readthedocs.io/en/latest/lessons/L2/intro-to-GitHub.html) on why version control is great.
 
-Git is a version control software. I really can't do a better job explaining this than [this article does](https://geo-python-site.readthedocs.io/en/latest/lessons/L2/intro-to-GitHub.html).
+Since it's so short, it doesn't get into branching, but it's critical for teamwork. This is how multiple people can edit the same file simultaneously without overwriting each other.
 
-The one addition I'll make is that branching is incredibly important. This is how multiple people can edit the same file at the same time without ever overwriting each other. Of course, if both change the same line of code, when you try to combine them you will have two differing ideas on what that line should be. That's okay, we can deal with that later. Merge conflicts aren't usually too difficult to resolve.
+A branch gives you your own version of the codebase that you can change without affecting anyone else. Often, you'll make a branch for a specific feature, and when it's done, you'll merge and delete your branch. Everyone gets your changes once you've merged and they've pulled.
 
-So we need version control, but why Docker?
-
-## Why Docker
-Docker is a containerization tool, which is kind of like a virtual machine except it only virtualizes the software (OS and up). So your VM actually has pretend USB ports (which your real USB port data can be forwarded to), but a container just needs permission to use your real USB ports.
-
-We actually *need* Docker because the Jetson Nano, our main onboard computer, can't run any version of Ubuntu compatible with ROS2. Docker allows us to containerize and run whatever version of Ubuntu we want. To be honest, I don't fully understand why that works but running the same version of Ubuntu on the Jetson Nano doesn't. I mentioned that workaround in an interview, my interviewers laughed because they could relate and I ended up interning there.
-
-Docker is really good regardless of the silly need for it is that it makes our code *portable* (meaning it can run on any device), accelerates development, scalable, isolated, and lightweight.
-
-For example, let's say there are 10 people on our software subteam, and I branch and create this awesome feature that uses some new libraries and updates our version of current libraries. Now, I merge back to main and everyone else pulls. 
-
-Now none of you can compile because you don't have those updated dependencies. So all of you have to figure out which libraries I downloaded, download them, then figure out the new versions you need of your libraries and update those. Oh, and while you were doing that 2 other people also merged to main with their own changes.
-
-Instead, we containerize the entire codebase, so all the dependencies live in one place. You always have whatever dependencies you need, because they are managed by git and loaded in your container. Further, we can choose only the dependencies we need to go on the Jetson versus any other microcontroller, which will make our application in the end more lightweight.
-
-So you see, Docker makes the setup process infinitely quicker and easier, and you should be glad you don't have to download a zillion dependencies manually.
+Of course, if you and I both change the same line of code in different branches, and then I merge my change to main, when you try to merge we will have two differing ideas on what that line should be. That's okay. We can resolve what's called merge conflicts.
