@@ -47,13 +47,25 @@ Yes, that's it.
 Download [Visual Studio Code](https://code.visualstudio.com/download/) and download Docker Desktop for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), or [Linux](https://docs.docker.com/desktop/install/linux-install/)
 
 ## VSC setup
-- Turn on autosave
+- Turn on autosave (`File->Auto Save`)
 - Install remote development extension pack
-- Clone repo (PHOENIX) in container volume
-  - Choose the `main` branch. You can switch branches in the container itself.
+  - Go to the extension manager (`Ctrl + Shift + X`)
+  - Type "remote development"
+  - Select the Microsoft one (ID `ms-vscode-remote.vscode-remote-extensionpack`)
+  - Select install
+- Clone repository in container volume
+  - Open the command palette (`Ctrl + Shift + P`)
+  - Type "clone repository in container volume" and select the `Dev Containers` one
+  - Select the GitHub icon to search for "VTAstrobotics/" and the name of the repository, such as PHOENIX
+  - Choose the `main` branch. You can (and should) switch branches later (in the container itself)
+  - Wait.
+
+> Note: if the Docker daemon is not running, launch Docker Desktop and wait a few moments
 
 ## How to run it
 After you've cloned, you'll be in a running container. Next time though, launch Docker Desktop and run the container. Now, in VSC, select `Attach to Running Containers`.
+
+**Important:** Once you've finished, close VSCode to stop the container. Additionally, you must shut down Docker Engine through Docker Desktop (click the power button icon in the bottom-left corner) to reclaim your RAM. Otherwise, you are wasting resources and your computer will be slow!!
 
 ## How to get a working VM
 *Optional*
