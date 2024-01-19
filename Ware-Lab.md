@@ -5,3 +5,4 @@
 - [[Getting Your Badge]]
 - [[Getting Machine Shop Access]]
 - [[Getting Weld Lab Access]]
+- [[Getting Truck And Trailer Trained]]
