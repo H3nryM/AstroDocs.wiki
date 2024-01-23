@@ -60,7 +60,8 @@
 - [[Communication with UART]]
 - [[How To Flash A Jetson Nano]]
 - [[Creating A Basic Docker Container]]
-
+- [[Motor Interface]]
+- [[Writing a Bash Script to Run Docker]]
 ### [[Marketing]]
 - [[Social Media]]
 - [[Useful Marketing Tools]]
