@@ -42,6 +42,8 @@
 
 ### [[Manufacturing]]
 - [[3D Printing]]
+- [[Ware Lab Machine Shop]]
+  - [[Horizontal Bandsaw]]
 
 ### [[Electrical]]
 - [[Battery Safety]]
