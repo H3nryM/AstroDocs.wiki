@@ -104,3 +104,14 @@ and we’re done! To be clear, just that one last (very long) line is all you ne
 - `CMD /usr/local/bin/startup_cmds.`
 Just make sure this is at the end of the Dockerfile. The. Last. Line.
 
+
+# Run With a Keyboard Shortcut
+Go to keyboard shortcuts. Add new. Make whatever shortcut. Run the command. Lol.
+The only downside is to use another Dockerfile, you’d need to add another shortcut. So it’s great to have for the default testbot Dockerfile, but not much else.
+Running It (Putting It All Together)
+As mentioned in the intro, run
+./startup docker_driver (where docker_driver is the name of the Dockerfile)
+If prompted, type in password, let it run, and you’re good to go. You should now be able to run ros commands directly (i.e. ros2 run joy joy_node).
+And ctrl + D to exit
+
+
