@@ -32,5 +32,21 @@ To understand the content in this page, you should know how to use
   - [ready]
   - [ctrl + D to exit]
 
-## <a name="custom-tag">Whatever text you want</a>
+Let’s Get Started
+So you have a Dockerfile, but you’ve gotten tired of typing in docker build and docker run. Over and over. Now, we’ll shorten this to just one command. In fact, it’s so simple that you can turn this into a keyboard shortcut if you’d like.
+
+Writing the Basic Script
+Basic bash scripting is pretty easy. Since we don’t want to do anything too fancy, this is little more than a newline-separated (press enter) list of commands. Genuinely, all you need to do is:
+
+- Create a new text file with a list of commands that you want to run. Example:
+  - `docker build -t mytag .`
+  - `docker run mytag`
+- Now, tell Linux “hey, this file is a bash script” by using the shebang interpreter directive on the first line of the file.
+  - `#!/bin/bash`
+- Exit and save your file. Now make it an executable
+  - `chmod u+x your-text-file`
+- Run file
+  - `./your-text-file`
+And you’re done!
+
 
