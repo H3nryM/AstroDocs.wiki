@@ -13,7 +13,7 @@ To understand the content in this page, you should know how to use
 - Note that you do NOT need to know any bash :)
 
 # How this changed our process
--Before: 
+- Before: 
   - sudo docker build -t testbotdev -f dockerfile-name
   - [type in password]
   - [wait]
