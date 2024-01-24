@@ -8,6 +8,10 @@
   - [Tolerances](#tolerances)
 - [Usage](#usage)
   - [How to cut](#how-to-cut)
+    - [Setup](#setup)
+    - [Cut](#cut)
+    - [How to start/stop coolant](#how-to-startstop-coolant)
+    - [Post-process](#post-process)
   - [How to angle](#how-to-angle)
   - [How to shift the vice](#how-to-shift-the-vice)
 
@@ -38,6 +42,7 @@ To explain where things are, I'm going to call the
 
 
 ## How to cut
+### Setup
 - Raise the blade above the height of your workpiece
 - Rotate the big wheel counter-clockwise to allow room for your workpiece
 - Slide your workpiece in
@@ -50,29 +55,46 @@ To explain where things are, I'm going to call the
 - Slide your workpiece until it's aligned to the best of your ability
   - The longer part should be sticking out the left side of the machine (because that's where the pedestal is, but you can move it if needed)
 - Pull the big lever up to tighten your workpiece
+
+### Cut
 - Press the big green button to start the machine
 - Set the speed to a little over 200 for aluminum (~215) or a little below 100 for steel (~90) using the (bluish) knob
-- Flip up the small lever to let it fall
+- Wait 5-10 seconds for coolant to start flowing over the blade
+- Flip up the small lever to let the blade fall and cut
 - Wait for it to finish the cut and allow it to stop the blade automatically
+
+### How to start/stop coolant
+If you need to start or stop coolant flow, locate the two ball valves on the top of the bandsaw. Turn them 90°.
+
+### Post-process
 - Remove the portion of your workpiece on the right side
 - Wipe the coolant off it with a paper towel
 - Push down the big lever to release the rest of your workpiece
 - Remove the rest of your workpiece
 - Wipe the coolant off it with a paper towel
 - Clean up the machine
+- Debur your newly cut part
+  - If you have weld shop access, I recommend the belt sander
+
+Congrats!
 
 ## How to angle
 First, ensure you know [How to cut](#how-to-cut). This is just the additional directions.
 
 With the blade raised above the bed (and your workpiece, if it's in there already) and the small lever down,
-- Unlock the rotation by moving the large lever low on the right side of the machine
-- Pull the pin out that "zeros" the machine at 90° or 45°
-  - This is located sort of near the back of the machine
-  - It may be hard to move (cuz friction) so you might have to push and pull on the machine a little to allow it to slide freely
-- Move the whole thing to the desired angle
-- Lock using the large handle on the right side of the machine
-- Cut
-- Return it to 90°
+- [Setup](#setup)
+  - Unlock the rotation by moving the large lever low on the right side of the machine
+  - Pull the pin out that "zeros" the machine at 90° or 45°
+    - This is located sort of near the back of the machine
+    - It may be hard to move (cuz friction) so you might have to push and pull on the machine a little to allow it to slide freely
+  - Move the whole thing to the desired angle
+  - Lock using the large handle on the right side of the machine
+- [Cut](#cut)
+  - If your angle is not in a slot, make sure to e-stop at the bottom to avoid cutting the bed.
+- [Post-process](#post-process)
+  - Return it to 90°
+
+Congrats!
 
 ## How to shift the vice
 I don't know why you would need to do this. I think it's just to accommodate different shop configurations, but Jack tells me it's for left-handed people.
