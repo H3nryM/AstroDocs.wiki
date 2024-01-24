@@ -82,3 +82,4 @@ First Layer Defects:
 
 
 # Troubleshooting
+If you get a message saying `gui initialization failed fatal error exception catched: invalid string position` when trying to launch Bambu Studio, see [this issue](https://github.com/bambulab/BambuStudio/issues/2665#issuecomment-1899455919). Basically just remove `BambuStudio.conf` and `BambuNetworkEngine.conf`.
