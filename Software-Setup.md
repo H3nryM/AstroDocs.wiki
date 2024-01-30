@@ -47,7 +47,6 @@ Yes, that's it.
 Download [Visual Studio Code](https://code.visualstudio.com/download/) and download Docker Desktop for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), or [Linux](https://docs.docker.com/desktop/install/linux-install/)
 
 ## VSC setup
-- Turn on autosave (`File->Auto Save`)
 - Install remote development extension pack
   - Go to the extension manager (`Ctrl + Shift + X`)
   - Type "remote development"
