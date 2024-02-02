@@ -60,6 +60,8 @@ To explain where things are, I'm going to call the
 - Press the big green button to start the machine
 - Set the speed to a little over 200 for aluminum (~215) or a little below 100 for steel (~90) using the (bluish) knob
 - Wait 5-10 seconds for coolant to start flowing over the blade
+  - If it doesn't, verify the 2 ball valves on top of the machine are open and the pump is on (flick the lever up on the back of the control box)
+  - If the flow is mediocre, you may need to mix more coolant and refill. Ask Phil.
 - Flip up the small lever to let the blade fall and cut
 - Wait for it to finish the cut and allow it to stop the blade automatically
 
