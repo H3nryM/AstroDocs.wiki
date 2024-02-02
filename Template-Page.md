@@ -7,7 +7,7 @@
   - [Custom Small](#custom-tag)
 
 # Prerequisites
-To understand the content in this page, you should know how to
+To understand the content on this page, you should know how to
 - Read
 
 # No spaces in tag
