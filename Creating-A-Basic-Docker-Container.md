@@ -16,10 +16,12 @@ To understand the content on this page, you should know
 - The content of our [[Software Setup]] page, **especially the [Why containers](https://github.com/VTAstrobotics/Documentation/wiki/Software-Setup#why-containers) section**
 
 # Overview
+Our goal is simple: use ROS2 on a Jetson Nano to move a motor with a controller. Thus, this document should give you the necessary tools for understanding—and using—containerization on this team.
 
+That being said, I intend to explain [[Developer Containers]] on a separate page.
 
 # Writing a Dockerfile
-
+A Dockerfile is just a description of your container. With a virtual machine, you may have the Ubuntu 22.04 disk image installed on your machine running in VMWare with some custom settings. Dockerfiles is how you can do the same for containers, but you have significantly more freedom.
 
 # Building an image
 
