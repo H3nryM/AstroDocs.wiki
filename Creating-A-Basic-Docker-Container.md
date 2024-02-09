@@ -16,6 +16,8 @@
 - [Troubleshooting](#troubleshooting)
 - [Tips](#tips)
   - [Volume mount your code](#volume-mount-your-code)
+  - [Cleaning up](#cleaning-up)
+  - [Size reducing](#size-reducing)
 
 # Prerequisites
 To understand the content on this page, you should know
@@ -185,3 +187,15 @@ WORKDIR testbot_ws
 RUN /bin/echo -e "#!/bin/bash\ncolcon build --symlink-install\n. install/setup.bash\n/bin/bash" > ~/startup_cmds && chmod 777 ~/startup_cmds
 CMD ~/startup_cmds
 ```
+
+## Cleaning up
+To clean up dead images, run `docker image prune`
+To clean up dead containers, run `docker container prune`
+To clean up both, run `docker system prune`
+
+You can also attach the `-a` flag to any of these commands, but be careful, as you may have a lengthy rebuild next time.
+
+## Size reducing
+To reduce the size of our Docker image, often people will remove the `apt` cache (since it should be unnecessary in a container) using `RUN rm -rf /var/lib/apt/lists/*`
+
+Since Docker creates intermediary containers at each step, what’s commonly done is to `&&` this at the end of any `apt` command. See [this](https://stackoverflow.com/questions/61990329/benefits-of-repeated-apt-cache-cleans) for more.
