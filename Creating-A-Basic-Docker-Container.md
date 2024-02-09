@@ -14,6 +14,8 @@
 - [Building an image](#building-an-image)
 - [Running a container](#running-a-container)
 - [Troubleshooting](#troubleshooting)
+- [Tips](#tips)
+  - [Volume mount your code](#volume-mount-your-code)
 
 # Prerequisites
 To understand the content on this page, you should know
@@ -133,13 +135,50 @@ Building the image actually walks through the Dockerfile, pulling Ubuntu, instal
 > Note: if your Dockerfile is not named `Dockerfile`, you'll need to specify the name via `-f filename`
 
 # Running a container
+To run your image in a container, use the `docker run` command. You'll need to specify the name and tag of your image, such as `docker run my_awesome_image:test`.
 
-That's nice for static files, but what if you are modifying them? For example, let's say you are in your container and you realize that a variable `x` in your code needs to be negated. With this setup, you'd have to shut down your container, open the file, negate `x`, and rebuild the container before you could test it again. Or, you could make your modifications in the container, but it would only exist within that container and not persist across images. 
-
-Both choices are bad.
-
-Instead, we can volume mount this directory. Instead of making an entire copy, volume mounting simply accesses the files where they exist on the host file system. You can now edit these files directly within your container.
-
+Super useful flags
+- To actually be able to interact within it via a terminal, add `-it`
+- To automatically remove the container after you're done using it (your image remains untouched), add `--rm`
+- To communicate over your host's network, add `--net=host`
+- To name your container, add `--name my_awesome_container`
+- To access hardware, add `--privileged`
+- To access USB ports, add `-v /dev/bus/usb:/dev/bus/usb`
+  - To allow you to update your code within the container, volume mount your code as well! See [Volume mount your code](#volume-mount-your-code) for more.
 
 # Troubleshooting
 
+
+# Tips
+
+## Volume mount your code
+What we did—by copying our code into the container—can be the right choice if you never modify those files, but for code? Definitely not.
+
+For example, let's say you are in your container and you realize that a variable `x` in your code needs to be negated. With this setup, you'd have to shut down your container, open the file, negate `x`, and rebuild the container before you could test it again.
+
+Or, worse still, you could make your modifications in the container, but it would only exist within that container. Your host would not have your changes. If you deleted your container (i.e. `--rm`), those changes would be lost forever.
+
+So both choices are bad.
+
+Instead, we can volume mount this directory. Instead of making a copy of it all, volume mounting simply accesses the files where they exist on the host file system. This means you can edit these files directly within your container.
+
+How to do it? Quite simply with the `-v` flag given to `docker run`. Simply specify your host path to your code (absolute path preferred), followed by a colon, followed by the path to where you want your code to go. This might look like `-v /home/Documents/Astrobotics2022/testbot_ws:/testbot_ws`.
+
+Some modifications to your Dockerfile are needed. First, remove your `COPY` line. Next, use `RUN` to create an empty directory for your codebase. It is important this is the exact same name as we will specify in the last part of our `-v` flag.
+
+Next, remove the `colcon build` line. There is nothing to build in an empty directory. Finally, add `colcon build --symlink-install` to the beginning of your bash script. Your Dockerfile might resemble
+```Dockerfile
+FROM ros:humble-ros-base-jammy
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3 \
+    python3-pip \
+    && pip3 install setuptools==58.2.0 \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN mkdir testbot_ws
+WORKDIR testbot_ws
+
+RUN /bin/echo -e "#!/bin/bash\ncolcon build --symlink-install\n. install/setup.bash\n/bin/bash" > ~/startup_cmds && chmod 777 ~/startup_cmds
+CMD ~/startup_cmds
+```
