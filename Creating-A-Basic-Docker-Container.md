@@ -9,6 +9,8 @@
     - [Tags](#tags)
   - [Basic image setup](#basic-image-setup)
   - [Adding our files](#adding-our-files)
+  - [Building your workspace](#building-your-workspace)
+  - [Sourcing your workspace](#sourcing-your-workspace)
 - [Building an image](#building-an-image)
 - [Running a container](#running-a-container)
 - [Troubleshooting](#troubleshooting)
@@ -74,18 +76,65 @@ Instead, what if you just clone the repository on your host machine? Then you'd 
 
 This looks for `folder_name1` in the directory containing your Dockerfile and copies it to the current directory in your container. Since you haven't changed your container's directory yet, this would place the folder within your `root` directory and name it `folder_name2`.
 
-That's nice for static files, but what if you are modifying them? For example, let's say you are in your container and you realize that a variable `x` in your code needs to be negated. With this setup, you'd have to shut down your container, open the file, negate `x`, and rebuild the container before you could test it again. Or, you could make your modifications in the container, but it would only exist within that container and not persist across images. 
+If your workspace is `testbot_ws`, and it's in the same dir as your Dockerfile, then you'd append the line
+```Dockerfile
+COPY testbot_ws/ ./testbot_ws/
+```
+to your Dockerfile. You could now [build](#building-an-image) and [run](#running-a-container) with 100% functionality. The remainder of this section is to assist you in some (major) quality-of-life improvements. You'll learn a lot more about writing "real" Dockerfiles, too.
 
-Both choices are bad.
+## Building your workspace
+If you stopped before this section, you'd have to run `cd testbot_ws` followed by a `colcon build` command every single time you launched your container. That'd suck, especially when the codebase is large enough to take several minutes each time.
 
-Instead, we can volume mount this directory. Instead of making an entire copy, volume mounting simply accesses the files where they exist on the host file system. You can now edit these files directly within your container.
+If you're anything like me, you'd try
+```Dockerfile
+RUN cd testbot_ws
+RUN colcon build --symlink-install
+```
+And you'd get a nice big error for that. See, each line in a Dockerfile is a `layer`. Docker is quite smart, so it caches each layer as it builds your Dockerfile. Then, if you change line, say, 3 in your Dockerfile, it would not need to rerun lines 1 or 2. Unfortunately, it also runs each line in its own temporary Docker container. This means that your change of directory is worthless because you `cd` in a separate container from `colcon build`.
 
-This is not done within your Dockerfile, so we actually don't need to change anything here! See [Running a container](#running-a-container) for details on mounting.
+Docker has a simple command for this: `WORKDIR`. Just write `WORKDIR testbot_ws` (or the path to your directory in the image) in place of `RUN cd ...`.
+
+## Sourcing your workspace
+If you stopped before this section, you'd have to run `. install/setup.bash` every single time you launch your container. That's annoying. You might try `RUN . install/setup.bash`, but you'd find nothing changes for the same reason why `RUN cd ...` did not work earlier.
+
+We don't really need this to happen before we run our container, so we can actually tell Docker to run this specific command in our actual container. The way we do this is using the `CMD` keyword. If you only needed to run that single command, you could place `CMD . install/setup.bash` at the bottom of your Dockerfile. But you **cannot use this keyword multiple times.**
+
+If you needed multiple things run in your actual container (hint hint: you will), you should just place these in a bash script and pass that to CMD. Mine's called `startup_cmds`.
+
+`startup_cmds` might look like
+```sh
+#!/bin/bash
+. install/setup.bash
+/bin/bash
+```
+> Note: the trailing `/bin/bash` is so you can still get an interactive terminal.
+
+Your Dockerfile should now look like
+```Dockerfile
+FROM ros:humble-ros-base-jammy
+
+RUN apt-get update
+RUN apt-get install -y --no-install-recommends
+
+RUN pip3 install setuptools==58.2.0
+
+COPY testbot_ws/ ./testbot_ws/
+WORKDIR testbot_ws
+RUN colcon build --symlink-install
+
+CMD startup_cmds
+```
 
 # Building an image
 
 
 # Running a container
+
+That's nice for static files, but what if you are modifying them? For example, let's say you are in your container and you realize that a variable `x` in your code needs to be negated. With this setup, you'd have to shut down your container, open the file, negate `x`, and rebuild the container before you could test it again. Or, you could make your modifications in the container, but it would only exist within that container and not persist across images. 
+
+Both choices are bad.
+
+Instead, we can volume mount this directory. Instead of making an entire copy, volume mounting simply accesses the files where they exist on the host file system. You can now edit these files directly within your container.
 
 
 # Troubleshooting
