@@ -147,7 +147,11 @@ Super useful flags
   - To allow you to update your code within the container, volume mount your code as well! See [Volume mount your code](#volume-mount-your-code) for more.
 
 # Troubleshooting
-
+- If you get a message like `bash: ./startup: Permission denied`, just give yourself permission `sudo chmod u+x startup`.
+- If you need the container to respond to changes in the Dockerfile, rebuild.
+- `colcon build --symlink-install` adds shortcuts to `build/package_names`
+- according to [this forum post](https://answers.ros.org/question/396439/setuptoolsdeprecationwarning-setuppy-install-is-deprecated-use-build-and-pip-and-other-standards-based-tools/) you can downgrade `setuptools` to clear the easy_install error using `pip install setuptools==58.2.0` as this was last supported version.
+  - [Why was this deprecated?](https://github.com/pypa/packaging-problems/issues/530)
 
 # Tips
 
@@ -171,7 +175,6 @@ Next, remove the `colcon build` line. There is nothing to build in an empty dire
 FROM ros:humble-ros-base-jammy
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    python3 \
     python3-pip \
     && pip3 install setuptools==58.2.0 \
     && rm -rf /var/lib/apt/lists/*
