@@ -125,8 +125,12 @@ RUN colcon build --symlink-install
 CMD startup_cmds
 ```
 
-# Building an image
+> Note: a design choice one can make is to let Docker create the `startup_cmds` file (i.e. `RUN /bin/echo -e "#!/bin/bash\n. install/setup.bash\n/bin/bash" > ~startup_cmds && chmod 777 ~startup_cmds`). I don't know if this is better.
 
+# Building an image
+Building the image actually walks through the Dockerfile, pulling Ubuntu, installing libraries, building your code, etc. Therefore, it may take several minutes. Luckily, it is quite easy. Just run `docker build -t name:tag .` if your Dockerfile is in your current directory. You may choose `name:tag` to be anything you'd like in the format provided (i.e. `my_awesome_image:test`).
+
+> Note: if your Dockerfile is not named `Dockerfile`, you'll need to specify the name via `-f filename`
 
 # Running a container
 
