@@ -11,21 +11,24 @@
   - [Foundations account](#foundations-account)
   - [Engineering Fund (EF)](#engineering-fund-ef)
   - [Lockheed Martin (LMT) account](#lockheed-martin-lmt-account)
-- [Off-campus bank account](#off-campus-bank-account)
+- [Off-campus bank account (AstroBank)](#off-campus-bank-account-astro-bank)
 
 # Prerequisites
 To understand the content on this page, you should have access to the private [Resources folder](https://drive.google.com/drive/u/0/folders/1zaRPYj_Ak4goBTJT5B5RnEE38wrqAOLV).
 
 # Overview
-|Name|Direct Spend|Materials|Tools|Manufacturing|Merch|Plane Tickets|Rental Cars|Gas|Food|
-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|SEC EOF        |❌|✔️|✔️|✔️|❌|❌|❌|❌|❌|
-|SEC LNF        |❌|❌|❌|❌|❌|✔️|✔️|❌|❌|
-|AOE Foundations|❌|✔️|✔️|manu|merch|plane|car|gas|food|
-|AOE EF         |✔️|✔️|✔️|✔️|❌|❌|❌|❌|❌|
-|AOE LMT        |✔️|✔️|✔️|manu|merch|✔️|✔️|gas|food|
-|AstroBank      |✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
+|Name       |Direct Spend|Robot Materials|Tools|Manufacturing|Outreach Supplies|Merch|Plane Tickets|Rental Cars|Gas|Food|
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|EOF        |❌|✔️|✔️|❔|✔️|❌|❌|❌|❌|❌|
+|LNF        |❌|❌|❌|❌|❌|❌|✔️|✔️|❌|❌|
+|Foundations|❌|✔️|✔️|❔|✔️|✔️|❔|❔|❔|❔|
+|EF         |✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|
+|LMT        |✔️|✔️|✔️|❔|❔|❔|✔️|✔️|❔|❔|
+|AstroBank  |✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
+- if ❌ `Direct Spend`, it's via reimbursement only
+- `Tools` includes software
+- `Manufacturing` is like sending to a machine shop
 
 # Student Engineers' Council (SEC)
 ## Engineering Organization Fund (EOF)
@@ -36,4 +39,4 @@ To understand the content on this page, you should have access to the private [R
 ## Engineering Fund (EF)
 ## Lockheed Martin (LMT) account
 
-# Off-campus bank account
+# Off-campus bank account (AstroBank)
