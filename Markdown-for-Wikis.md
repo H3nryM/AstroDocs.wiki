@@ -67,3 +67,9 @@ Please note the empty lines after the `</summary>` and `</details>` closing tags
 `</details>`\
 ` `
 </details>
+
+Emojis: :robot:
+
+`Emojis: :robot:`
+
+You can find a complete list [here](https://gist.github.com/rxaviers/7360908).
