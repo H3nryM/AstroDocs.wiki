@@ -8,7 +8,7 @@
   - [Engineering Organization Fund (EOF)](#engineering-organization-fund-eof)
   - [Lynn Nystrom Fund (LNF)](#lynn-nystrom-fund-lnf)
 - [Aerospace and Ocean Engineering (AOE) Department](#aerospace-and-ocean-engineering-aoe-department)
-  - [Foundations account](#foundations-account)
+  - [Foundation account](#foundation-account)
   - [Engineering Fund (EF)](#engineering-fund-ef)
   - [Lockheed Martin (LMT) account](#lockheed-martin-lmt-account)
 - [Off-campus bank account (AstroBank)](#off-campus-bank-account-astro-bank)
@@ -17,14 +17,14 @@
 To understand the content on this page, you should have access to the private [Resources folder](https://drive.google.com/drive/u/0/folders/1zaRPYj_Ak4goBTJT5B5RnEE38wrqAOLV).
 
 # Overview
-|Name       |Direct Spend|Robot Materials|Tools|Manufacturing|Outreach Supplies|Merch|Plane Tickets|Rental Cars|Gas|Food|
-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|EOF        |❌|✔️|✔️|✓|✔️|❌|❌|❌|❌|❌|
-|LNF        |❌|❌|❌|❌|❌|❌|✔️|✔️|❌|❌|
-|Foundations|❌|✔️|✔️|✓|✔️|✔️|❔|❔|❔|☓|
-|EF         |✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|
-|LMT        |✔️|✔️|✔️|✓|✓|✓|✔️|✔️|❔|☓|
-|AstroBank  |✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
+|Name       |Direct Spend|Robot Materials|Tools|Manufacturing|Outreach Supplies|Merch|Plane Tickets|Rental Cars|Gas|Food|Registration Fees|
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|EOF       |❌|✔️|✔️|✓|✔️|❌|❌|❌|❌|❌|❌|
+|LNF       |❌|❌|❌|❌|❌|❌|✔️|✔️|❌|❌|✔️|
+|Foundation|❌|✔️|✔️|✓|✔️|✔️|❔|❔|❔|☓|✓|
+|EF        |✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|❌|
+|LMT       |✔️|✔️|✔️|✓|✓|✓|✔️|✔️|❔|☓|✓|
+|AstroBank |✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
 **Legend**
 - ✔️  Definite yes
@@ -40,10 +40,12 @@ To understand the content on this page, you should have access to the private [R
 
 # Student Engineers' Council (SEC)
 ## Engineering Organization Fund (EOF)
+Can reimburse directly to an individual or to the team's Foundation account. For some dumb reason that I don't understand they can only reimburse via check. No direct deposit.
 ## Lynn Nystrom Fund (LNF)
+Can only be reimbursed through the Foundation account. I *think* this is directly deposited.
 
 # Aerospace and Ocean Engineering (AOE) Department
-## Foundations account
+## Foundation account
 ## Engineering Fund (EF)
 ## Lockheed Martin (LMT) account
 
