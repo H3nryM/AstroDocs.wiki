@@ -19,13 +19,21 @@ To understand the content on this page, you should have access to the private [R
 # Overview
 |Name       |Direct Spend|Robot Materials|Tools|Manufacturing|Outreach Supplies|Merch|Plane Tickets|Rental Cars|Gas|Food|
 |:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|EOF        |❌|✔️|✔️|❔|✔️|❌|❌|❌|❌|❌|
+|EOF        |❌|✔️|✔️|✓|✔️|❌|❌|❌|❌|❌|
 |LNF        |❌|❌|❌|❌|❌|❌|✔️|✔️|❌|❌|
-|Foundations|❌|✔️|✔️|❔|✔️|✔️|❔|❔|❔|❔|
+|Foundations|❌|✔️|✔️|✓|✔️|✔️|❔|❔|❔|☓|
 |EF         |✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|
-|LMT        |✔️|✔️|✔️|❔|❔|❔|✔️|✔️|❔|❔|
+|LMT        |✔️|✔️|✔️|✓|✓|✓|✔️|✔️|❔|☓|
 |AstroBank  |✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
+**Legend**
+- ✔️  Definite yes
+- ❌  Definite no
+- ✓   Probably yes
+- ☓   Probably not
+- ❔  No idea
+
+**Notes**
 - if ❌ `Direct Spend`, it's via reimbursement only
 - `Tools` includes software
 - `Manufacturing` is like sending to a machine shop
