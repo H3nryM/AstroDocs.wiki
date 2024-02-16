@@ -1,25 +1,63 @@
 <h2 align="center">Objective: To show formatting examples & tips with Markdown.</h>
 
-`<h2 align="center">Objective: To show formatting examples & tips with Markdown.</h>`\
+***
+done by
+```
+<h2 align="center">Objective: To show formatting examples & tips with Markdown.</h>
+
+***
+```
+
 ### Table of Contents
 - [Big header](#big-header)
   - [Small header](#custom-tag)
 
-`### Table of Contents`\
-`- [Big header](#big-header)`\
-`  - [Small header](#custom-tag)`\
+```
+### Table of Contents
+- [Big header](#big-header)
+  - [Small header](#custom-tag)
+```
 ^^ two spaces
 
-# Big Header
-`# Big Header`\
-You can **bold**, _italicize_, ***both***, `code`, ~~strikethrough~~, <sub>subscript</sub>, <sup>superscript</sup>, and [hyperlink](https://google.com).\
-`You can **bold**, _italicize_, ***both***, ``code``, ~~strikethrough~~, <sub>subscript</sub>, <sup>superscript</sup>, and [hyperlink](https://google.com).`
+# Big header
+You can **bold**, _italicize_, ***both***, `code`, ~~strikethrough~~, <sub>subscript</sub>, <sup>superscript</sup>, and [hyperlink](https://google.com).
+
+```
+# Big header
+You can **bold**, _italicize_, ***both***, `code`, ~~strikethrough~~, <sub>subscript</sub>, <sup>superscript</sup>, and [hyperlink](https://google.com).
+```
+
+```python
+You can also format a block of code!
+It comes with a copy button on the right.
+And if you specify the language, syntax highlighting, too!
+For example, 
+for n in range(len(my_list)): print(n)
+is a line of Python
+```
+
+```
+```python
+You can also format a block of code!
+It comes with a copy button on the right.
+And if you specify the language, syntax highlighting, too!
+For example, 
+for n in range(len(my_list)): print(n)
+is a line of Python
+ ```
+```
 
 ## <a name="custom-tag">Well this isn't what the table of contents says the header would be</a>
-`## <a name="custom-tag">Well this isn't what the table of contents says the header would be</a>`
+(This is linked to by the "Small header" above)
+```
+## <a name="custom-tag">Well this isn't what the table of contents says the header would be</a>
+(This is linked to by the "Small header" above)
+```
 > You can also use block-quotes.
 
-`> You can also use block-quotes.`
+```
+> You can also use block-quotes.
+```
 
 # Understanding the table of contents
 The easiest way to make a link to a header within your page is to automatically let Markdown define out your tag.
@@ -46,12 +84,14 @@ The part after the `#` is your tag! (`im-so-cool`)
 EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.
 </details>
 
-`<details>`\
-  `<summary>HEADER</summary>`\
-` `\
-`EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.`\
-`</details>`\
-` `\
+```
+<details>
+  <summary>HEADER</summary>
+
+EXCESS TEXT / DETAILS GO HERE. You can use Markdown here too.
+</details>
+
+```
 Please note the empty lines after the `</summary>` and `</details>` closing tags.
 
 
@@ -70,6 +110,8 @@ Please note the empty lines after the `</summary>` and `</details>` closing tags
 
 Emojis: :robot:
 
-`Emojis: :robot:`
+```
+Emojis: :robot:
+```
 
 You can find a complete list [here](https://gist.github.com/rxaviers/7360908).
