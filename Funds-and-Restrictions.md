@@ -17,14 +17,14 @@
 To understand the content on this page, you should have access to the private [Resources folder](https://drive.google.com/drive/u/0/folders/1zaRPYj_Ak4goBTJT5B5RnEE38wrqAOLV).
 
 # Overview
-|Name       |Direct Spend|Robot Materials|Tools|Manufacturing|Outreach Supplies|Merch|Plane Tickets|Rental Cars|Gas|Food|Registration Fees|
-|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|EOF       |❌|✔️|✔️|✓|✔️|❌|❌|❌|❌|❌|❌|
-|LNF       |❌|❌|❌|❌|❌|❌|✔️|✔️|❌|❌|✔️|
-|Foundation|❌|✔️|✔️|✓|✔️|✔️|❔|❔|❔|☓|✓|
-|EF        |✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|❌|
-|LMT       |✔️|✔️|✔️|✓|✓|✓|✔️|✔️|❔|☓|✓|
-|AstroBank |✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
+|Name       |Direct Spend|Expires|Robot Materials|Tools|Manufacturing|Outreach Supplies|Merch|Plane Tickets|Rental Cars|Lodging|Gas|Food|Registration Fees|
+|:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|EOF       |❌|✔️|✔️|✔️|✓|✔️|❌|❌|❌|❌|❌|❌|❌|
+|LNF       |❌|✔️|❌|❌|❌|❌|❌|✔️|✔️|✔️|❌|❌|✔️|
+|Foundation|❌|❌|✔️|✔️|✓|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
+|EF        |✔️|✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|❌|❌|
+|LMT       |✔️|❌|✔️|✔️|✓|✓|✓|✔️|✔️|✔️|✓|✓|✓|
+|AstroBank |✔️|❌|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
 **Legend**
 - ✔️  Definite yes
@@ -34,9 +34,12 @@ To understand the content on this page, you should have access to the private [R
 - ❔  No idea
 
 **Notes**
-- if ❌ `Direct Spend`, it's via reimbursement only
+- If ❌ `Direct Spend`, it's via reimbursement only
+ - However, the Foundation can pre-pay Fleet rental cars or Enterprise in Christiansburg, competition registration fees, and airfare.
 - `Tools` includes software
-- `Manufacturing` is like sending to a machine shop
+- `Manufacturing` is like sending to a machine shop or paying for shop time
+- `EF` explicitly **banned Amazon** purchases
+- `EF` has a $10 minimum
 
 # Student Engineers' Council (SEC)
 ## Engineering Organization Fund (EOF)
