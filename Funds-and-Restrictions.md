@@ -23,7 +23,7 @@ To understand the content on this page, you should be on admin and thus have ac
 |LNF       |❌|✔️|❌|❌|❌|❌|❌|✔️|✔️|✔️|❌|❌|✔️|
 |Foundation|❌|❌|✔️|✔️|✓|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 |EF        |✔️|✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|❌|❌|
-|LMT       |✔️|❌|✔️|✔️|✓|✓|✓|✔️|✔️|✔️|✓|✓|✓|
+|LMT       |✔️|❌|✔️|✔️|✓|✓|❌|✔️|✔️|✔️|✓|✓|✓|
 |AstroBank |✔️|❌|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
 **Legend**
@@ -81,6 +81,8 @@ We interact with the Foundation through the AOE FSC, Erin. She handles a lot of 
 While the Foundation mostly operates off of reimbursement, it can pre-pay Fleet rental cars or Enterprise in Christiansburg, competition registration fees, and airfare. The treasurer should definitely schedule a meeting a few months in advance of any travel with the AOE FSC.
 
 > Note: We aren't even supposed to have a Foundation account. Since we are an RSO, we should just have an off-campus bank account.
+
+For travel, get a complete list of all students' names in a given AirBnB. Reimbursements can only be submitted AFTER travel is done.
 
 ## Engineering Fund (EF)
 The Engineering Fund is a **use-it-or-lose-it** annually awarded sponsorship for AOE design teams. We are in the AOE because of our faculty advisor, Dr. Shinpaugh. We usually get a few thousand.
