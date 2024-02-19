@@ -66,6 +66,8 @@ Download [Visual Studio Code](https://code.visualstudio.com/download/) and downl
 
 ## How to run it
 After you've cloned, you'll be in a running container. Next time though, launch Docker Desktop and run the container. Now, in VSC, select `Attach to Running Containers`.
+  - Open the command palette ('Ctrl + Shift + P')
+  - Type "Attach to Running Containers" 
 
 **Important:** Once you've finished, close VSCode to stop the container. Additionally, you must shut down Docker Engine through Docker Desktop (click the power button icon in the bottom-left corner) to reclaim your RAM. Otherwise, you are wasting resources and your computer will be slow!!
 
