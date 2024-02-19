@@ -86,6 +86,7 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 7. Finally, run `usbipd attach --wsl --busid` followed by the same bus id.
 8. Verify the dev container has access to this device (you may try `lsusb` or similar).
 
+> Note: You will have to repeat steps **4, 6, 7** each time you reconnect a usb device, as it will have a unique bus id. For a new usb device, you'll have to repeat step **5** as well.
 
 ## How to get a working VM
 *Optional*
