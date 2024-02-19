@@ -9,6 +9,7 @@
   - [Download VSC and Docker](#download-vsc-and-docker)
   - [VSC setup](#vsc-setup)
   - [How to run it](#how-to-run-it)
+  - [USB devices in dev container](#usb-devices-in-dev-container)
   - [How to get a working VM](#how-to-get-a-working-vm)
 - [What is all this stuff?](#what-is-all-this-stuff)
   - [Why Arduino IDE](#why-arduino-ide)
@@ -65,6 +66,26 @@ Download [Visual Studio Code](https://code.visualstudio.com/download/) and downl
 After you've cloned, you'll be in a running container. Next time though, launch Docker Desktop and run the container. Now, in VSC, select `Attach to Running Containers`.
 
 **Important:** Once you've finished, close VSCode to stop the container. Additionally, you must shut down Docker Engine through Docker Desktop (click the power button icon in the bottom-left corner) to reclaim your RAM. Otherwise, you are wasting resources and your computer will be slow!!
+
+## USB devices in dev container
+### Windows
+Windows sucks.
+
+Now that we've established that basic fact of life, open PowerShell in Administrator mode by pressing `Super + X` and selecting "Windows Powershell (<ins>A</ins>dmin)"
+
+Type `wsl --install` to install WSL2. You will be prompted to create a username and password.
+
+Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/connect-usb) to set up your WSL with a 3rd party app that allows Window's terrible software to actually use USB. I'll reproduce the steps basic steps below.
+
+1. Download the `.msi` [here](https://github.com/dorssel/usbipd-win/releases).
+2. Install it.
+3. Connect a USB device, such as an Xbox controller.
+4. In an administrator PS run `usbipd list`. You should see your device listed.
+5. Run `usbipd bind --busid` followed by the bus id associated with your device listed previously. Mine was `1-2`.
+6. Launch the dev container. 
+7. Finally, run `usbipd attach --wsl --busid` followed by the same bus id.
+8. Verify the dev container has access to this device (you may try `lsusb` or similar).
+
 
 ## How to get a working VM
 *Optional*
