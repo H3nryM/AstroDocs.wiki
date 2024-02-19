@@ -85,9 +85,9 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 2. Install it.
 3. Connect a USB device, such as an Xbox controller.
 4. In an administrator PS run `usbipd list`. You should see your device listed.
-5. Run `usbipd bind --busid` followed by the bus id associated with your device listed previously. Mine was `1-2`.
+5. Run `usbipd bind --busid` followed by the bus id associated with your device listed previously. Mine was `1-2`. You may need to add `--force` after your bus id. 
 6. [Launch the dev container](#how-to-run-it). 
-7. Finally, run `usbipd attach --wsl --busid` followed by the same bus id.
+7. Finally, run `usbipd attach --wsl --busid` followed by the same bus id. You may need to unplug and replug your USB. 
 8. Verify the dev container has access to this device (you may try `lsusb` or similar).
 
 > Note: You will have to repeat steps **4, 6, 7** each time you reconnect a usb device, as it will have a unique bus id. For a new usb device, you'll have to repeat step **5** as well.
