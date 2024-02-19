@@ -102,4 +102,6 @@ The beauty of the AstroBank account is that we can buy things today without reim
 To spend, you either need a debit or credit card. It will be in your name. To gain access, you must go to the Wells Fargo 
  branch in Blacksburg with another person whose name is on the account. Then you can get a card. So, before you graduate, you must ensure someone else has access to the account!
 
+To receive more donations, you should instruct sponsors to donate via [the Student Affairs online giving page](https://apps.es.vt.edu/onlinegiving/gift) and then [selecting Astrobotics at Virginia Tech](https://drive.google.com/file/d/15LUr-JbXF7Z0Q04bGIv213Ux6NWQyjyl/view?usp=drive_link). Though this adds delays over receiving directly to the bank account, I'm not sure if that would let corporations get their tax write-offs, so I've always just gone through Student Affairs.
+
 See more information [here](https://docs.google.com/document/d/1K3_3wvMUxRXbP9151A7D1AO9_61de5KfhY77a5mWNEA/edit#heading=h.y5ln325dzch).
