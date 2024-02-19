@@ -10,6 +10,8 @@
   - [VSC setup](#vsc-setup)
   - [How to run it](#how-to-run-it)
   - [USB devices in dev container](#usb-devices-in-dev-container)
+    - [Windows USB setup](#windows-usb-setup)
+    - [Linux USB setup](#linux-usb-setup)
   - [How to get a working VM](#how-to-get-a-working-vm)
 - [What is all this stuff?](#what-is-all-this-stuff)
   - [Why Arduino IDE](#why-arduino-ide)
@@ -68,7 +70,7 @@ After you've cloned, you'll be in a running container. Next time though, launch 
 **Important:** Once you've finished, close VSCode to stop the container. Additionally, you must shut down Docker Engine through Docker Desktop (click the power button icon in the bottom-left corner) to reclaim your RAM. Otherwise, you are wasting resources and your computer will be slow!!
 
 ## USB devices in dev container
-### Windows
+### Windows USB setup
 Windows sucks.
 
 Now that we've established that basic fact of life, open PowerShell in Administrator mode by pressing `Super + X` and selecting "Windows Powershell (<ins>A</ins>dmin)"
@@ -87,6 +89,9 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 8. Verify the dev container has access to this device (you may try `lsusb` or similar).
 
 > Note: You will have to repeat steps **4, 6, 7** each time you reconnect a usb device, as it will have a unique bus id. For a new usb device, you'll have to repeat step **5** as well.
+
+### Linux USB setup
+If you have a Linux host, you don't need to do anything. The `devcontainer.json` file should start the container with the appropriate flags to share USB devices.
 
 ## How to get a working VM
 *Optional*
