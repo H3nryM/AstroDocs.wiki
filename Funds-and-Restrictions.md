@@ -23,7 +23,7 @@ To understand the content on this page, you should be on admin and thus have ac
 |LNF       |❌|✔️|❌|❌|❌|❌|❌|✔️|✔️|✔️|❌|❌|✔️|
 |Foundation|❌|❌|✔️|✔️|✓|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 |EF        |✔️|✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|❌|❌|
-|LMT       |✔️|❌|✔️|✔️|✓|✓|❌|✔️|✔️|✔️|✓|✓|✓|
+|LMT       |✔️|❌|✔️|✔️|✓|✓|❌|✔️|✔️|✔️|✓|✓|✔️|
 |AstroBank |✔️|❌|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
 **Legend**
@@ -78,7 +78,7 @@ The AOE Financial Services Coordinator (FSC), Erin, is your main point of contac
 
 We interact with the Foundation through the AOE FSC, Erin. She handles a lot of back-and-forth with them so we don't have to. **To spend, see [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm).**
 
-While the Foundation mostly operates off of reimbursement, it can pre-pay Fleet rental cars or Enterprise in Christiansburg, competition registration fees, and airfare. The treasurer should definitely schedule a meeting a few months in advance of any travel with the AOE FSC.
+While the Foundation mostly operates off of reimbursement, it can pre-pay Fleet rental cars or Enterprise in Christiansburg, competition registration fees, and airfare. The treasurer should schedule a meeting a few months in advance of any travel with the AOE FSC.
 
 > Note: We aren't even supposed to have a Foundation account. Since we are an RSO, we should just have an off-campus bank account.
 
@@ -94,7 +94,7 @@ Please note the EF
 To spend, use the AOE order form linked in [this document](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit).
 
 ## Lockheed Martin (LMT) account
-I'm pretty sure this is exactly like [the Foundation account](#foundation-account) except we can also direct spend using the aforementioned AOE order form, which can be found [here](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit).
+I'm pretty sure this is exactly like [the Foundation account](#foundation-account) except we can also direct spend using the aforementioned AOE order form, which can be found [here](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit). Note that the direct spend for travel is the same (i.e. it can only prepay registration, airfare, and some specific rental cars).
 
 # Off-campus bank account (AstroBank)
 In the summer of 2023, Student Affairs informed the team of pending donations. To receive, we needed to open a bank account for our organization. We registered an EIN number and opened an account with Wells Fargo in October. By December, the funds had been transferred.
