@@ -35,6 +35,7 @@ To understand the content on this page, you should be on admin and thus have ac
 
 **Notes**
 - If ❌ `Direct Spend`, it's via reimbursement only
+  - `LMT` can only direct spend engineering costs (not most travel costs, see [below](#lockheed-martin-lmt-account))
 - `Tools` includes software
 - `Manufacturing` is like sending to a machine shop or paying for shop time
 
