@@ -9,7 +9,7 @@ Since that folder is large, the [[Private Resource Directory]] aims to help you 
 - [[Private Resource Directory]]
 - [[PM Advice]]
 - [[PMP Advice]]
-- [[STEM Advice]]
+- [[Outreach Advice]]
 - [[PD Advice]]
 - [[Money]]
   - [[Funds and Restrictions]]
