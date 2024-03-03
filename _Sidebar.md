@@ -85,5 +85,7 @@
 - [[Private Resource Directory]]
 - [[PM Advice]]
 - [[PMP Advice]]
+- [[STEM Advice]]
+- [[PD Advice]]
 - [[Money]]
   - [[Funds and Restrictions]]
