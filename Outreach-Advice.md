@@ -4,6 +4,8 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Submission](#submission)
+- [Timeline](#timeline)
+- [Writing the report](#writing-the-report)
 
 # Prerequisites
 Before reading this page, read [the guidebook](https://www.nasa.gov/wp-content/uploads/2023/09/a-lunabotics-2024-guidebook-draft-ver-2.0-09.12.2023.pdf) posted on the [Lunabotics site](https://www.nasa.gov/learning-resources/lunabotics-challenge/) because this is only supplemental material to it.
@@ -21,3 +23,7 @@ It is a little janky, but at least clear what to do. You upload the document, cl
 
 Never one to trust Gateway (or NASA for that matter), I also uploaded the documents to the application and emailed them to Amanda, our point of contact.
 
+# Timeline
+
+
+# Writing the report
