@@ -58,7 +58,9 @@ Submit a request for funding using the links they send to you via email. Join th
 Historically, they had a funding packet, a brief PDF filled with all the need-to-know information about their funds. I was a big fan of it. It seems, though, they have decided to remove it from their website. I have the 2022 packet saved [here](https://drive.google.com/file/d/1LVqZmAeNhXRsVVrLfAUGmAtqi2M_8sud/view?usp=drive_link), which you may choose to reference lacking alternatives.
 
 ## Engineering Organization Fund (EOF)
-Can reimburse directly to an individual or to the team's Foundation account. For some dumb reason that I don't understand they can only reimburse via check. No direct deposit.
+Can reimburse directly to an individual or to the team's Foundation account. ~~For some dumb reason that I don't understand they can only reimburse via check. No direct deposit.~~ They can now reimburse via direct deposit!! Directions on how to set that up will be provided when we learn how.
+
+Does not fund any promotional items.
 
 Reimbursements are submitted via [the form](https://www.sec.vt.edu/philanthropy/funds/reimbursements.html) on the [SEC's website](https://www.sec.vt.edu/).
 
@@ -66,6 +68,8 @@ I recommend purchasing the item, reimbursing yourself via the Foundation account
 
 ## Lynn Nystrom Fund (LNF)
 It can only be reimbursed through the Foundation account. I *think* this is directly deposited.
+
+Does not fund gas, food, or promotional items.
 
 # Aerospace and Ocean Engineering (AOE) Department
 The AOE Financial Services Coordinator (FSC), Erin, is your main point of contact with the AOE department funds. She is your biggest advocate! Her email address is on [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm) in the Resources folder.
