@@ -5,6 +5,7 @@
 - [Prerequisites](#prerequisites)
 - [Submission](#submission)
 - [Timeline](#timeline)
+- [Presentation Creation](#Presentation-creation)
 - [Writing the report](#writing-the-report)
 
 # Prerequisites
@@ -29,7 +30,8 @@ Begin thinking about outreach opportunities as soon as possible! For the 2023-20
 Secondly, for our presentation style outreach event, Maddi reached out to the Coding Club faculty member at Blacksburg Middle School in early February. She just went to the school directory to see what teacher may want to host us and reached out via email. Then it was set up and took place the last week in February before the report was due. 
 
 While this may seem like it was quick and easy, make sure to get started on this as early as possible to minimize stress and maximize options. 
-#Presentation Creation 
+
+# Presentation Creation 
 The slides for the presentation were created in Google Slides using a premade theme found online. Then, slides were added according to the information Lunabotics requires such as an "About Us" section with pictures of the robot or last year's robot if before production, NASA Careers, how they can get involved in STEM at their current level, and what they need to achieve to work for NASA in the future. At the end of the slides, there needs to be a form for students to fill out that will help with the report. In the form, there MUST be questions such as gender, grade level, ethnicity, and various questions about the quality of the presentation itself including feedback on the slides and the presenters. Make sure these slides and the form can be accessed by anyone, not only students in Virginia Tech. 
 
 # Writing the report
