@@ -13,6 +13,17 @@ Before reading this page, read [the guidebook](https://www.nasa.gov/wp-content/u
 
 The 2023–2024 outreach report can be found in [this folder](https://drive.google.com/drive/folders/1vNnNnM9W2f4tlKCu80mkjH98xBbd85Fw?usp=drive_link).
 
+# Activity
+For the hands on activity it is best not to go for a premeditated lesson plan and instead have an activity that will be engaging and achievable for the kids. The hardest part is getting the kids attention not teaching them things so it is best to do something that the kids will enjoy and take educational opportunities as they come.
+
+Some examples of things we did with the FLL kids:
+
+Sumo bots:
+Students build and program lego robots to try to push each others robots outside the ring. The mentors also built robots for the kids to compete against. This served to show students new ideas (color sensors, loops, gear ratios) they could use, which they did. 
+
+Drawing robots:
+Students built and programed lego robots to use markers attached to their robots to draw things on a large piece of paper. The great thing about this activity is it's very achievable but there is lots of room for the kids to be creative. Something else that happened with this activity was once one group did something all the other groups were inspired to do something similar and the mentors could get the group that did the thing to teach how they did it. 
+
 # Submission
 For the 2023–2024 STEM Engagement Report, they created a new way to submit. Instead of just uploading the file with a naming convention they changed halfway through the year without ever releasing a guidebook, the team lead now receives an email with a link to a "Deliverable" interface to submit.
 
