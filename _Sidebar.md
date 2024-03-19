@@ -63,6 +63,9 @@
 - [[Motor Interface]]
 - [[Writing a Bash Script to Run Docker]]
 - [[Getting RVIZ output from a realsense on a Jetson]]
+- [[Using A realsense camera in a docker container running ROS]]
+
+
 ### [[Marketing]]
 - [[Social Media]]
 - [[Useful Marketing Tools]]
