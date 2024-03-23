@@ -19,13 +19,19 @@ Open two separate terminals on the Jetson Nano. We will call these Terminal1 and
 
 ## Terminal1
 Use the following command to navigate to the directory where our startup files are: 
-```cd Documents/Astrobotics2022/dfiles/```
+```
+cd Documents/Astrobotics2022/dfiles/
+```
 
 Now launch the drivetrain file. After you hit enter, you will be prompted for a password--enter the Jetson Nano user password:
-```./startup docker_drivetrain```
+```
+./startup docker_drivetrain
+```
 
 Once docker_drivetrain has finished starting up, run the ROS2 joy node to read and interpret the input from the Xbox controller:
-```ros2 run joy joy_node```
+```
+ros2 run joy joy_node
+```
 Once it's done, it should output some text in the terminal indicating that it started successfully. It should start with, “Opened joystick: PDP Xbox 360…”
 
 Now we can move on to Terminal2.
@@ -34,17 +40,25 @@ Now we can move on to Terminal2.
 In Terminal2, follow the same initial startup process as Terminal1:
 
 Use the following command to navigate to the directory where our startup files are: 
-```cd Documents/Astrobotics2022/dfiles/```
+```
+cd Documents/Astrobotics2022/dfiles/
+```
 
 Now launch the drivetrain file. After you hit enter, you will be prompted for a password--enter the Jetson Nano user password:
-```./startup docker_drivetrain```
+```
+./startup docker_drivetrain
+```
 
 Run the following command to check that it is detecting the joy node:
-```ros2 topic list```
+```
+ros2 topic list
+```
 It should return a few items. Check that "/joy" is among them. 
 
 Start teleop to control the robot:
-```ros2 run teleop drivetrain```
+```
+ros2 run teleop drivetrain
+```
 
 You should now be able to control the robot using the buttons and joysticks on the Xbox controller.
 
