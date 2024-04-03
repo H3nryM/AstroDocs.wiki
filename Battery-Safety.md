@@ -34,4 +34,4 @@ None needed.
 ## <a name="connections">Connecting to the Battery</a>
 ## <a name="storage">Battery Storage</a>
 ## <a name="charging">Battery Charging</a>
-See [here](https://docs.google.com/document/d/1qr5ral3mODAKEtLZy0p7xjbgo5y_LMNmsvl073Ho62o/edit#heading=h.gjdgxs) (will make full wiki page later).
+See [here](https://docs.google.com/document/d/19Bbb4seeryKt426gctXzSVHATHIj-gh90sohDzyoknM/edit?usp=sharing) (will make full wiki page later).
