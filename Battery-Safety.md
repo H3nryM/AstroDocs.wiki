@@ -19,7 +19,8 @@
 None needed.
 
 # <a name="overview">Overview of LiPo Batteries</a>
-![lipo-diagram](https://drive.google.com/file/d/19trAEWFtWiA546G9ZQJ6_JlbMqfjKT0I/view?usp=sharing)
+[lipo-diagram](https://drive.google.com/file/d/19trAEWFtWiA546G9ZQJ6_JlbMqfjKT0I/view?usp=sharing)
+[Safety slides](https://docs.google.com/presentation/d/1xSD1pNBgsGMbw58G78058Gxl7zQH-2qxxHbayBaBc1w/edit#slide=id.p11)
 
 # <a name="specs">LiPo Specifications</a>
 ## <a name="S-spec">S Specification</a>
