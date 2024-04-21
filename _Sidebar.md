@@ -22,6 +22,7 @@
 - [[What Is The Competition?]]
 - [[Guidebook Summary]]
 - [[Logistics]]
+- [[Registering with Fleet Services]]
 
 ### [[Ware Lab]]
 - [[Getting Your Badge]]
