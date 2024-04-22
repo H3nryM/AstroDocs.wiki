@@ -24,6 +24,7 @@ Fill out the information. Some notes that might help:
 - Fund Manager Name: [Cory Thompson](https://www.aoe.vt.edu/people/staff/corythompson.html)
 - Fund Manager Phone: 540-231-9057
 - Fund Manager Email: coryt10@vt.edu
+- You can leave the Comments section blank.
 
 Submit your registration information.
 
