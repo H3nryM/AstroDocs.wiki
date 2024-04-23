@@ -45,6 +45,7 @@
 - [[3D Printing]]
 - [[Ware Lab Machine Shop]]
   - [[Horizontal Bandsaw]]
+- [[Water Jet]]
 
 ### [[Electrical]]
 - [[Battery Safety]]
