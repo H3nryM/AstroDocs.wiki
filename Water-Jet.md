@@ -35,6 +35,14 @@ To make a reservation, email the AEDL manager, [Bob Schoner](https://www.aoe.vt.
 ## Machine setup
 To power on the machine, reference [the aforementioned training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link) **BUT DO NOT DO STEP 6.** Also, a new water valve was added at the bottom. The air valve to the machine is on the right.
 
+<details>
+  <summary>Reproduced steps without pictures</summary>
+
+1. Raise (upper left) switch to ON position
+2. Raise (lower left) switch to ON position
+3. Turn switch (upper right) to ON position. Please do not forcibly over-turn it. It is already breaking from students turning it past the ON position.
+</details>
+
 ## FlowPATH setup
 
 
@@ -57,4 +65,4 @@ Then, deburr edges with a deburring tool.
 Reverse the [Setup](#Setup) steps.
 
 # Tips
-
+> Note: FlowCUT will generate an estimated cut time. Even if everything goes perfectly and you don't need to stop the machine, it can be inaccurate over a long period of time. It estimated 76:48 for a cut that took about 100 minutes uninterrupted.
