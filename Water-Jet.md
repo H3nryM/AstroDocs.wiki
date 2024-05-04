@@ -85,7 +85,7 @@ Since the machine operates in imperial units (i.e. inches), if your DXF was expo
 
 Before you open the DXF file, select the right system of units (Imperial or SI) by choosing "Inch" or "Millimeter" in the bottom left corner of FlowPATH. For example, if your DXF was exported in centimeters, select "Millimeter".
 
-Open your DXF. It is now being interpreted in whatever unit you selected. So, to continue the example, if my part is 30 cm long, it is now reading as 30 mm long.
+Open your DXF using `File -> Open`. It is now being interpreted in whatever unit you selected. So, to continue the example, if my part is 30 cm long, it is now reading as 30 mm long.
 
 Change the unit back to Imperial by selecting "Inch" in the bottom left corner of FlowPATH. So my part is now displayed at 1.18 inches long.
 
@@ -100,7 +100,9 @@ Move your DXF onto the grid. This represents the water jet's bed, where the bott
 
 Select all cut lines using the button at the top of the screen. Then, choose the intensity of cut by clicking a preset at the bottom left. I used magenta (80) for 1/16" and 1/8" 6061 aluminum.
 
-Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen. Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
+Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen.
+
+Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
 
 ## FlowCUT
 Launch FlowCUT and open your path (`.ord` file).
@@ -108,6 +110,16 @@ Launch FlowCUT and open your path (`.ord` file).
 Confirm that all three green buttons on the computer (beneath the screen) are illuminated. If the "driver power" one is not illuminated, push it once. Confirm that no red emergency stop buttons are depressed.
 
 Click on the XY home button and select "Go to machine home" to go to the machine's preset home. It will zero off of its limit switches, so this is a critical step.
+
+Now, with the machine in LOW JOG MODE, raise the Z axis using the page up (`pg up`) button on the keyboard until it is definitely above your material. Now you may use high jog mode to move the XY axes to find a zero position. Use the arrow keys to move XY. You will see this movement on FlowCUT as a trail of red circles.
+
+Once you have found your home, select the same XY home button on the FlowCUT GUI. Choose `Set current position as user home`. This will set your X, Y, and Z positions as the home position. Your Z should still be too high.
+
+Now, verify your home by moving the head using the arrow keys to trace the profile. Confirm that the entire part fits on your material and that it does not interfere with clamps or weights on your material at any point. If not, I recommend selecting the XY home button and `Go to user-defined home`. Now, move your XY position to fix the issue you found. Repeat this until you have found an appropriate XY home position.
+
+To set your Z home, locate the Z home piece of metal. This piece's thickness is the gap recommended between the tool head and the material. In LOW JOG MODE, lower your Z axis until it is quite close to the material. Try to slide the Z-setting piece underneath the tool head. It should not fit. Tap `pg up` and continue trying to slide the Z-setting piece underneath the tool head. Once you can, you have located your Z-home. Set the home once again using the exact same procedure as before.
+
+> Note: Do NOT lower the Z axis with the Z-setting piece directly underneath it. This can shove the tool head up in the machine, which can mean the machine's hard stop does not allow you to get low enough to reach the material. To fix it, you have to open the tool head, remove this piece, and mount it in a vice to slide these rings on it back to their proper location. Ask Bob for help because you are not allowed to do this.
 
 
 
@@ -131,6 +143,13 @@ Then, deburr edges with a deburring tool.
 Reverse the [Setup](#Setup) steps. Write the displayed number of machine hours (look for the dial on the electrical box).
 
 # Tips
-> Note: FlowCUT will generate an estimated cut time. Even if everything goes perfectly and you don't need to stop the machine, it can be inaccurate over a long period of time. It estimated 76:48 for a cut that took about 100 minutes (uninterrupted).
+BE VERY CAREFUL NOT TO DROP ANYTHING IN THE TANK. It is as deep as it looks, so it is not fun to fish for a lost part, clamp, etc.
 
-I guess be careful that FlowPATH doesn't randomly distort your part since it seems that happened once (while using a linear pattern to cut 4).
+FlowCUT will generate an estimated cut time. Even if everything goes perfectly and you don't need to stop the machine, it can be inaccurate over a long period of time. It estimated 76:48 for a cut that took about 100 minutes (uninterrupted).
+
+I guess be careful that FlowPATH doesn't randomly distort your part since it seems that happened once (while using a linear pattern to cut 4). Not sure what happened to distort the part.
+
+If your XY home is above no material or only a small amount of material, it may be easier to set your Z home elsewhere. To do this, raise the Z in LOW JOG MODE and then move the XY position to a comfortable location to zero, ideally close to the computer so one hand can push `pg up` and the other can validate the position. Find your Z home. Now, in FlowCUT, click the `Z` tab at the bottom of the screen. Write down the yellow number in black text. This is your absolute Z position. Raise the Z and return to your XY user home. Lower until the Z reading in FlowCUT matches the number you wrote down.
+
+I recommend setting the Z-axis a little higher than the material's thickness. Here's why: if it's too low, you may scrape across your material, dislodging it and ruining your part. When it tries to cut, it may be too close, which could cause a clog of abrasive. Fixing this will necessitate disassembling much of the tool head and blowing the abrasive tube out. Meanwhile, being too cautious and too high might be too weak to cut through, which means you will have to cut again. But that has never happened to me, whereas the former situation of the tool head being too low and the material warping during the cut and then catching the tool head has happened to me twice.
+
