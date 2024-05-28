@@ -3,3 +3,4 @@
 ***
 ## Contents
 - [[Horizontal Bandsaw]]
+- [[Vertical Mill]]
