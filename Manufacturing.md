@@ -5,6 +5,7 @@
 - [[3D Printing]]
 - [[Ware Lab Machine Shop]]
   - [[Horizontal Bandsaw]]
+  - [[Vertical Mill]]
 - [[Ware Lab Weld Shop]]
 - [[Ware Lab Material Prep Bay]]
   - [[Bend Brake]]
