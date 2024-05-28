@@ -45,6 +45,9 @@
 - [[3D Printing]]
 - [[Ware Lab Machine Shop]]
   - [[Horizontal Bandsaw]]
+- [[Ware Lab Weld Shop]]
+- [[Ware Lab Material Prep Bay]]
+  - [[Bend Brake]]
 - [[Water Jet]]
 
 ### [[Electrical]]
