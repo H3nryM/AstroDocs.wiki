@@ -46,6 +46,7 @@
 - [[Ware Lab Machine Shop]]
   - [[Horizontal Bandsaw]]
   - [[Vertical Mill]]
+  - [[Lathe]]
 - [[Ware Lab Weld Shop]]
 - [[Ware Lab Material Prep Bay]]
   - [[Bend Brake]]
