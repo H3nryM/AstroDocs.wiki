@@ -4,3 +4,4 @@
 ## Contents
 - [[Horizontal Bandsaw]]
 - [[Vertical Mill]]
+- [[Lathe]]
