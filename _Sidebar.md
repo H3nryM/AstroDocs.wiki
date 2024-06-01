@@ -38,6 +38,7 @@
   - [[Setup]]
   - [[General Tips]]
   - [[Technical Drawings]]
+  - [[CAD FAQ]]
 - [[CAD Troubleshooting]]
 - [[Submitting a Part]]
 - [[Additional Training]]
