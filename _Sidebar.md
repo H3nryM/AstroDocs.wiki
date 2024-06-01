@@ -40,7 +40,7 @@
   - [[Technical Drawings]]
   - [[CAD FAQ]]
 - [[CAD Troubleshooting]]
-- [[Submitting a Part]]
+- [[Submitting Parts for Review]]
 - [[Additional Training]]
   - [[Improving Performance]]
   - [[Weldments]]
