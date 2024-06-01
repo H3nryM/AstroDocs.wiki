@@ -2,12 +2,12 @@
 
 ***
 # Contents
-  - [Required](#required)
+  - [Getting Started](#Getting_Started)
   - [Help](#help)
   - [Disclaimer](#disclaimer)
   - [Feedback](#feedback)
 
-  ## Required
+  ## Getting Started
 
 **The following sections are required reading before you start using CAD for the team!** The sections are short and necessary for the team to collaborate effectively.
   - [[File Naming]]
