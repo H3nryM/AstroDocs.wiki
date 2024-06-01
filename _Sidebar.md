@@ -37,10 +37,10 @@
 - [[File Properties]]
 - [[Setup]]
 - [[Additional Training]]
-- [[Improving Performance]]
+  - [[Improving Performance]]
 - [[General Tips]]
-- [[Weldments]]
-- [[Configurations]]
+  - [[Weldments]]
+  - [[Configurations]]
 - [[Technical Drawings]]
 
 ### [[Manufacturing]]
