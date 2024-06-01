@@ -3,23 +3,25 @@
 ***
 # Contents
   - [Getting Started](#getting_started)
-  - [Help](#help)
-  - [Disclaimer](#disclaimer)
-  - [Feedback](#feedback)
+
 
   ## Getting Started
 
-**The purpose of this page is to guide you through the onboarding process. This process is designed to get you to a point where you can contribute to the team in a meaningful way. The hope is that you will develop the following skills:
+The purpose of this page is to guide you through the onboarding process. This process is designed to get you to a point where you can contribute to the team in a meaningful way. The hope is that you will develop the following skills:
 * Develop basic modeling skills
 * Be able to create/modify an assembly
 * Generate technical drawings
 * Fully understand the procedures and practices of the team
-  - [[File Naming]]
-  - [[File Properties]]
-  - [[Setup]]
-  - [[Improving Performance]]
 
-  ## Help
+The subsequent pages will walk you through how to begin this process. 
+
+  ## Getting Help
+If at any point in the process you feel that you are lost or need help, this is the process for getting help. 
+1. Make sure you read through the relevant page thoroughly
+2. Check the FAQ to make sure your question isn't there
+3. Reach out to a member
+(The best point of contact is your subteam lead. Don't hesitate to reach out, we are here to help.)
+
 If you are like "I have no idea where to start," you should watch (some of) the following videos. These will also help you get CAD/SolidWorks certifications for your resume, which stands out a TON.
 - [Basic Modeling for Beginners Tutorial with Training Guide](https://www.youtube.com/watch?v=h2xbNBKyTgA&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=1)
 - [Basic Modeling for Beginners Pt 2](https://www.youtube.com/watch?v=SvY8VspH9WI&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=3)
