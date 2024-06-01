@@ -2,12 +2,12 @@
 
 ***
 # Contents
-  - [Required!](#required)
-  - [Help!](#help)
+  - [Required](#required)
+  - [Help](#help)
   - [Disclaimer](#disclaimer)
   - [Feedback](#feedback)
 
-  ## Required!
+  ## Required
 
 **The following sections are required reading before you start using CAD for the team!** The sections are short and necessary for the team to collaborate effectively.
   - [[File Naming]]
@@ -15,7 +15,7 @@
   - [[Setup]]
   - [[Improving Performance]]
 
-  ## Help!
+  ## Help
 If you are like "I have no idea where to start," you should watch (some of) the following videos. These will also help you get CAD/SolidWorks certifications for your resume, which stands out a TON.
 - [Basic Modeling for Beginners Tutorial with Training Guide](https://www.youtube.com/watch?v=h2xbNBKyTgA&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=1)
 - [Basic Modeling for Beginners Pt 2](https://www.youtube.com/watch?v=SvY8VspH9WI&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=3)
