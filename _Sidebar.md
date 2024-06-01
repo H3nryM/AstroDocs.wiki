@@ -36,6 +36,7 @@
 - [[File Naming]]
 - [[File Properties]]
 - [[Setup]]
+- [[Additional Training]]
 - [[Improving Performance]]
 - [[General Tips]]
 - [[Weldments]]
