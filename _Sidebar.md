@@ -17,6 +17,8 @@
 - [[Template Header]]
 - [[Template Page]]
 - [[Markdown for Wikis]]
+- [[AstroDictionary]]
+- [[Acronyms And Abbreviations]]
 
 ### [[Competition]]
 - [[What Is The Competition?]]
