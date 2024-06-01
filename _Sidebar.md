@@ -32,7 +32,7 @@
 - [[Getting Truck And Trailer Trained]]
 
 ### [[CAD and Data Management]]
-- [[CAD Start Here]]
+- [[Onboarding]]
 - [[File Naming]]
 - [[File Properties]]
 - [[Setup]]
