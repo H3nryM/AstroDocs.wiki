@@ -38,6 +38,7 @@
   - [[Setup]]
   - [[General Tips]]
   - [[Technical Drawings]]
+- [[CAD Troubleshooting]]
 - [[Additional Training]]
   - [[Improving Performance]]
   - [[Weldments]]
