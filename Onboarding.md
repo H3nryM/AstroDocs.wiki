@@ -3,10 +3,12 @@
 ***
 # Contents
   - [Getting Started](#getting_started)
+  - [Getting Help](#getting_help)
+  - [Installing Solidworks](#installing_solidworks)
 
 ***
 
-  ## Getting Started
+## <a name="getting_started">Getting Started</a>
 
 The purpose of this page is to guide you through the onboarding process. This process is designed to get you to a point where you can contribute to the team in a meaningful way. The hope is that you will develop the following skills:
 * Develop basic modeling skills
@@ -18,16 +20,17 @@ The subsequent pages will walk you through how to begin this process.
 
 ***
 
-  ## Getting Help
+## <a name="getting_help">Getting Help</a>
+
 If at any point in the process you feel that you are lost or need help, this is the process for getting help. 
 1. Make sure you read through the relevant page thoroughly
 2. Check the FAQ to make sure your question isn't there
 3. Reach out to a member
-(The best point of contact is your subteam lead. Don't hesitate to reach out, we are here to help.)
+(The best point of contact is your subteam lead. Don't hesitate to reach out, we are here to help. Additionally, feel free to put a message in #general-mechteam)
 
 ***
 
-  ## Installing Solidworks
+## <a name="installing_solidworks">Installing Solidworks</a>
 Solidworks is the CAD software the team uses. It is a very powerful tool and is widely used in the real world. So it is worth getting experience in and it might help you get your next internship.
 If you are in engineering department you will already have access to solidworks through "Network Software". 
 1. Click the following link to access Virginia Tech's [network software page](https://onecampus.vt.edu/launch-task/all/network-software). Log in with and  [VT Username (PID)](https://4help.vt.edu/sp?id=kb_article&sys_id=658fdb950f42f900d3254b9ce1050e98) and [passphrase](https://4help.vt.edu/sp?id=kb_article&sys_id=5e76ba690f266500d3254b9ce1050eff).
@@ -105,16 +108,7 @@ If you are like "I have no idea where to start," you should watch (some of) the 
 
 You are of course welcome to try to figure things out yourself, but be warned that SOLIDWORKS' documentation is terrible. **Your best bet is to reach out to someone for help** instead of getting frustrated by SOLIDWORKS documentation. 
 
-Good people to contact:
-  - Jack Leland (Hi I wrote the CAD wikis)
-  - Thomas Geattino (Manufacturing and Systems Lead)
-  - Henry Mazaika (Team Lead)
-  - Anthony Del Coro (Drive/Chassis Lead)
-
-Put a message in #general-mechteam or reach out directly.
-
-[SOLIDWORKS documentation](https://help.solidworks.com/2024/English/SolidWorks/sldworks/r_welcome_sw_online_help.htm)
- :P Lasciate ogne speranza, voi
+***
 
   ## Feedback
 
