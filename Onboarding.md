@@ -1,4 +1,4 @@
-<h2 align="center">Objective: How to use the CAD wiki and how to get help.</h>
+<h2 align="center">Objective: Introduce new members to CAD, the team's practices, and how to get help.</h>
 
 ***
 # Contents
