@@ -4,6 +4,6 @@
 In this section you will find additional resources specific to techniques you might encounter while working on Astrobotics. As well as provide you training to get certified in Solidworks.
 ## Contents
 - [[Weldments]]
-- [[Vertical Mill]]
+- [[Configurations]]
 - [[Lathe]]
 
