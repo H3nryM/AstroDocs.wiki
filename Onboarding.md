@@ -9,7 +9,11 @@
 
   ## Getting Started
 
-**The following sections are required reading before you start using CAD for the team!** The sections are short and necessary for the team to collaborate effectively.
+**The purpose of this page is to guide you through the onboarding process. This process is designed to get you to a point where you can contribute to the team in a meaningful way. The hope is that you will develop the following skills:
+* Develop basic modeling skills
+* Be able to create/modify an assembly
+* Generate technical drawings
+* Fully understand the procedures and practices of the team
   - [[File Naming]]
   - [[File Properties]]
   - [[Setup]]
