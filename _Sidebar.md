@@ -39,6 +39,7 @@
   - [[General Tips]]
   - [[Technical Drawings]]
 - [[CAD Troubleshooting]]
+- [[Submitting a Part]]
 - [[Additional Training]]
   - [[Improving Performance]]
   - [[Weldments]]
