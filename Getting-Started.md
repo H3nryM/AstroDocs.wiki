@@ -7,4 +7,3 @@
 - [[Template Page]]
 - [[Markdown for Wikis]]
 - [[AstroDictionary]]
-- [[Acronyms And Abbreviations]]
