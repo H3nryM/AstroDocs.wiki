@@ -5,6 +5,12 @@
   - [Getting Started](#getting_started)
   - [Getting Help](#getting_help)
   - [Installing Solidworks](#installing_solidworks)
+  - [Getting Started with Solidworks](#starting_solidworks)
+    - [New to Solidworks](#new_solidworks)
+    - [Experience in Other CAD Softwares / Basic Knowledge of Solidworks](#other_solidworks)
+    - [Proficient in Solidworks](#proficent_solidworks)
+  - [Test Part](#test_part)
+  - [Feedback](#feedback)
 
 ***
 
@@ -31,6 +37,7 @@ If at any point in the process you feel that you are lost or need help, this is 
 ***
 
 ## <a name="installing_solidworks">Installing Solidworks</a>
+
 Solidworks is the CAD software the team uses. It is a very powerful tool and is widely used in the real world. So it is worth getting experience in and it might help you get your next internship.
 If you are in engineering department you will already have access to solidworks through "Network Software". 
 1. Click the following link to access Virginia Tech's [network software page](https://onecampus.vt.edu/launch-task/all/network-software). Log in with and  [VT Username (PID)](https://4help.vt.edu/sp?id=kb_article&sys_id=658fdb950f42f900d3254b9ce1050e98) and [passphrase](https://4help.vt.edu/sp?id=kb_article&sys_id=5e76ba690f266500d3254b9ce1050eff).
@@ -65,7 +72,8 @@ If you need any help in the installation process, the best place to go is the SW
 
 ***
 
-  ## Getting started with Solidworks
+## <a name="starting_solidworks">Getting Started with Solidworks</a>
+
 Where you decide to start is going to be based on your experience level. Click the link that you feel describes your skill level to get started.
 - New to CAD
 - Experience in other CAD softwares / basic knowledge of solidworks
@@ -73,32 +81,9 @@ Where you decide to start is going to be based on your experience level. Click t
 
 Note: This is not the time to skip to the end. We will use Solidworks extensively throughout the fall semester. Additionally, we will have a test part the everyone will need to make and get checked before completing the onboarding process. It will test all the skills that should be gained through this onboarding process. The third option will skip to this step. 
 
-
-
-
 ***
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## <a name="new_solidworks">New to Solidworks</a>
 If you are like "I have no idea where to start," you should watch (some of) the following videos. These will also help you get CAD/SolidWorks certifications for your resume, which stands out a TON.
 - [Basic Modeling for Beginners Tutorial with Training Guide](https://www.youtube.com/watch?v=h2xbNBKyTgA&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=1)
 - [Basic Modeling for Beginners Pt 2](https://www.youtube.com/watch?v=SvY8VspH9WI&list=PLROUP1bV8REQmZgDTTJ0JCanXS8uySo-4&index=3)
@@ -110,7 +95,19 @@ You are of course welcome to try to figure things out yourself, but be warned th
 
 ***
 
-  ## Feedback
+## <a name="other_solidworks">Experience in Other CAD Softwares / Basic Knowledge of Solidworks</a>
+
+***
+
+## <a name="proficent_solidworks">Proficient in Solidworks</a>
+
+***
+
+## <a name="test_part">Test Part</a>
+
+***
+
+## <a name="feedback">Feedback</a>
 
 If there are issues with the wiki (typos, something isn't clear, suggested additions) please let someone know. The hope is that the wikis will be a useful resource for current and future team members and feedback is the most important thing to making that happen. 
 
