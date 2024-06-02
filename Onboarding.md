@@ -9,6 +9,7 @@
     - [New to Solidworks](#new_solidworks)
     - [Experience in Other CAD Softwares / Basic Knowledge of Solidworks](#other_solidworks)
     - [Proficient in Solidworks](#proficent_solidworks)
+  - [File Naming](#file_naming)
   - [Test Part](#test_part)
   - [Feedback](#feedback)
 
@@ -105,10 +106,10 @@ You are of course welcome to try to figure things out yourself, but be warned th
 
 ## <a name="file_naming">File Naming</a>
 
-## Purpose
+### Purpose
 This naming system is meant to simplify finding and communicating about CAD files. Each file is given a unique number that communicates information about the file and makes it easy to find in the file explorer. The rules for making the file name are meant to be simple and flexible. 
 
-## Structure
+### Structure
 [SS](#ss)-[AA](#aa)-[PP](#pp)-[II](#ii)_[Description](#description)
 
 Using this naming system results in a file that looks like this:
@@ -177,7 +178,7 @@ Examples:
   - Different versions of the same part
   - Parts saved in different formats(.stp, .DXF, .PDF, etc.)
 
-  ### Description
+### Description
 The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
 
 Rules:
