@@ -33,7 +33,7 @@
 
 ### [[CAD and Data Management]]
 - [[Onboarding]]
-  - [[File Naming]]
+  - [File Naming](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#file_naming)
   - [[File Properties]]
   - [[Setup]]
   - [[General Tips]]
