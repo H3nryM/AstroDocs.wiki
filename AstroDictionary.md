@@ -12,4 +12,5 @@ A **linear actuator** is a type of actuator (moving thing) that moves in a linea
 
 # Acronyms
 **KSC VC** stands for **K**ennedy **S**pace **C**enter **V**isitor **C**omplex
+
 **MC** stands for **M**ission **C**ontrol
