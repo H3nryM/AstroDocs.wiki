@@ -65,6 +65,9 @@ NOTE: Do not enter the key for other features.
 ![](https://4help.vt.edu/itpals_solidworks2023_sp2.1_3.pngx)
 
 7. Accept the SOLIDWORKS terms and click Download and Install to begin the installation.
+
+Note: if you get a Microsoft SQL error, ignore it and simply press resume after closing the error message.
+
 8. When the installation completes, click Finish and, if prompted, restart your computer to complete the installation.
 9. On the first launch of SOLIDWORKS, you will be asked to activate the software. Ensure that I want to activate my SOLIDWORKS product now is selected and click Next.
 10. Click Select All to select SOLIDWORKS for activation, ensure that Automatically over the internet (recommended) is selected, enter your email address and then click Next.
