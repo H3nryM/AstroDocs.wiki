@@ -25,6 +25,8 @@ Once you are given access to the FLOW water jet, refer to this page to help reme
 
 Also, there is a [training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link) that this page expands upon.
 
+Consider watching [my video walkthrough](https://youtu.be/VC33I1r28hI) on YouTube. It does not show a lot of the setup, so you will still need this document.
+
 # Before you go
 ## Booking time
 The water jet, currently, is subject to reservations shown on [this calendar](https://outlook.office365.com/calendar/published/e269c2b152cc4793a4a2d3c7a3c707a4@vt.edu/0423b449bd51496cb0b83fcbb9ce54ea9872188882869202095/calendar.html).
