@@ -25,7 +25,7 @@ Once you are given access to the FLOW water jet, refer to this page to help reme
 
 Also, there is a [training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link) that this page expands upon.
 
-Consider watching [my video walkthrough](https://youtu.be/VC33I1r28hI) on YouTube. It does not show a lot of the setup, so you will still need this document.
+Consider watching [my video walkthrough](https://youtu.be/7DNuODGEeWE) on YouTube. It does not show a lot of the setup, so you will still need this document.
 
 # Before you go
 ## Booking time
