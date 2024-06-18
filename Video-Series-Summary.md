@@ -28,9 +28,37 @@ Here is [the video series](https://www.youtube.com/playlist?list=PLEo3m7RSC7BtSd
 
 I've watched [the entire series](https://www.youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht) a few times, so I can promise you that a lot of it feels repetitive, boring, obvious, or useless. Still, I feel that there is a lot of value in each one.
 
-Videos [1](https://www.youtube.com/watch?v=7ieMjLO8cMI&list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht&index=3) and [5](https://www.youtube.com/watch?v=jgyDCJ-vhSI&list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht&index=7) were selected as the most critical for all team members by a previous team lead, Thomas Giattino.
+[Systems Engineering and the Project Life Cycle](#systems-engineering-and-the-project-life-cycle) and [Systems Design vs Engineering Design](#systems-design-vs-engineering-design) were selected as the most critical for all team members by a previous team lead, Thomas Giattino.
 
 # Systems Engineering and the Project Life Cycle
+## Why listen to this series?
+The series was made in conjunction with the Systems Engineering judges at NASA. The presentation was made by Mark Powell, who is a longtime (and quite successful) systems engineer and professor of SE. He is still working with NASA on the SE part of the competition as of 2024.
+
+## Types of engineers
+### Traditional disciplines
+Mechanical, electrical, aerospace, civil, chemical, software, etc.
+- All solve problems within their domain (i.e. mechanical engineers solve mechanical problems).
+- Taught to get to a point solution very quickly (and are quite good at this)
+  - If you don't know what point solution means, please [Google it](https://www.google.com/search?q=point+solution+meaning&sca_esv=b3f599f2fec3adbb&sca_upv=1&ei=dt9wZu2-NIvz0PEP2c6z8A4&ved=0ahUKEwjt0a3u_OOGAxWLOTQIHVnnDO4Q4dUDCBA&uact=5&oq=point+solution+meaning&gs_lp=Egxnd3Mtd2l6LXNlcnAiFnBvaW50IHNvbHV0aW9uIG1lYW5pbmcyCxAAGIAEGJECGIoFMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yCBAAGBYYChgeMggQABgWGAoYHjIIEAAYFhgeGA8yCBAAGBYYHhgPMggQABgWGB4YD0i_EVD6BVjfEHACeAGQAQCYAXmgAc4FqgEDNy4xuAEDyAEA-AEBmAIJoAKGBcICChAAGLADGNYEGEeYAwCIBgGQBgiSBwM3LjKgB58z&sclient=gws-wiz-serp), [ask ChatGPT](https://chatgpt.com/), whatever. This goes for any term, really, assuming you want to learn the material.
+
+### Specialists
+Reliability, availability, maintainability, sustainability, survivability, serviceability, manufacturability, transportability, safety, logistics, etc.
+
+> Note: These are often referred to as the "ilities"
+
+This is usually learned in graduate school, and most of the ilities are closely interrelated. Almost all manage uncertainty with probability and statistics.
+
+Like traditional engineers, specialists get to a point solution quickly.
+
+### Systems engineers
+Systems engineers break down complex problems into a set of simpler, single-domain problems.
+
+They purposefully avoid point solutions to allow the expert assigned to the subproblem freedom in using their best judgment. For example, SEs would break down the complex task of building a lunar construction robot into a set of mechanical, electrical, and software problems for traditional engineers and specialists to solve.
+
+Once the subproblems have all been solved, the SEs take back over to test that the system meets all of its requirements.
+
+A real experience I had of needing SE: We had a robot that needed a certain component to move between two set points. As a software engineer, I said we could easily do that with code. Just get some encoder on there and we'll use pid—it'll be no problem. A mechanical engineer said what? we don't need code, this is simple. We can just use a hard stop on each side. Well, which solution would you choose? The job of the systems engineer is to be objective and find which discipline should solve which problems, so we don't get into arguments like this one.
+
 # The Central Elements of Project Management
 # How to Use Requirements
 # How to Conduct a Review
