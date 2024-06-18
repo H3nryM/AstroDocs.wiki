@@ -57,7 +57,18 @@ They purposefully avoid point solutions to allow the expert assigned to the subp
 
 Once the subproblems have all been solved, the SEs take back over to test that the system meets all of its requirements.
 
-A real experience I had of needing SE: We had a robot that needed a certain component to move between two set points. As a software engineer, I said we could easily do that with code. Just get some encoder on there and we'll use pid—it'll be no problem. A mechanical engineer said what? we don't need code, this is simple. We can just use a hard stop on each side. Well, which solution would you choose? The job of the systems engineer is to be objective and find which discipline should solve which problems, so we don't get into arguments like this one.
+> A real experience I had of needing SE: We had a robot that needed a certain component to move between two set points. As a software engineer, I said we could easily do that with code. Just get some encoder on there and we'll use pid—it'll be no problem. A mechanical engineer said what? we don't need code, this is simple. We can just use a hard stop on each side. Well, which solution would you choose? The job of the systems engineer is to be objective and find which discipline should solve which problems, so we don't get into arguments like this one.
+
+> Note: He presents a great illustration of this problem at around 15:00.
+
+## Important SE concepts
+SEs are "wholistic," they're always looking at the big picture or the *whole.*
+The concepts are fractal (they're the same no matter how micro- or macroscopic) and holographic (they're the same no matter where they're applied)
+- The process is iterative and repetitive
+- Same process at every level of the system hierarchy (I recommend writing this down to come back to if you haven't yet learned what a system hierarchy is)
+The development is top-down with bottoms-up integration
+- This just means SEs start by breaking down the big picture and then we integrate once they have all the little pieces
+- 
 
 # The Central Elements of Project Management
 # How to Use Requirements
