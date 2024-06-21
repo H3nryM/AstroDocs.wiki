@@ -13,6 +13,12 @@
   - [Important SE concepts](#important-se-concepts)
   - [The Project Life Cycle](#the-project-life-cycle)
 - [The Central Elements of Project Management](#the-central-elements-of-project-management)
+  - [The triad of PM](#the-triad-of-pm)
+    - [How to manage the triad](#how-to-manage-the-triad)
+    - [Schedule](#schedule)
+    - [Budget](#budget)
+    - [Technical performance](#technical-performance)
+  - [Common sense for PM](#common-sense-for-pm)
 - [How to Use Requirements](#how-to-use-requirements)
 - [How to Conduct a Review](#how-to-conduct-a-review)
 - [Systems Design vs Engineering Design](#systems-design-vs-engineering-design)
@@ -26,9 +32,9 @@
 # Prerequisites
 To understand the content on this page, you should have read the [[SE Overview]] Wiki.
 
-Why? When I first watched the videos, a lot of it didn't stick. When I revisted them after *doing* SE for a year, I was like wow these are so useful, why didn't I give them credit?
+Why? When I first watched the videos, a lot of it didn't stick. More bluntly—I thought they were stupid. When I revisted them after *doing* SE for a year, I was like wow these are so useful, why didn't I give them credit?
 
-I think I needed a primer to understand why this stuff is useful and some context as to what everything is. Hopefully, the [[SE Overview]] Wiki accomplishes that for you.
+I think I needed a primer to understand why this stuff is useful and some context as to what everything is. Hopefully, the [[SE Overview]] Wiki accomplishes that for you. If not—if you find yourself thinking that a particular video was a waste of time—you can try reaching out to the leadership team. If you're on the leadership team, try asking your team lead. If you're the team lead, I would recommend bringing it up with your faculty advisor. Hopefully, they can help you get meaning from them. And maybe then you can improve our SE documentation for the next person :)
 
 # FYI
 Here is [the video series](https://www.youtube.com/playlist?list=PLEo3m7RSC7BtSdcf73ovw8tKj0Xce6YFD) that these notes are based on.
@@ -81,7 +87,7 @@ SEs are disciplined in doing things most people don't like to do. Specifically, 
 SEs are sometimes the bearer of bad news. They are honest when someone's great idea won't work.
 
 ## The Project Life Cycle
-I strongly recommend looking at his V-shaped chart at around 18:00.
+I strongly recommend looking at his V-shaped chart of the Project Life Cycle (PLC) at around 18:00.
 
 In general, the project begins at a very high level, and as time goes on (as you travel down the V), the level of detail increases as the project is broken into increasingly smaller pieces. At PDR, the SEs hand off driving control of the project to the [[Traditional disciplines]], ***but remain working in a supporting role,*** until the full system has been integrated. Then, SEs reassume control of the project to validate the resulting system.
 
@@ -90,6 +96,17 @@ The level of detail changes in a discrete, not continuous, fashion. This is in c
 The left half of the V is the Decomposition and Definition (or planning) phase. The bottom portion of the V—separated by PDR—is where we design, build, and verify each piece. The right half of the V is the Integration and Verification (or execution) phase.
 
 # The Central Elements of Project Management
+Summary
+## The triad of PM
+Schedule, budget, technical performance
+### How to manage the triad
+Allocations
+### Schedule
+Milestones
+### Budget
+### Technical performance
+## Common sense for PM
+
 # How to Use Requirements
 # How to Conduct a Review
 # Systems Design vs Engineering Design
