@@ -5,6 +5,13 @@
 - [Prerequisites](#prerequisites)
 - [FYI](#fyi)
 - [Systems Engineering and the Project Life Cycle](#systems-engineering-and-the-project-life-cycle)
+  - [Why listen to this series?](#why-listen-to-this-series)
+  - [Types of engineers](#types-of-engineers)
+    - [Traditional disciplines](#traditional-disciplines)
+    - [Specialists](#specialists)
+    - [Systems engineers](#systems-engineers)
+  - [Important SE concepts](#important-se-concepts)
+  - [The Project Life Cycle](#the-project-life-cycle)
 - [The Central Elements of Project Management](#the-central-elements-of-project-management)
 - [How to Use Requirements](#how-to-use-requirements)
 - [How to Conduct a Review](#how-to-conduct-a-review)
@@ -29,6 +36,8 @@ Here is [the video series](https://www.youtube.com/playlist?list=PLEo3m7RSC7BtSd
 I've watched [the entire series](https://www.youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht) a few times, so I can promise you that a lot of it feels repetitive, boring, obvious, or useless. Still, I feel that there is a lot of value in each one.
 
 [Systems Engineering and the Project Life Cycle](#systems-engineering-and-the-project-life-cycle) and [Systems Design vs Engineering Design](#systems-design-vs-engineering-design) were selected as the most critical for all team members by a previous team lead, Thomas Giattino.
+
+> Note: This page is a summary of the video series. It is not a place to inject personal opinion, though anecdotes to guide understanding are permitted.
 
 # Systems Engineering and the Project Life Cycle
 ## Why listen to this series?
@@ -68,7 +77,17 @@ The concepts are fractal (they're the same no matter how micro- or macroscopic) 
 - Same process at every level of the system hierarchy (I recommend writing this down to come back to if you haven't yet learned what a system hierarchy is)
 The development is top-down with bottoms-up integration
 - This just means SEs start by breaking down the big picture and then we integrate once they have all the little pieces
-- 
+SEs are disciplined in doing things most people don't like to do. Specifically, high-quality documentation is a must.
+SEs are sometimes the bearer of bad news. They are honest when someone's great idea won't work.
+
+## The Project Life Cycle
+I strongly recommend looking at his V-shaped chart at around 18:00.
+
+In general, the project begins at a very high level, and as time goes on (as you travel down the V), the level of detail increases as the project is broken into increasingly smaller pieces. At PDR, the SEs hand off driving control of the project to the [[Traditional disciplines]], ***but remain working in a supporting role,*** until the full system has been integrated. Then, SEs reassume control of the project to validate the resulting system.
+
+The level of detail changes in a discrete, not continuous, fashion. This is in conjunction with control gates (reviews). Control gates are critical for ensuring the project does not progress with inherent, high-level flaws. It is the opportunity to bring in new eyes/perspectives to spot anything the team may have missed. Control gates serve to validate that the solution is solving the correct problem, and assures consistency, completeness, and coherency. For example, control gates help teams spot conflicting requirements. This gives the team the approval they need to proceed.
+
+The left half of the V is the Decomposition and Definition (or planning) phase. The bottom portion of the V—separated by PDR—is where we design, build, and verify each piece. The right half of the V is the Integration and Verification (or execution) phase.
 
 # The Central Elements of Project Management
 # How to Use Requirements
