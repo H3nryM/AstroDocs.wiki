@@ -97,15 +97,64 @@ The left half of the V is the Decomposition and Definition (or planning) phase. 
 
 # The Central Elements of Project Management
 Summary
+
 ## The triad of PM
-Schedule, budget, technical performance
+Schedule, budget, and technical performance form the triad of project management. These three are all extremely interrelated.
+
+A baseline is the formal description of the problem space, solution space, and any parts the team has built—established by *all* of the stakeholders (this includes external reviewers). The baseline gets more detailed at each control gate.
+
 ### How to manage the triad
-Allocations
+First, set target values at milestones (start, SRR, PDR, CDR, etc.). If we're on target, great. If we're below the target, we take corrective action. If we're above the target, we replan to take advantage.
+
+Remember, these are all heavily dependent on one another. If one, say, cost falls behind, this will affect both others (TPMs and schedule). Thus, it would be foolish to think of one without the other two.
+
 ### Schedule
-Milestones
+Some milestones are:
+- The start of the project
+  - When you begin planning the project
+- The end of the project
+  - Disposal
+- NASA-imposed deadlines
+  - Think PMP, POL, SEP, STEM, etc.
+- Reviews/control gates
+- Major decision points
+- Each new baseline
+
+The schedule is fundamentally a time ordering of these milestones—paired with objectives for each milestone.
+
+**The schedule evolves over time.** It should get also more detailed over time.
+- These changes usually affect cost and technical performance (remember the triad!)
+- Evolves with the baseline. Schedule is part of the baseline.
+
+Review of the schedule should be less frequently than every day but more commonly than just at control gates.
+
 ### Budget
+Must estimate the total project cost at the very start to effectively schedule and plan TPMs.
+
+**The budget evolves over time.** It grows in detail!! Are you getting it?? Everything follows the same trajectory!
+
+Guess when you review your cost budget? As needed!! Definitely at the reviews, and sometimes more, but not too often.
+
+Again, this is part of the baseline.
+
 ### Technical performance
+Usually, some technical performance requirements are set by the competition. For example, the maximum altitude of a <=100 kg rocket. These lead to Technical Performance Measurement (TPM) targets, which may be a maximum or minimum or may be a parameter to maximize or minimize.
+
+> Note: The ilities are included in TPMs.
+
+These evolve over time. They grow in detail. They are reviewed at least at every control gate. TPMs are part of your baseline.
+
 ## Common sense for PM
+You can manage yourself to death. You can't be perfect—rather, perfection includes *small* oversights. People can use their judgment. The key is keeping these oversights small.
+- You never have enough time
+- You never have enough money
+- You never have enough technical ability
+
+To do this successfully, document why you are excluding something. This helps ensure it was a conscious decision and you/others remember why the choice was made.
+
+This means you have—at any time—your past and current plans for schedule, cost budget, and technical performance; your system hierarchy; actual performance thus far; and what happened to cause any changes. These are critical to a successful project.
+
+**More detail does not make planning high-quality; informed decisions do.**
 
 # How to Use Requirements
 # How to Conduct a Review
