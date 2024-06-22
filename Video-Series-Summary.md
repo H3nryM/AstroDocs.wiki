@@ -162,17 +162,66 @@ This means you have—at any time—your past and current plans for schedule, co
 **More detail does not make planning high-quality; informed decisions do.**
 
 # How to Use Requirements
-A requirement is ...
+A requirement is a documented decision as a contractually binding statement. It documents the decisions we make, the problem space, and the solution space.
 
-Requirements Justification
-
-Summary obv
+Requirements are traceable to a set of sources (answers "Where did that requirement come from?"). Requirements contain the justification for the decision. After all, how can you know whether to trust a requirement if you don't know why it was written? It may have been a mistake or no longer relevant. **Requirements consist of evidence and reasoning.**
 
 ## Why we use requirements
+We use requirements to communicate the desired outcome of a project. In our case, we receive our requirements in the form of a guidebook from NASA, which describes the problem space and constraints on our system (the solution space).
+
+> Note: NASA's guidebook does not deliver requirements in the preferred form (proper "shall" language) on purpose—in the real world, it would be extremely rare to get proper requirements from your customer. It is then the team's job to convert the guidebook into usable requirements.
+
+"The primary reason why we use requirements in engineering is because people respond well to contracts and contract language."
+
 ## Where to get requirements
+We **never** make up requirements. They always come from somewhere (a decision made by someone) and are justified (why that decision was made).
+- They can come from contracts, memos, meeting minutes, competition rubrics, plans (i.e. PMP), analyses, etc.
+- When they come from outside, they may not be in proper requirements language. So we rewrite this information to the proper, usable form.
+
+When engineers make decisions, they add requirements to the system. Thus, they need to write them down to document their decision and justification.
+
 ## What makes a good requirement
+A good requirement:
+- can stand alone
+- can be easily verifiable
+  - quantifiable requirements make this easy
+  - addressing only one thing at a time helps
+- is not subject to judgment
+- is only included if it is necessary
+
 ### Requirement writing requirements
+Requirements shall use the word shall.
+- Shall is the universal binding contract word. Shall is a binding word in U.S. law.
+- Suboptimal alternatives:
+  - Will (means futurity; not binding)
+  - Must (never use)
+  - Should (never use)
+
+Requirements shall be written using simple language.
+Requirements shall be written using concise language.
+Requirements shall never use descriptive adjectives or adverbs (words ending in "ly").
+Requirements shall not use compound statements.
+- Compound requirements can be confusing
+- Compound requirements can also be difficult to verify.
+
+Requirements shall never use pronouns.
+Requirements shall not use indefinites such as "etc.," "including but not limited to," and "support."
+- Once again, this makes a requirement hard to verify. (How can you verify that a system has met all of the criteria when you don't know all of the criteria?)
+
+Requirements shall be written in active voice.
+
 ## Example derivation of requirements
+He uses the example of a spacecraft's power requirements.
+
+One of the system's mission requirements is to provide coverage of the Atlantic and Pacific oceans between 10° and 60° N. latitude.
+
+From an orbit coverage analysis, we can write a requirement that the payload shall operate for 4 hours per day.
+
+From a spacecraft conceptual design and payload analysis, we can then write a requirement that the system shall provide 1000W average power with a 2000W peak for 4 hours per day.
+
+From a subsystem conceptual design study and equipment survey, we can write some requirements stating that the solar arrays shall provide 250W per panel, batteries shall provide 60 Ah storage with 50% depth-of-discharge, and the charge controller shall allow the battery to achieve 95% charge.
+
+To be clear, this is not written in proper requirement format because he uses this as an exercise to trace the derivation of each successive requirement from its predecessors and analyses.
 
 # How to Conduct a Review
 # Systems Design vs Engineering Design
