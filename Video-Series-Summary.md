@@ -20,6 +20,11 @@
     - [Technical performance](#technical-performance)
   - [Common sense for PM](#common-sense-for-pm)
 - [How to Use Requirements](#how-to-use-requirements)
+  - [Why we use requirements](#why-we-use-requirements)
+  - [Where to get requirements](#where-to-get-requirements)
+  - [What makes a good requirement](#what-makes-a-good-requirement)
+    - [Requirement writing requirements](#requirement-writing-requirements)
+  - [Example derivation of requirements](#example-derivation-of-requirements)
 - [How to Conduct a Review](#how-to-conduct-a-review)
 - [Systems Design vs Engineering Design](#systems-design-vs-engineering-design)
 - [The Central Role of the Systems Hierarchy](#the-central-role-of-the-systems-hierarchy)
@@ -157,7 +162,17 @@ This means you have—at any time—your past and current plans for schedule, co
 **More detail does not make planning high-quality; informed decisions do.**
 
 # How to Use Requirements
+A requirement is ...
 
+Requirements Justification
+
+Summary obv
+
+## Why we use requirements
+## Where to get requirements
+## What makes a good requirement
+### Requirement writing requirements
+## Example derivation of requirements
 
 # How to Conduct a Review
 # Systems Design vs Engineering Design
