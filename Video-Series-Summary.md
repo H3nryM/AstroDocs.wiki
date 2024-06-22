@@ -43,7 +43,7 @@ I've watched [the entire series](https://www.youtube.com/playlist?list=PLStC43yA
 
 [Systems Engineering and the Project Life Cycle](#systems-engineering-and-the-project-life-cycle) and [Systems Design vs Engineering Design](#systems-design-vs-engineering-design) were selected as the most critical for all team members by a previous team lead, Thomas Giattino.
 
-> Note: This page is a summary of the video series. It is not a place to inject personal opinion, though anecdotes to guide understanding are permitted.
+> Note: This page is a summary of the video series. It is not a place to inject personal opinion, though anecdotes to guide understanding are used.
 
 # Systems Engineering and the Project Life Cycle
 ## Why listen to this series?
@@ -89,7 +89,7 @@ SEs are sometimes the bearer of bad news. They are honest when someone's great i
 ## The Project Life Cycle
 I strongly recommend looking at his V-shaped chart of the Project Life Cycle (PLC) at around 18:00.
 
-In general, the project begins at a very high level, and as time goes on (as you travel down the V), the level of detail increases as the project is broken into increasingly smaller pieces. At PDR, the SEs hand off driving control of the project to the [[Traditional disciplines]], ***but remain working in a supporting role,*** until the full system has been integrated. Then, SEs reassume control of the project to validate the resulting system.
+In general, the project begins at a very high level, and as time goes on (as you travel down the V), the level of detail increases as the project is broken into increasingly smaller pieces. At PDR, the SEs hand off driving control of the project to the [Traditional disciplines](#traditional-disciplines), ***but remain working in a supporting role,*** until the full system has been integrated. Then, SEs reassume control of the project to validate the resulting system.
 
 The level of detail changes in a discrete, not continuous, fashion. This is in conjunction with control gates (reviews). Control gates are critical for ensuring the project does not progress with inherent, high-level flaws. It is the opportunity to bring in new eyes/perspectives to spot anything the team may have missed. Control gates serve to validate that the solution is solving the correct problem, and assures consistency, completeness, and coherency. For example, control gates help teams spot conflicting requirements. This gives the team the approval they need to proceed.
 
@@ -157,6 +157,8 @@ This means you have—at any time—your past and current plans for schedule, co
 **More detail does not make planning high-quality; informed decisions do.**
 
 # How to Use Requirements
+
+
 # How to Conduct a Review
 # Systems Design vs Engineering Design
 # The Central Role of the Systems Hierarchy
