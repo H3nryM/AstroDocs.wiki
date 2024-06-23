@@ -26,6 +26,10 @@
     - [Requirement writing requirements](#requirement-writing-requirements)
   - [Example derivation of requirements](#example-derivation-of-requirements)
 - [How to Conduct a Review](#how-to-conduct-a-review)
+  - [Why reviews are useful](#why-reviews-are-useful)
+  - [Before the review](#before-the-review)
+  - [At the review](#at-the-review)
+  - [After the review](#after-the-review)
 - [Systems Design vs Engineering Design](#systems-design-vs-engineering-design)
 - [The Central Role of the Systems Hierarchy](#the-central-role-of-the-systems-hierarchy)
 - [The Riskiest Part of Systems Design](#the-riskiest-part-of-systems-design)
@@ -224,6 +228,24 @@ From a subsystem conceptual design study and equipment survey, we can write some
 To be clear, this is not written in proper requirement format because he uses this as an exercise to trace the derivation of each successive requirement from its predecessors and analyses.
 
 # How to Conduct a Review
+
+## Why reviews are useful
+
+## Before the review
+1. Ensure the products are ready to be reviewed
+2. Assemble a team of reviewers
+
+Create a presentation
+
+## At the review
+3. Present to the reviewers
+4. Give the reviewers a time limit for their comments
+
+## After the review
+5. Collect and analyze all comments
+6. Get a consensus with your reviewers for approval
+7. Establish the new Baseline
+
 # Systems Design vs Engineering Design
 # The Central Role of the Systems Hierarchy
 # The Riskiest Part of Systems Design
