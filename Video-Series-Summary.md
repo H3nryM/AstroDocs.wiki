@@ -230,21 +230,44 @@ To be clear, this is not written in proper requirement format because he uses th
 # How to Conduct a Review
 
 ## Why reviews are useful
+We conduct reviews to take a moment to ensure that we've addressed everything (all of our requirements) at our current baseline before we move on and decompose a new level of baseline. These also allow external reviewers ("alien eyes") to assure validity, consistency, completeness, and coherency.
+
+Good reviews can help you catch things that you missed *early*. This makes it easier and cheaper to fix by minimizing rework and redesign.
 
 ## Before the review
-1. Ensure the products are ready to be reviewed
-2. Assemble a team of reviewers
+Ensure the products are ready to be reviewed.
+- This means our requirements and justifications (including traceability) are completed
+- The team believes that they are valid, consistent, complete, and coherent
 
-Create a presentation
+Assemble a team of reviewers.
+- The project's team can review other subteams' work
+- Customer (faculty advisor can represent the customer)
+- Qualified outsiders (faculty members, graduate students, industry members, etc.)
+
+Create a presentation.
+- Describe the project and the competition
+- Describe the current baseline
+- Describe your current solution
+- Explain that you are looking for help with validity, consistency, completeness, and coherency
+- Explain that if they find something wrong, they should suggest a solution as if it were theirs
 
 ## At the review
-3. Present to the reviewers
-4. Give the reviewers a time limit for their comments
+Present to the reviewers.
 
 ## After the review
-5. Collect and analyze all comments
-6. Get a consensus with your reviewers for approval
-7. Establish the new Baseline
+Send the reviewers the presentation and give them a time limit (3–7 days) for their comments.
+
+Collect and analyze all comments.
+- Decide what to do about each comment
+  - If you like their fix, great, approve it
+  - If you don't like their suggestion, modify or disapprove the comment
+- Implement decisions in your documents
+
+Get a consensus with your reviewers for approval.
+- At a second meeting with all of the reviewers, walk through every disapproved or modified suggestion
+
+Establish the new baseline.
+- Get approval from your faculty advisor and continue to the next baseline
 
 # Systems Design vs Engineering Design
 # The Central Role of the Systems Hierarchy
