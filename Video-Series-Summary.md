@@ -36,6 +36,10 @@
     - [Functional decomposition](#functional-decomposition)
     - [Systems design tools](#systems-design-tools)
 - [The Central Role of the Systems Hierarchy](#the-central-role-of-the-systems-hierarchy)
+  - [What systems hierarchies look like](#what-systems-hierarchies-look-like)
+  - [How systems hierarchies develop](#how-systems-hierarchies-develop)
+    - [Rules of thumb when developing a hierarchy](#rules-of-thumb-when-developing-a-hierarchy)
+  - [Using the hierarchy](#using-the-hierarchy)
 - [The Riskiest Part of Systems Design](#the-riskiest-part-of-systems-design)
 - [Concept of Operations](#concept-of-operations)
 - [Using Trade Studies to Make Systems Decisions](#using-trade-studies-to-make-systems-decisions)
@@ -326,6 +330,12 @@ Shows how different functions are used over time.
 Once there exists a physical architecture, it describes how the parts will be operated to accomplish the mission. This can be easily accomplished with an annotated flow chart. Of course, this should be done at each baseline, which increases in detail with the baseline.
 
 # The Central Role of the Systems Hierarchy
+
+## What systems hierarchies look like
+## How systems hierarchies develop
+### Rules of thumb when developing a hierarchy
+## Using the hierarchy
+
 # The Riskiest Part of Systems Design
 # Concept of Operations
 # Using Trade Studies to Make Systems Decisions
