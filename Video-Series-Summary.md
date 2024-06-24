@@ -35,8 +35,6 @@
   - [Systems design](#systems-design)
     - [Functional decomposition](#functional-decomposition)
     - [Systems design tools](#systems-design-tools)
-    - [Systems diagrams](#systems-diagrams)
-    - [ConOps](#conops)
 - [The Central Role of the Systems Hierarchy](#the-central-role-of-the-systems-hierarchy)
 - [The Riskiest Part of Systems Design](#the-riskiest-part-of-systems-design)
 - [Concept of Operations](#concept-of-operations)
@@ -276,20 +274,56 @@ Establish the new baseline.
 - Get approval from your faculty advisor and continue to the next baseline
 
 # Systems Design vs Engineering Design
-This is a focus on the differences between the traditional disciplines and systems engineering. It will give an overview of systems engineering, which we will dive into more depth in the remaining videos in this series.
+This is a focus on the differences between the traditional disciplines and systems engineering. It will give an overview of systems engineering, which we will go more in-depth in the remaining videos in this series.
 
 ## Classic engineering design process (waterfall)
+First, engineers will analyze the problem space.
+
+Then, they can design a solution. Often, there is feedback due to incomplete problem analysis which will update the design. The design process is iterative until convergence to a solution.
+
+Next, engineers will implement the solution, which again may provide feedback to both the problem analysis and the design process.
+
+Finally, engineers move on to verify their solution. Of course, this can provide feedback on all three previous steps.
+
+This process works great for most traditional engineering disciplines (some exceptions being software and aerospace).
+
 ## Systems design
+Systems design is done *functionally*. The use of black boxes is key. First, we begin with our system requirements. Then, we can create a functional hierarchy, which describes all of the functions that must be accomplished to fulfill our system requirements. For example, we may have a "navigation" black box. The function is navigation. We do not put the tool or way to get there, such as GPS, SLAM, etc.
+
+From that functional hierarchy, we can derive a functional architecture, which is a bit more low-level and groups functions together. This allows us to create our physical architecture (this is where we can say, OK let's use GPS).
+
+Several traditional and specialty disciplines are involved *simultaneously*. Additionally, there are many different views of the problem and solution spaces involved *simultaneously*. This is why systems design tends to be more of a complex process.
+
 ### Functional decomposition
+Again, functional means we describe what is to be done, not what does it. Navigation, not GPS.
+
+Each function has at least one requirement and each requirement has at least one function in the decomposition. Additionally, the decomposition has an input and output for each function.
+
+Each function has identified all of its internal and external interfaces.
+
 ### Systems design tools
-### Systems diagrams
-**Functional hierarchy**
-**Functional block**
-**Functional flow**
-**Data flow**
-**N^2 chart**
-**Timeline**
-### ConOps
+Each diagram shows a different view of the functional and physical architecture. Together, they must be valid, consistent, complete, and coherent.
+
+**Functional hierarchy diagrams**
+These provide a hierarchical view of the functions in the functional architecture. Related functions are visibly connected, which helps us track relations.
+
+**Functional block diagrams**
+These are very similar, but only one level of the hierarchy, and show the connections in much more detail.
+
+**Functional flow diagrams**
+This is a flowchart of functions. Each function may be broken into a few sub-functional flow charts (as you go down the system hierarchy).
+
+**Data flow diagrams**
+Shows how data flows between functions. Every function has a data input and data output.
+
+**N^2 charts**
+These show interfaces. Functions are on the diagonal, with inputs and outputs shown on the vertical and horizontal, respectively. Once again, these can be broken down into sub-functions which would have their own N^2 chart! Are you getting how these are all diagrams of the same thing that just highlight different aspects?
+
+**Timelines**
+Shows how different functions are used over time.
+
+**ConOps**
+Once there exists a physical architecture, it describes how the parts will be operated to accomplish the mission. This can be easily accomplished with an annotated flow chart. Of course, this should be done at each baseline, which increases in detail with the baseline.
 
 # The Central Role of the Systems Hierarchy
 # The Riskiest Part of Systems Design
