@@ -31,6 +31,12 @@
   - [At the review](#at-the-review)
   - [After the review](#after-the-review)
 - [Systems Design vs Engineering Design](#systems-design-vs-engineering-design)
+  - [Classic engineering design process (waterfall)](#classic-engineering-design-process-waterfall)
+  - [Systems design](#systems-design)
+    - [Functional decomposition](#functional-decomposition)
+    - [Systems design tools](#systems-design-tools)
+    - [Systems diagrams](#systems-diagrams)
+    - [ConOps](#conops)
 - [The Central Role of the Systems Hierarchy](#the-central-role-of-the-systems-hierarchy)
 - [The Riskiest Part of Systems Design](#the-riskiest-part-of-systems-design)
 - [Concept of Operations](#concept-of-operations)
@@ -270,6 +276,21 @@ Establish the new baseline.
 - Get approval from your faculty advisor and continue to the next baseline
 
 # Systems Design vs Engineering Design
+This is a focus on the differences between the traditional disciplines and systems engineering. It will give an overview of systems engineering, which we will dive into more depth in the remaining videos in this series.
+
+## Classic engineering design process (waterfall)
+## Systems design
+### Functional decomposition
+### Systems design tools
+### Systems diagrams
+**Functional hierarchy**
+**Functional block**
+**Functional flow**
+**Data flow**
+**N^2 chart**
+**Timeline**
+### ConOps
+
 # The Central Role of the Systems Hierarchy
 # The Riskiest Part of Systems Design
 # Concept of Operations
