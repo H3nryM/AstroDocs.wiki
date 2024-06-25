@@ -330,11 +330,39 @@ Shows how different functions are used over time.
 Once there exists a physical architecture, it describes how the parts will be operated to accomplish the mission. This can be easily accomplished with an annotated flow chart. Of course, this should be done at each baseline, which increases in detail with the baseline.
 
 # The Central Role of the Systems Hierarchy
+Everything SEs do is while looking at the hierarchy. When working top-down, it takes a lot of discipline to focus on the current level and to not decompose prematurely. The hardest part is refraining from decomposing into more than 9 subentities, but this allows us to manage our project to achieve a valid, consistent, complete, and coherent system.
 
 ## What systems hierarchies look like
+The typical hierarchy begins at the top at the System level, followed by its elements, then the elements' subsystems, the subsystems' assemblies, subassemblies, components, and finally parts.
+
+- A part is the lowest level, such as a bolt.
+- A component is an identifiable group of parts, such as the earpiece in a headset.
+- A subassembly is an integrated set of components that comprise an assembly, such as the entire headset.
+- An assembly is an integrated set of subassemblies and/or components, such as a pilot's console.
+- A subsystem is an integrated set of assemblies, subassemblies, and parts that performs a clearly separated function, involving similar technical skills, such as an aircraft's onboard communication system.
+- An element is a major product, service, or facility of the system, such as an aircraft.
+- A system is an integrated set of elements, segments, and/or subsystems that accomplish a defined objective, such as air transportation.
+
 ## How systems hierarchies develop
+We always start at the top—at the system level.
+
+Each level of the hierarchy should be decomposed into no more than 9 entities. For our competition, 5 may be a better number. You may be able to identify more, but the point isn't to identify as many little units as possible. That being said, this rule of thumb does not apply to components and parts.
+
+The system level is reviewed at a System Requirements Review (SRR).
+The element level is reviewed at a System Design Review (SDR).
+The subsystem level is reviewed at a second SDR, or Preliminary Design Review (PDR).
+The assembly level is reviewed at a PDR. Again, this is where the SEs hand off control of the project to the traditional disciplines.
+The component and part levels are reviewed at a Critical Design Review (CDR).
+
 ### Rules of thumb when developing a hierarchy
+The most difficult challenge for SEs is to never decompose an entity to more than 9 subentities between control gates. The second most difficult challenge is to never decompose beyond one level.
+
+This is due, in part, to the number of interfaces. The maximum number of interfaces between 9 entities is 36 (8+7+6+...+1) ***per type*** (i.e. mechanical, electrical, software, thermal, data, etc.). As you can imagine, the complexity between 9 interfaces is nearly unmanageable.
+
 ## Using the hierarchy
+When top-down, the SE process is used to decompose each level with a control gate before proceeding to the next baseline.
+
+When bottoms up, the SE process is used to verify each level before proceeding to integrate the entities up the hierarchy. There are again control gates here (integration reviews).
 
 # The Riskiest Part of Systems Design
 # Concept of Operations
