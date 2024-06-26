@@ -45,7 +45,7 @@
   - [How SE reduces risk](#how-se-reduces-risk)
     - [How N^2 charts reduce risk](#how-n2-charts-reduce-risk)
 - [Concept of Operations](#concept-of-operations)
-  - [How to use a ConOps](#how-to-use-a-conops)
+  - [Uses for a ConOps](#uses-for-a-conops)
   - [How to develop a ConOps](#how-to-develop-a-conops)
     - [Alternative methods](#alternative-methods)
 - [Using Trade Studies to Make Systems Decisions](#using-trade-studies-to-make-systems-decisions)
@@ -391,11 +391,34 @@ This can show how functions should be grouped as well as control loops. For this
 He gives an example using a shopping trip beginning at 12:50. I think that it's very helpful to watch him walk through this simple example.
 
 # Concept of Operations
-The Concept of Operations (ConOps) describes how users will operate a system. Do not confuse this with how the system operates.
+The Concept of Operations (ConOps) describes how users will operate a system. **Do not** confuse this with how the system operates. This is very common, but if you think of how the system operates before you design the system, you ruin the point of systems engineering. You end up doing a whole bunch of SE work only to go with the system you designed in your head, which can often be a point solution.
 
-## How to use a ConOps
+It is a critical view used in System Design. Think about it: if you don't consider how it will be used, it may be that a system is developed that cannot be used! Like all other views, this is done for each baseline. I hope you've come to expect that by now. You may even have one for each entity of that level.
+
+At the competition, this can function as a script for how to successfully operate the system.
+
+> Note: This is very close to the specialty "Human Factors."
+
+## Uses for a ConOps
+Often used in functional/physical architecture synthesis. Ask: "What human interactions are necessary for each function?"
+
+ConOps can help identify the ease of use regarding an emergency stop button, for example.
+
+ConOps can also help identify the requirements for training. In our case, how difficult is the system to operate? The easier, the more optimal the system's performance.
+
 ## How to develop a ConOps
+You can create a table. Begin with the functional flow for the current level in the system hierarchy. Each entity in the functional flow is a column. Then, divide the human interfaces into segments, for example, the robot transporters, mission control, and the robot itself. These will form your rows.
+
+Fill out the table, piece by piece, and describe how humans from a particular segment will interface with that entity of the system.
+
+Once you have a completed table, audit your N^2 chart to confirm that all human interactions have been captured.
+
+Then, capture the key driving requirements for operations, human factors, training, etc.
+
 ### Alternative methods
+Instead of the table, you can simply annotate your functional/physical flow diagram with the human interactions.
+
+Alternatively, you can annotate a timeline analysis chart. This is a chart of, for us, the competition run that over time that would show inspection, loading the robot, and unloading, as well as everything in between.
 
 # Using Trade Studies to Make Systems Decisions
 # Integrating Reliability, Safety, and Other Specialties
