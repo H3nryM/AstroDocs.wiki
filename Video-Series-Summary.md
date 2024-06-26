@@ -41,6 +41,9 @@
     - [Rules of thumb when developing a hierarchy](#rules-of-thumb-when-developing-a-hierarchy)
   - [Using the hierarchy](#using-the-hierarchy)
 - [The Riskiest Part of Systems Design](#the-riskiest-part-of-systems-design)
+  - [Why interfaces and integration carry so much risk](#why-interfaces-and-integration-carry-so-much-risk)
+  - [How SE reduces risk](#how-se-reduces-risk)
+    - [How N^2 charts reduce risk](#how-n2-charts-reduce-risk)
 - [Concept of Operations](#concept-of-operations)
 - [Using Trade Studies to Make Systems Decisions](#using-trade-studies-to-make-systems-decisions)
 - [Integrating Reliability, Safety, and Other Specialties](#integrating-reliability-safety-and-other-specialties)
@@ -365,6 +368,25 @@ When top-down, the SE process is used to decompose each level with a control gat
 When bottoms up, the SE process is used to verify each level before proceeding to integrate the entities up the hierarchy. There are again control gates here (integration reviews).
 
 # The Riskiest Part of Systems Design
+Most of the risk in any project is held with its interfaces and integration.
+
+## Why interfaces and integration carry so much risk
+Even a simple system hierarchy with a conservative (5–9) entity decomposition rule can create a staggering number of interfaces. **One** neglected interface can ruin the entire system.
+
+Discovering a neglected interface during integration can cause **major** schedule slips and cost increases.
+
+## How SE reduces risk
+He gives the example of the Destiny shuttle having the wrong connector on one of its interfaces. If it had gone to space with the wrong connector, it may have never worked. Luckily, one of their SEs carefully verified every interface and discovered this issue in the design phase.
+
+### How N^2 charts reduce risk
+Typically, the functions or physical architecture pieces are placed on the diagonal. It tends to work best when placed in order of functional flow.
+
+The key is that N^2 charts are a view of the interfaces of the functional and physical architectures. They show all internal interfaces as well as external interfaces.
+
+This can show how functions should be grouped as well as control loops. For this reason, N^2 charts are the first place to look for Functional/Physical Architecture Synthesis.
+
+He gives an example using a shopping trip beginning at 12:50. I think that it's very helpful to watch him walk through this simple example.
+
 # Concept of Operations
 # Using Trade Studies to Make Systems Decisions
 # Integrating Reliability, Safety, and Other Specialties
