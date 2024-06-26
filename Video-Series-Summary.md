@@ -49,6 +49,14 @@
   - [How to develop a ConOps](#how-to-develop-a-conops)
     - [Alternative methods](#alternative-methods)
 - [Using Trade Studies to Make Systems Decisions](#using-trade-studies-to-make-systems-decisions)
+  - [How to conduct a trade study](#how-to-conduct-a-trade-study)
+    - [Develop evaluation criteria](#develop-evaluation-criteria)
+    - [Develop weights for the criteria](#develop-weights-for-the-criteria)
+    - [Develop suitable alternatives](#develop-suitable-alternatives)
+    - [Score alternatives](#score-alternatives)
+    - [Determine the winner](#determine-the-winner)
+  - [Results of a trade study](#results-of-a-trade-study)
+    - [If there is a problem with the winner](#if-there-is-a-problem-with-the-winner)
 - [Integrating Reliability, Safety, and Other Specialties](#integrating-reliability-safety-and-other-specialties)
 - [Verification](#verification)
 
@@ -421,5 +429,16 @@ Instead of the table, you can simply annotate your functional/physical flow diag
 Alternatively, you can annotate a timeline analysis chart. This is a chart of, for us, the competition run that over time that would show inspection, loading the robot, and unloading, as well as everything in between.
 
 # Using Trade Studies to Make Systems Decisions
+A trade study is ... 
+
+## How to conduct a trade study
+### Develop evaluation criteria
+### Develop weights for the criteria
+### Develop suitable alternatives
+### Score alternatives
+### Determine the winner
+## Results of a trade study
+### If there is a problem with the winner
+
 # Integrating Reliability, Safety, and Other Specialties
 # Verification
