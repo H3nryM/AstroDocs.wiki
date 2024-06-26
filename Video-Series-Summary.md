@@ -45,6 +45,9 @@
   - [How SE reduces risk](#how-se-reduces-risk)
     - [How N^2 charts reduce risk](#how-n2-charts-reduce-risk)
 - [Concept of Operations](#concept-of-operations)
+  - [How to use a ConOps](#how-to-use-a-conops)
+  - [How to develop a ConOps](#how-to-develop-a-conops)
+    - [Alternative methods](#alternative-methods)
 - [Using Trade Studies to Make Systems Decisions](#using-trade-studies-to-make-systems-decisions)
 - [Integrating Reliability, Safety, and Other Specialties](#integrating-reliability-safety-and-other-specialties)
 - [Verification](#verification)
@@ -388,6 +391,12 @@ This can show how functions should be grouped as well as control loops. For this
 He gives an example using a shopping trip beginning at 12:50. I think that it's very helpful to watch him walk through this simple example.
 
 # Concept of Operations
+The Concept of Operations (ConOps) describes how users will operate a system. Do not confuse this with how the system operates.
+
+## How to use a ConOps
+## How to develop a ConOps
+### Alternative methods
+
 # Using Trade Studies to Make Systems Decisions
 # Integrating Reliability, Safety, and Other Specialties
 # Verification
