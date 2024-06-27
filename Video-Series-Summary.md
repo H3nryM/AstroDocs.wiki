@@ -59,6 +59,10 @@
   - [Results of a trade study](#results-of-a-trade-study)
     - [If there is a problem with the winner](#if-there-is-a-problem-with-the-winner)
 - [Integrating Reliability, Safety, and Other Specialties](#integrating-reliability-safety-and-other-specialties)
+  - [Why the specialties are important](#why-the-specialties-are-important)
+  - [Defining the specialties](#defining-the-specialties)
+  - [How to use information from the ilities](#how-to-use-the-information-from-the-ilities)
+  - [How to do the ilities](#how-to-do-the-ilities)
 - [Verification](#verification)
 
 # Prerequisites
@@ -501,4 +505,24 @@ Suppose the project begins with the winner of the trade study, but at some point
 Next, go back to the system hierarchy and locate the key driving requirement that was traced from the original trade study result. All entities below this entity are potentially affected, but no others. Therefore, you can focus on fixing that branch of the system hierarchy.
 
 # Integrating Reliability, Safety, and Other Specialties
+
+## Why the specialties are important
+## Defining the specialties
+**Reliability** is the probability that the system will operate as intended for the specified service lifetime.
+
+**Availability** is the probability that the system will be ready to perform its intended function.
+
+**Maintainability** is the probability that a failed system can be repaired and returned to service within a specified period of time.
+
+**Logistics** is the probability that a part needed to repair a failed item can be obtained within a specified period of time.
+
+**Safety** is the probability that the system will cause no harm or injury within a specified period of time.
+
+**Human factors** is the probability that a human will be able to operate the system as intended.
+
+**Transportability** is the probability that an item can be restored to operate as intended after transport.
+
+## How to use information from the ilities
+## How to do the ilities
+
 # Verification
