@@ -50,6 +50,7 @@
     - [Alternative methods](#alternative-methods)
 - [Using Trade Studies to Make Systems Decisions](#using-trade-studies-to-make-systems-decisions)
   - [How to conduct a trade study](#how-to-conduct-a-trade-study)
+    - [Identify system decision](#identify-system-decision)
     - [Develop evaluation criteria](#develop-evaluation-criteria)
     - [Develop weights for the criteria](#develop-weights-for-the-criteria)
     - [Develop suitable alternatives](#develop-suitable-alternatives)
@@ -429,16 +430,75 @@ Instead of the table, you can simply annotate your functional/physical flow diag
 Alternatively, you can annotate a timeline analysis chart. This is a chart of, for us, the competition run that over time that would show inspection, loading the robot, and unloading, as well as everything in between.
 
 # Using Trade Studies to Make Systems Decisions
-A trade study is ... 
+A trade study is a process that helps us make functional and physical architecture decisions. They are also great at presenting decisions.
+
+Trade studies can be derived from the first principles in the decision and multi-attribute utility theories.
+
+> Note: While useful, trade studies are *incredibly* easy to bias to favor a point solution. A proper trade study is difficult to pull off, but extremely beneficial if done well.
+
+Even a perfectly performed trade study may result in the decision-maker selecting a lower-scoring alternative due to some inherent limitations.
 
 ## How to conduct a trade study
+Order matters.
+
+### Identify system decision
+First, identify the objective of the decision, or what you are trying to accomplish. These come from the key driving requirements.
+
 ### Develop evaluation criteria
+Second, create criteria on which to evaluate the potential solutions. Think of what criteria would distinguish one alternative from another.
+
+These are usually based on the key driving requirements. If possible, quantify them. Consider thresholds (must-haves) and balancing criteria (attributes to optimize).
+
+These criteria need to be independent, or the scoring will double-count certain aspects of the systems that will load the study.
+
 ### Develop weights for the criteria
+Third, weight the criteria to reflect the relative importance of each one. It is easiest if weights add up to 1 or 100 or something, but not required.
+
+The weights reflect the values of the decision maker, not the trade developer or the scorers.
+
+Order matters. If this is done after developing suitable alternatives, a loaded trade study will be the result.
+
 ### Develop suitable alternatives
+Fourth, come up with suitable alternatives to achieve your objectives. This is a brainstorming activity where you consider point solutions.
+- We did some kind of like 3-5-5 method I can't remember the name but it was everyone presented 3 ideas in 5 minutes in groups of 5 or something like that. Then, the best ideas were selected as suitable alternatives to be scored.
+
+Alternatives are distinct from one another.
+
+Conduct this activity with different people than those who created the evaluation criteria and weights. In fact, these people should not even know the evaluation criteria or their weights! This helps to keep the trade study honest.
+
 ### Score alternatives
+Fifth, score the alternatives.
+
+The scoring may be done by different people. For example, a mechanical engineer should not score software complexity.
+
+The scorers do not have access to the weights of the evaluation criteria. They get the range that the value can be in for that criteria, but they do not know the weights. Again, this helps to keep the trade study honest.
+
 ### Determine the winner
+Sixth, capture the winner as a key driving requirement for your system.
+
+Multiply the weights by the scores and sum for each alternative. Then, rank.
+
+> Note: Any zero score for a threshold evaluation criteria eliminates that alternative.
+
+> Note: It is good to compute the maximum score for the trade study to compare the alternatives with.
+
+Perform a sensitivity study of the criteria and weights. For example, if you remove an evaluation criterion, and the ranks are all the same, you may want to eliminate that criterion. Or, if you remove one criterion and the highest-ranked alternative becomes the lowest-ranked alternative, you may want to do some more research.
+
+Conduct an adverse consequences analysis for the top scorers. If there is something bad that could happen with an alternative, you may want to eliminate that alternative.
+
+BE CAREFUL! You may revise the trade study, but you must remain an honest broker. The eventual winner may not have been the top scorer, but then the burden of proving an honest trade study lies with the decision maker.
+
 ## Results of a trade study
+Now that the trade study has concluded, it becomes a part of your baseline, as it is the justification for your decision. That decision becomes a key driving requirement—which is traced to the trade study. He shows a presentation of a trade study at around 12:50.
+
+Add the rationale if the top scorer was not the winner.
+
+In the end, your decision is justified, defensible, and documented.
+
 ### If there is a problem with the winner
+Suppose the project begins with the winner of the trade study, but at some point, a problem is discovered. At that point, you can go back to your trade study and analyze the second-place alternative to move forward. You do not have to conduct a new trade study.
+
+Next, go back to the system hierarchy and locate the key driving requirement that was traced from the original trade study result. All entities below this entity are potentially affected, but no others. Therefore, you can focus on fixing that branch of the system hierarchy.
 
 # Integrating Reliability, Safety, and Other Specialties
 # Verification
