@@ -2,6 +2,6 @@
 
 ***
 ## Contents
-- [[KiCAD PCB]]
-- [[KiCAD Schematic]]
+- [[KiCAD PCB Design]]
+- [[KiCAD Schematic Design]]
 - [[PCB Design Tips]]
