@@ -6,7 +6,7 @@
 - [What is a PCB?](#PCB-intro)
   - [Terminology](#Basic-Terminology)
   - [Layers](#Layers)
-  - [Other](#Other)
+  - [Tips](#Tips)
 
 
 # Prerequisites
@@ -42,6 +42,6 @@ There are several common nodes that can cover an entire layer, with that layer b
 4. All remaining layers are used for signals.
 
 
-## <a name="custom-tag">Other</a>
+## <a name="custom-tag">Tips</a>
 1. Many "layers"/planes are not true layers. They often just hold information that is not sent to the actual board. For instance, they could be writing describing what component goes where, dimensions etc.
 2. It is advisable that you have built in circuit protection on larger PCBs. This circuit protection could include TVS diodes, fuses (or more rarely circuit breakers), bypass capacitors, or for higher voltages a purpose built chip.
