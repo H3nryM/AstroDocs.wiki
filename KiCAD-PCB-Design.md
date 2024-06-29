@@ -7,8 +7,6 @@
   - [Importing Footprints](#Importing-Footprints)
   - [Assigning Footprints](#Assigning-Footprints)
   - [Other](#Other)
-  - [Other](#Other)
-
 # Prerequisites
 None
 # KiCad PCB Basics
