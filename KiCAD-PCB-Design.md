@@ -10,8 +10,10 @@
 # Prerequisites
 None
 # KiCad PCB Basics
-# Importing-Footprints
-# Assigning-Footprints
+In Large Part
+
+## Importing-Footprints
+## Assigning-Footprints
 
 
 ## <a name="custom-tag">Other</a>
