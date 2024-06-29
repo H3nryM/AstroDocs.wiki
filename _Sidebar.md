@@ -67,7 +67,6 @@
 
 ### [[Electrical]]
 - [[Battery Safety]]
-  - [[Using the Balanced LiPo Charger]]
 - [[CAN Communication]]
 - [[Electronic Components Inventory]]
 - [[KiCad & PCB Design]]
