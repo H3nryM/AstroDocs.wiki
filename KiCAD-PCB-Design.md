@@ -6,7 +6,7 @@
 - [KiCad PCB Basics](#KiCad-PCB-basics)
   - [Importing Footprints](#Importing-Footprints)
   - [Assigning Footprints](#Assigning-Footprints)
-  - [Other](#Other)
+  - [Using PCB Editor](#PCB-Editor)
 # Prerequisites
 [[KiCad Schematic Design]]
 # KiCad PCB Basics
@@ -18,4 +18,4 @@ While it is possible to manually manage the creation of a PCB entirely manually,
 ## Assigning-Footprints
 Adjacent to the simulator button there is an assigning footprints button. Once you click that button, you will see three list. The one on the left is the one with all the footprint libraries, whereas the one on the right shows all the footprints in the selected library. The list in the center is the list with all the components from the schematic whose footprints need to be assigned. To assign a footprint, select the part from the middle list, then the footprint from the list on the right, then hit ok.
 
-## <a name="custom-tag">Other</a>
+## PCB Editor
