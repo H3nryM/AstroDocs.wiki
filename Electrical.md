@@ -6,3 +6,4 @@
   - [[Using the Balanced LiPo Charger]]
 - [[Electronic Components Inventory]]
 - [[CAN Communication]]
+- [[KiCad & PCB Design]]
