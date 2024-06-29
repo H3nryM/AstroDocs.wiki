@@ -4,4 +4,4 @@
 ## Contents
 - [[KiCAD Schematic Design]]
 - [[KiCAD PCB Design]]
-- [[PCB Design Tips]]
+- [[PCB Intro and Tips]]
