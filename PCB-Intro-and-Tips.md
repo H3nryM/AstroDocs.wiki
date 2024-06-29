@@ -43,3 +43,5 @@ There are several common nodes that can cover an entire layer, with that layer b
 
 
 ## <a name="custom-tag">Other</a>
+1. Many "layers"/planes are not true layers. They often just hold information that is not sent to the actual board. For instance, they could be writing describing what component goes where, dimensions etc.
+2. It is advisable that you have built in circuit protection on larger PCBs. This circuit protection could include TVS diodes, fuses (or more rarely circuit breakers), bypass capacitors, or for higher voltages a purpose built chip.
