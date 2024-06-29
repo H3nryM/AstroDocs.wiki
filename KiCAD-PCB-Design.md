@@ -3,12 +3,12 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Content](#PCB-basics)
+- [KiCad PCB Basics](#KiCad-PCB-basics)
   - [Other](#Other)
 
 # Prerequisites
 None
-# PCB Basics
+# KiCad PCB Basics
 
 
 ## <a name="custom-tag">Other</a>
