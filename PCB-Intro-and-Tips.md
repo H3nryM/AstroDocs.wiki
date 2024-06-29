@@ -11,6 +11,7 @@
 
 # Prerequisites
 [[KiCad Schematic Design]]
+
 [[KiCad PCB Design]]
 # PCB intro
 PCBs (printed circuit boards) are a printed out board where components are soldered into and on them. They help create circuits more reliable and smaller owing to how the connections occur with printed copper on a substrate instead of a series of wires that can become entangled and take up considerably more space. They can be thought of as a permanent breadboard.
