@@ -38,4 +38,6 @@ Note that at the exact location of these buttons and some of the options may be 
 
 
 # Schematic Tips
+1. Use different analog and digital grounds.
 
+2. If there are too many components in your schematic, consider having a high level schematic, and several lower level schematics to make it easier to handle. You can use input/output arrows to indicate this.
