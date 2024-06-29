@@ -14,7 +14,7 @@ None
 # PCB intro
 PCBs (printed circuit boards) are a printed out board where components are soldered into and on them. They help create circuits more reliable and smaller owing to how the connections occur with printed copper on a substrate instead of a series of wires that can become entangled and take up considerably more space. They can be thought of as a permanent breadboard.
 
-# Basic terminology:
+## Basic terminology:
 
 Traces: The copper traces connect various pads in a PCB. They are analogous to wires, connecting the various components and serve the same purpose.
 
@@ -28,7 +28,7 @@ Through Hole Components: Components that do need to have holes drilled for them 
 
 Surface mount components: Components that do not need to have holes drilled for them to be used for a PCB, just resting on Pads.
 
-# Layers
+## Layers
 PCBs cannot have direct overlap, which makes most PCBs impossible to design when crossing wires are present in a schematic, at least on a one layer schematic. What this means is that the substrate has two sides, so an additional layer can be used on the other side of the substrate. If more than two layers are needed, additional two layer substrates can be stacked on top of the existing PCB. This is why PCBs are almost always have even numbers of layers. It should be noted that each additional pair of layers added requires an exponentially greater sophisticated manufacturing process, which dramatically increases cost. Whenever possible, the number of layers should be kept as low as possible. 
 
 There are several common nodes that can cover an entire layer, with that layer being just a sheet:
