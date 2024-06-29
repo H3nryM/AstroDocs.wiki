@@ -3,10 +3,10 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Content](#KiCad Intro)
-  - [Importing Components into KiCad](#Importing Components into KiCad)
-  - [Using Components in KiCad](#Using Components in KiCad)
-  - [Schematic Tips](#Schematic Tips)
+- [Content](# KiCad Intro)
+  - [Importing Components into KiCad](# Importing Components into KiCad)
+  - [Using Components in KiCad](# Using Components in KiCad)
+  - [Schematic Tips](# Schematic Tips)
 
 # Prerequisites
 None
