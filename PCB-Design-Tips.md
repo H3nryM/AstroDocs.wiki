@@ -4,7 +4,7 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Content](#General-Tips)
-  - [CAN Requirements](#Other)
+  - [Other](#Other)
 
 # Prerequisites
 None
