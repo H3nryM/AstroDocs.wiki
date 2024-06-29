@@ -70,6 +70,9 @@
   - [[Using the Balanced LiPo Charger]]
 - [[Electronic Components Inventory]]
 - [[KiCad & PCB Design]]
+  - [[KiCad Schematic Design]]
+  - [[KiCad PCB Design]]
+  - [[PCB Design Tips]]
 - [[CAN Communication]]
 
 ### [[Software]]
