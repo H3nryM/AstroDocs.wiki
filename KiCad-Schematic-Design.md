@@ -32,12 +32,25 @@ From there, find where EDA/CAD models are located (with the example above, it sh
 
 Note that at the exact location of these buttons and some of the options may be different dependent on the vendor (and some might not have any of these options at all, especially if they are already a PCB, as with some CAN modules). 
 
-3. 
+3. Extract the zip file (if one was used).
+
+4. Once the extraction was complete, open the project schematic file. Once there, open symbol editor (which is adjacent to the mirror functions). Do note that the others that are adjacent, symbol library browser and footprint editor do NOT enable you to import a schematic symbol. 
+
+5. Scroll to the library you want to add the component to and make sure it is selected. Generally this library will be a custom one you have made for imported components owing to how the base component libraries are not editable in KiCad. 
+
+5. At the top left of your screen, select the import button and move to select the extracted schematic file. After you save you should be able to import it into your project or globally (depending on what you initially selected.
 
 # Using Components in KiCad
+There are several types of items on the schematic in KiCad. These include wires/buses, power symbols, input/output arrows and actual components.
+1. Power Symbols are ground, analog ground, power supplies, etc. These can be found under the add symbol button.
 
+2. Wires/buses are the simplest, they just connect everything else. It should be noted that buses are basically a bunch of wires tied together for the same purpose, generally digital inputs/outputs of the same system. Wires can be selected at the top right of the screen under power symbols.
+
+3. Input/output arrows (or in this case global nets is what KiCad calls it) help direct you to signals that are not on the page itself. They are on the right side of the screen. Note that the arrow pointing to the wire is an input, whereas pointing away from the wire is an output.
+
+4. Actual components are what makes the circuit what it is, it's core. To add components, I suggest 
 
 # Schematic Tips
 1. Use different analog and digital grounds.
 
-2. If there are too many components in your schematic, consider having a high level schematic, and several lower level schematics to make it easier to handle. You can use input/output arrows to indicate this.
+2. If there are too many components in your schematic, consider having a high level schematic, and several lower level schematics on a different page to make it easier to handle. You can use input/output arrows to indicate this. 
