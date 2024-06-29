@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To describe some tips for designing functional PCBs.</h>
+<h2 align="center">Objective: To introduce PCBs and to provide tips for designing them.</h>
 
 ***
 ### Contents
