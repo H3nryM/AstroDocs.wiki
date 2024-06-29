@@ -69,7 +69,7 @@
 - [[Battery Safety]]
   - [[Using the Balanced LiPo Charger]]
 - [[Electronic Components Inventory]]
-- [[Hall Effect Current Sensors]]
+- [[KiCad & PCB Design]]
 - [[CAN Communication]]
 
 ### [[Software]]
