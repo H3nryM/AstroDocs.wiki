@@ -68,12 +68,9 @@
 ### [[Electrical]]
 - [[Battery Safety]]
   - [[Using the Balanced LiPo Charger]]
+- [[CAN Communication]]
 - [[Electronic Components Inventory]]
 - [[KiCad & PCB Design]]
-  - [[KiCad Schematic Design]]
-  - [[KiCad PCB Design]]
-  - [[PCB Design Tips]]
-- [[CAN Communication]]
 
 ### [[Software]]
 - [[Software Setup]]
