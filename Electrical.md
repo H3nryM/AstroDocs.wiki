@@ -3,7 +3,6 @@
 ***
 ## Contents
 - [[Battery Safety]]
-  - [[Using the Balanced LiPo Charger]]
-- [[Electronic Components Inventory]]
 - [[CAN Communication]]
+- [[Electronic Components Inventory]]
 - [[KiCad & PCB Design]]
