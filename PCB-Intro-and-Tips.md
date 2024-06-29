@@ -45,3 +45,4 @@ There are several common nodes that can cover an entire layer, with that layer b
 ## <a name="custom-tag">Tips</a>
 1. Many "layers"/planes are not true layers. They often just hold information that is not sent to the actual board. For instance, they could be writing describing what component goes where, dimensions etc.
 2. It is advisable that you have built in circuit protection on larger PCBs. This circuit protection could include TVS diodes, fuses (or more rarely circuit breakers), bypass capacitors, or for higher voltages a purpose built chip.
+3. Try to have 1 0.1uF bypass capacitor (between power and ground) near each chip for every ground & power pin pair. This is to filter out the high frequency noise that chips may attract. For instance, an Op-Amp with 1 +5 V power supply pin, 1 -5 V power supply pin and the noninverting pin connected to ground should have 2 bypass capacitors. 
