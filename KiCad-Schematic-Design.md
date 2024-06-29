@@ -14,13 +14,13 @@ None
 # KiCad Overview
 KiCad is a electrical CAD software with both schematic and PCB capability. As a general rule, it is not used very often in industry, but for our purposes it is functional, bthereeing the best free electrical software out. It's main advantage is that it is effective and free, capable of doing all we need it to do (describe electrical systems and output gerber and drill files for PCB creation).
 
-# Installing KiCad
+## Installing KiCad
 Go to the following website to download KiCad based on your operating system, and run the .exe file that it downloads to install it:
 https://www.kicad.org/download/
 
 From there, run KiCad and open a new project using the file button at the top left of the screen.
 
-# Importing Components into KiCad
+## Importing Components into KiCad
 While KiCad does have a wealth of preexisting components already present in it's library, if designing your own schematic, you will almost certainly need to import additional parts (hence this discussion).
 
 1. The first step is find the seller website of the part you are looking for. An example website is shown below:
@@ -40,7 +40,7 @@ Note that at the exact location of these buttons and some of the options may be 
 
 5. At the top left of your screen, select the import button and move to select the extracted schematic file. After you save you should be able to import it into your project or globally (depending on what you initially selected.
 
-# Using Components in KiCad
+## Using Components in KiCad
 There are several types of items on the schematic in KiCad. These include wires/buses, power symbols, input/output arrows and actual components.
 1. Power Symbols are ground, analog ground, power supplies, etc. These can be found under the add symbol button.
 
@@ -50,7 +50,7 @@ There are several types of items on the schematic in KiCad. These include wires/
 
 4. Actual components are what makes the circuit what it is, it's core. To add components, I suggest using symbol library adjacent to symbol editor. After scrolling to what you component you want to import, double click the symbol name and place it as needed on the schematic.
 
-# Schematic Tips
+## Schematic Tips
 1. Use different analog and digital grounds.
 
 2. If there are too many components in your schematic, consider having a high level schematic, and several lower level schematics on a different page to make it easier to handle. You can use input/output arrows to indicate this. 
