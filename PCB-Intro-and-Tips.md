@@ -4,14 +4,16 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [What is a PCB?](#PCB-intro)
+  - [Terminology](#Basic-Terminology)
   - [Other](#Other)
+
 
 # Prerequisites
 None
 # PCB intro
 PCBs (printed circuit boards) are a printed out board where components are soldered into and on them. They help create circuits more reliable and smaller owing to how the connections occur with printed copper on a substrate instead of a series of wires that can become entangled and take up considerably more space. They can be thought of as a permanent breadboard.
 
-Basic terminology:
+# Basic terminology:
 
 Traces: The copper traces connect various pads in a PCB. They are analogous to wires, connecting the various components and serve the same purpose.
 
