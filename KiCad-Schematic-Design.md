@@ -27,6 +27,7 @@ While KiCad does have a wealth of preexisting components already present in it's
 https://www.digikey.com/en/products/detail/texas-instruments/LM358AN-NOPB/54928  
 
 From there, find where EDA/CAD models are located (with the example above, it should be directly under the datasheet link). 
+
 2. Click that link and then select the download format. To my knowledge, the snapMagic vs Ultralibrarian does not make much difference in the download, so use either of them. From there, select KiCad v6+, and then hit download.
 
 Note that at the exact location of these buttons and some of the options may be different dependent on the vendor (and some might not have any of these options at all, especially if they are already a PCB, as with some CAN modules). 
