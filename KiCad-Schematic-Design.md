@@ -48,7 +48,7 @@ There are several types of items on the schematic in KiCad. These include wires/
 
 3. Input/output arrows (or in this case global nets is what KiCad calls it) help direct you to signals that are not on the page itself. They are on the right side of the screen. Note that the arrow pointing to the wire is an input, whereas pointing away from the wire is an output.
 
-4. Actual components are what makes the circuit what it is, it's core. To add components, I suggest 
+4. Actual components are what makes the circuit what it is, it's core. To add components, I suggest using symbol library adjacent to symbol editor. After scrolling to what you component you want to import, double click the symbol and place it as needed.
 
 # Schematic Tips
 1. Use different analog and digital grounds.
