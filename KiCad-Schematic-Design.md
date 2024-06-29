@@ -30,6 +30,8 @@ From there, find where EDA/CAD models are located (with the example above, it sh
 
 Note that at the exact location of these buttons and some of the options may be different dependent on the vendor (and some might not have any of these options at all, especially if they are already a PCB, as with some CAN modules). 
 
+3. 
+
 # Using Components in KiCad
 
 
