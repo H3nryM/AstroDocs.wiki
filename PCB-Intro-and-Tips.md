@@ -5,6 +5,7 @@
 - [Prerequisites](#prerequisites)
 - [What is a PCB?](#PCB-intro)
   - [Terminology](#Basic-Terminology)
+  - [Layers](#Layers)
   - [Other](#Other)
 
 
@@ -26,5 +27,19 @@ Substrate: The layer of nonconductive material that separates the various conduc
 Through Hole Components: Components that do need to have holes drilled for them to be used for a PCB, going into the vias. 
 
 Surface mount components: Components that do not need to have holes drilled for them to be used for a PCB, just resting on Pads.
+
+# Layers
+PCBs cannot have direct overlap, which makes most PCBs impossible to design when crossing wires are present in a schematic, at least on a one layer schematic. What this means is that the substrate has two sides, so an additional layer can be used on the other side of the substrate. If more than two layers are needed, additional two layer substrates can be stacked on top of the existing PCB. This is why PCBs are almost always have even numbers of layers. It should be noted that each additional pair of layers added requires an exponentially greater sophisticated manufacturing process, which dramatically increases cost. Whenever possible, the number of layers should be kept as low as possible. 
+
+There are several common nodes that can cover an entire layer, with that layer being just a sheet:
+
+1. Ground is almost always given a whole layer just to itself (even in many 2 layer designs).
+
+2. Power is often given a whole layer itself (for 4+ layer designs especially).
+
+3. Analog ground is often given itself it's own layer just for itself (if many analog components are used). 
+
+4. All remaining layers are used for signals.
+
 
 ## <a name="custom-tag">Other</a>
