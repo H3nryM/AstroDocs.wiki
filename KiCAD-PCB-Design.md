@@ -43,4 +43,4 @@ To choose the number of layers on your schematic, you should go to File -> Board
 To automatically add parts from the schematic and/or refresh changed connections from the schematic you can click "Update PCB from schematic" at the top of the screen, adjacent to 3D viewer. It should have you automatically try to place unplaced parts from the schematic onto the PCB in a block. You can then move them manually elsewhere by right clicking them and selecting move. Meanwhile, the green lines indicate that those two nodes should be directly connected. When done like this, you cannot directly connect any two nodes that lack the green lines between them, which is great for reducing error. 
 
 ### Running DRC
-Design Rule Check (DRC) is a checking tool that helps reduce errors when designing PCBs. 
+Design Rule Checker (DRC) is a checking tool that helps reduce errors when designing PCBs. Under tools at the top, select Design Rule Checker and then run DRC. It should provide you with a list of errors and warnings that you should attempt to correct (ideally).
