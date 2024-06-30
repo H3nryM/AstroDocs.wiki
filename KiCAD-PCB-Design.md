@@ -25,3 +25,11 @@ While it is possible to manually manage the creation of a PCB entirely manually,
 Adjacent to the simulator button there is an assigning footprints button. Once you click that button, you will see three list. The one on the left is the one with all the footprint libraries, whereas the one on the right shows all the footprints in the selected library. The list in the center is the list with all the components from the schematic whose footprints need to be assigned. To assign a footprint, select the part from the middle list, then the footprint from the list on the right, then hit ok.
 
 ## PCB Editor
+### Choosing the Number of Layers
+To choose the number of layers on your schematic, you should go to File -> Board Setup. From there, navigate to Physical Stackup and at the top there should be an option to select the number of copper layers that you want in your PCB. Meanwhile, in Board Editor Layers you can decide which layers you want to be signals, which you want to be power planes, as well as their names. I suggest taking a look at [[PCB Intro and Tips]] for more information about layers. 
+
+### General Tools
+
+
+### Updating PCB from Schematic
+
