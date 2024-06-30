@@ -50,7 +50,11 @@ There are several types of items on the schematic in KiCad. These include wires/
 
 4. Actual components are what makes the circuit what it is, it's core. To add components, I suggest using symbol library adjacent to symbol editor. After scrolling to what you component you want to import, double click the symbol name and place it as needed on the schematic.
 
+5. Once your schematic is complete, you might consider making it a PCB ([[KiCad PCB Design]], [[PCB Intro and Tips]]).
+
 ## Schematic Tips
 1. Use different analog and digital grounds.
 
 2. If there are too many components in your schematic, consider having a high level schematic, and several lower level schematics on a different page to make it easier to handle. You can use input/output arrows to indicate this. 
+
+3. Add no connect flags in schematics when needed. 
