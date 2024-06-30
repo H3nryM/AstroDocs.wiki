@@ -24,12 +24,19 @@ While it is possible to manually manage the creation of a PCB entirely manually,
 ## Assigning-Footprints
 Adjacent to the simulator button there is an assigning footprints button. Once you click that button, you will see three list. The one on the left is the one with all the footprint libraries, whereas the one on the right shows all the footprints in the selected library. The list in the center is the list with all the components from the schematic whose footprints need to be assigned. To assign a footprint, select the part from the middle list, then the footprint from the list on the right, then hit ok.
 
+Note: Not all the footprints you assign will have vias in them. Many of them could be surface mount components allowing you to only connect them on the top layer. 
+
 ## PCB Editor
 ### Choosing the Number of Layers
 To choose the number of layers on your schematic, you should go to File -> Board Setup. From there, navigate to Physical Stackup and at the top there should be an option to select the number of copper layers that you want in your PCB. Meanwhile, in Board Editor Layers you can decide which layers you want to be signals, which you want to be power planes, as well as their names. I suggest taking a look at [[PCB Intro and Tips]] for more information about layers. 
 
 ### General Tools
+1. The Layers are visible on the right side, as a general rule only touch the copper layers (with the suffix .cu). 
 
+2. To add additional components, just hit place at the top of the screen and navigate to the desired footprint. Note that this method is incompatible with the schematic to PCB method that I am suggesting here. 
 
 ### Updating PCB from Schematic
+To automatically add parts from the schematic and/or refresh changed connections from the schematic you can click "Update PCB from schematic" at the top of the screen, adjacent to 3D viewer. It should have you automatically try to place unplaced parts from the schematic onto the PCB in a block. You can then move them manually elsewhere by right clicking them and selecting move. Meanwhile, the green lines indicate that those two nodes should be directly connected. When done like this, you cannot directly connect any two nodes that lack the green lines between them, which is great for reducing error. 
 
+### Running DRC
+Design Rule Check (DRC) is a checking tool that helps reduce errors when designing PCBs. 
