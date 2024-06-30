@@ -31,11 +31,13 @@ Note: Not all the footprints you assign will have vias in them. Many of them cou
 To choose the number of layers on your schematic, you should go to File -> Board Setup. From there, navigate to Physical Stackup and at the top there should be an option to select the number of copper layers that you want in your PCB. Meanwhile, in Board Editor Layers you can decide which layers you want to be signals, which you want to be power planes, as well as their names. I suggest taking a look at [[PCB Intro and Tips]] for more information about layers. 
 
 ### General Tools
-1. The Layers are visible on the right side, as a general rule only touch the copper layers (with the suffix .cu). 
+1. For every PCB, an edge must be added. This can be done easily by drawing a rectangle around the PCB on the Edge.Cuts layer. It can be measured on a different layer using the ruler function on the right side of the screen
 
-2. For layers that are for power/ground, you need to use the add filled zone on the right side of the screen after selecting the layer in question. From there, you will be prompted to select the name of the net you are assigning to that filled zone. After selecting it, you will need to outline the area you want filled. 
+2. The Layers are visible on the right side, as a general rule only touch the copper layers (with the suffix .cu). 
 
-3. To add additional components, just hit place at the top of the screen and navigate to the desired footprint. Note that this method is incompatible with the schematic to PCB method that I am suggesting here. 
+3. For layers that are for power/ground, you need to use the add filled zone on the right side of the screen after selecting the layer in question. From there, you will be prompted to select the name of the net you are assigning to that filled zone. After selecting it, you will need to outline the area you want filled. 
+
+4. To add additional components, just hit place at the top of the screen and navigate to the desired footprint. Note that this method is incompatible with the schematic to PCB method that I am suggesting here. 
 
 ### Updating PCB from Schematic
 To automatically add parts from the schematic and/or refresh changed connections from the schematic you can click "Update PCB from schematic" at the top of the screen, adjacent to 3D viewer. It should have you automatically try to place unplaced parts from the schematic onto the PCB in a block. You can then move them manually elsewhere by right clicking them and selecting move. Meanwhile, the green lines indicate that those two nodes should be directly connected. When done like this, you cannot directly connect any two nodes that lack the green lines between them, which is great for reducing error. 
