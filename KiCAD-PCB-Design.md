@@ -33,7 +33,9 @@ To choose the number of layers on your schematic, you should go to File -> Board
 ### General Tools
 1. The Layers are visible on the right side, as a general rule only touch the copper layers (with the suffix .cu). 
 
-2. To add additional components, just hit place at the top of the screen and navigate to the desired footprint. Note that this method is incompatible with the schematic to PCB method that I am suggesting here. 
+2. For layers that are for power/ground, you need to use the add filled zone on the right side of the screen after selecting the layer in question. From there, you will be prompted to select the name of the net you are assigning to that filled zone. After selecting it, you will need to outline the area you want filled. 
+
+3. To add additional components, just hit place at the top of the screen and navigate to the desired footprint. Note that this method is incompatible with the schematic to PCB method that I am suggesting here. 
 
 ### Updating PCB from Schematic
 To automatically add parts from the schematic and/or refresh changed connections from the schematic you can click "Update PCB from schematic" at the top of the screen, adjacent to 3D viewer. It should have you automatically try to place unplaced parts from the schematic onto the PCB in a block. You can then move them manually elsewhere by right clicking them and selecting move. Meanwhile, the green lines indicate that those two nodes should be directly connected. When done like this, you cannot directly connect any two nodes that lack the green lines between them, which is great for reducing error. 
