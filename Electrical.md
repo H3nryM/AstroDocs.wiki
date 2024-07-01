@@ -6,4 +6,4 @@
 - [[CAN Communication]]
 - [[Electronic Components Inventory]]
 - [[KiCad & PCB Design]]
-- ([Parts and Connectors List] (https://docs.google.com/spreadsheets/d/190MPEfuZ9HF5iaRzi8hRXaJ9Z58ctEfY1wZYHCzawqY/edit?gid=908439574#gid=908439574))
+- [[Parts and Connectors List|https://docs.google.com/spreadsheets/d/190MPEfuZ9HF5iaRzi8hRXaJ9Z58ctEfY1wZYHCzawqY/edit?gid=908439574#gid=908439574]]
