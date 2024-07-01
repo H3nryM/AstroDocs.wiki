@@ -6,3 +6,4 @@
 - [[CAN Communication]]
 - [[Electronic Components Inventory]]
 - [[KiCad & PCB Design]]
+- [[Parts and Connectors List]]
