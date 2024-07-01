@@ -6,6 +6,7 @@
 - [What is a PCB?](#PCB-intro)
   - [Terminology](#Basic-Terminology)
   - [Layers](#Layers)
+  - [Issues with Imports](#Imports)
   - [Tips](#Tips)
 
 
@@ -43,6 +44,8 @@ There are several common nodes that can cover an entire layer, with that layer b
 
 4. All remaining layers are used for signals.
 
+## Imports
+There are times when your imported files will not be perfect, having pins incorrectly assigned from schematic to footprint or simply missing. In these cases, you will need to modify the symbol (more rarely the footprint) to add the additional needed pins. This can be done by selecting the symbol, right clicking and selecting edit with symbol editor. From there you just need to add the pins with the correct labels and above all else the right pin numbers (essential for communicating to the footprint).
 
 ## <a name="custom-tag">Tips</a>
 1. Many "layers"/planes are not true layers. They often just hold information that is not sent to the actual board. For instance, they could be writing describing what component goes where, dimensions etc.
