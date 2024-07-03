@@ -557,28 +557,51 @@ Even one performance requirement may have many associated ility requirements. Ju
 In my opinion, his advice is for us to use our best judgment. I think we could try to self-study the specialties or find a graduate student studying them.
 
 # Verification
+Verification is how to be sure that you got what you needed.
+
+If you don't verify that your system completes its objectives within its constraints, how can you know that you've met the objectives of the competition until you go to the competition? If you don't verify its size, for example, it may be outside of the maximum bounding box, and too late to fix it, disqualifying the team.
 
 ## Why we verify
-the fundamental concept of verification
-whatcan happen without
-what finally happened
-another important concept
+To reduce the risk of failure.
+
+If we wrote perfect requirements that others understood exactly as we mean them, there would be no risk. But we are humans. Therefore, we verify to reduce the risk of imperfect requirements or misunderstandings.
+
+Lacking just one key verification requirement, systems have failed, costs have blown up, companies have died, etc.
 
 ## Why verification is hard
-more important concepts
-verification is expensive
+Verification can be successful when the key driving requirement is not satisfied. For example, a verification requirement by the U.S. government for dog food was that it must have a certain amount of protein, but their test did not distinguish between digestible and non-digestible proteins, so a foreign company essentially killed a bunch of dogs because of the poor verification requirement. Therefore, it is important to write high-quality verification requirements.
+
+Verification can fail when the key driving requirement is satisfied.
+
+Verification can consume over 95% of the development budget for major projects. For example, if we had to build a realistic lunar simulated environment, that would cost a whole lot more than our robot. We can't afford to do that, but you see how it can be very expensive to verify properly.
+
+Testing and verification can take much longer than system development. Therefore, allocate time in your schedule to verify. More time to verify = more risk mitigated.
 
 ## How to verify
-don't forget 
+Include what constitutes success in the verification requirements. For example, if you are verifying your system is beneath a mass threshold via inspection on a scale, success is that number reading less than X kg.
+
+Verify all of your interfaces. For example, if two things are connected by a plug and receptacle, verify by inspection that they are of the same type.
+
+Consider your ConOps for your verification context. For example, verify that a human can press your emergency stop button.
+
+> Note: He recommends writing the verification requirement simultaneously with its corresponding requirement. These may iterate.
 
 ### Verification methods
-- inspect
-- test
-- demonstrate
-- analyze
+You can use a trade study to determine which method to use. You can verify if you:
+- Inspect
+  - Look at it
+  - Use a simple measurement such as reading a scale.
+- Test
+  - Run an experiment, gather data, and analyze the results
+- Demonstrate
+  - Run the system to see if it works, usually at extreme conditions or for extreme durations.
+- Analyze
+  - Work out the math
+  - Use a simulation
 
-method proportions to expect
+There is a great chart at 23:40, but basically expect to use mostly analysis and demonstrations at SRR, a little more testing and inspection at SDR, a close to even split at PDR, and testing and inspection at CDR. Notice that you plan these as you go down the system hierarchy, but you implement them in reverse. Remember the "V" chart!
 
 ### What to verify
-use common sense
+Focus on the key driving requirements, but a verification requirement should be written for each requirement.
 
+Know that it is unlikely to verify all requirements at all levels of the system hierarchy. Therefore, use common sense to select a balance of time, money, and risk by not verifying certain requirements. Document this decision with its justification.
