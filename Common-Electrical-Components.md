@@ -8,5 +8,7 @@ Buck Converter| Higher Voltage | Lower Voltage | To efficiently convert to a low
 Boost Converter| Lower Voltage | Higher Voltage | To convert to a higher voltage| REPLACE 
 Quartz Timer| REPLACE | REPLACE  | REPLACE | REPLACE 
 Linear Actuator| REPLACE | REPLACE  | REPLACE | REPLACE 
+Motor Driver
 Op Amp| REPLACE | REPLACE  | REPLACE | REPLACE 
 Optocoupler| REPLACE | REPLACE  | REPLACE | REPLACE 
+Transducer| REPLACE | REPLACE  | REPLACE | REPLACE 
