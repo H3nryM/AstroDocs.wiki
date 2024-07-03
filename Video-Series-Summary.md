@@ -505,8 +505,16 @@ Suppose the project begins with the winner of the trade study, but at some point
 Next, go back to the system hierarchy and locate the key driving requirement that was traced from the original trade study result. All entities below this entity are potentially affected, but no others. Therefore, you can focus on fixing that branch of the system hierarchy.
 
 # Integrating Reliability, Safety, and Other Specialties
+The specialties support the development of the project throughout the entire life cycle.
 
 ## Why the specialties are important
+Often, a specialty requirement can be the primary key driving requirement. For example:
+- If a defense system does not have an extremely high probability of **availability**, it may be useless in a moment of need.
+- If a commercial product does not have cost-effective **manufacturability**, it won't be able to make the corporation a profit.
+- If NASA's missions doesn't have an extremely high probability of **safety**, the crew could be lost and the mission could fail, wasting billions of dollars.
+
+If an ility is a key driving requirement, then, of course, it will drive the design of the system. So that's why they're important, Jack.
+
 ## Defining the specialties
 **Reliability** is the probability that the system will operate as intended for the specified service lifetime.
 
@@ -523,6 +531,24 @@ Next, go back to the system hierarchy and locate the key driving requirement tha
 **Transportability** is the probability that an item can be restored to operate as intended after transport.
 
 ## How to use information from the ilities
+The ilities are probabilistic at their core. This establishes the maximum acceptable risk. Most of them are highly interrelated.
+
+For example, if the system ends up with 95% reliability, the maximum acceptable risk of failure (during a specified period of time) is 5%. Notice that availability cannot exceed 95%, because a broken system is not available. Similarly, a system in repair is not available, so availability is also driven by maintainability and logistics.
+
+Therefore, it is important to set up relationships between them to ensure that each ility is satisfied at every baseline.
+
 ## How to do the ilities
+State ility requirements using a probability over a period of time. For example: the system shall have 95% reliability over 100 hours of operation.
+
+Even one performance requirement may have many associated ility requirements. Just like performance requirements, ility requirements are traceable. Verifying ility requirements is very difficult, but a good starting place is:
+- First, identify the important ilities for the project
+  - Ensure the whole team is aware of these and their meanings
+- Consider these as key parameters for TPMs and as evaluation criteria for trade studies
+- Address these at every milestone
+  - Use a checklist to ensure they have been considered with all work up through the present milestone
+- It should be someone's job to address these ilities at every step of the system design process
+- Use your common sense
+
+In my opinion, his advice is for us to use our best judgment. I think we could try to self-study the specialties or find a graduate student studying them.
 
 # Verification
