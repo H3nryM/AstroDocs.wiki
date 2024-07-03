@@ -64,18 +64,23 @@
   - [How to use information from the ilities](#how-to-use-the-information-from-the-ilities)
   - [How to do the ilities](#how-to-do-the-ilities)
 - [Verification](#verification)
+  - [Why we verify](#why-we-verify)
+  - [Why verification is hard](#why-verification-is-hard)
+  - [How to verify](#how-to-verify)
+    - [Verification methods](#verification-methods)
+    - [What to verify](#what-to-verify)
 
 # Prerequisites
 To understand the content on this page, you should have read the [[SE Overview]] Wiki.
 
-Why? When I first watched the videos, a lot of it didn't stick. More bluntly—I thought they were stupid. When I revisted them after *doing* SE for a year, I was like wow these are so useful, why didn't I give them credit?
+Why? When I first watched the videos, a lot of it didn't stick. More bluntly—I thought they were stupid. When I revisited them after *doing* SE for a year, I was like wow these are so useful, why didn't I give them credit?
 
-I think I needed a primer to understand why this stuff is useful and some context as to what everything is. Hopefully, the [[SE Overview]] Wiki accomplishes that for you. If not—if you find yourself thinking that a particular video was a waste of time—you can try reaching out to the leadership team. If you're on the leadership team, try asking your team lead. If you're the team lead, I would recommend bringing it up with your faculty advisor. Hopefully, they can help you get meaning from them. And maybe then you can improve our SE documentation for the next person :)
+I think I needed a primer to understand why this stuff is useful and some context as to what everything is. Hopefully, the [[SE Overview]] Wiki accomplishes that for you. If not—if you find yourself thinking that a particular video was a waste of time—you can try reaching out to the leadership team. If you're on the leadership team, try asking your team lead. If you're the team lead, I would recommend bringing it up with your faculty advisor. Hopefully, these people can help you get meaning from them. And maybe then you can improve our SE documentation for the next person :)
 
 # FYI
-Here is [the video series](https://www.youtube.com/playlist?list=PLEo3m7RSC7BtSdcf73ovw8tKj0Xce6YFD) that these notes are based on.
+Here is [the video series](https://www.youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht) ([backup copy](https://www.youtube.com/playlist?list=PLEo3m7RSC7BtSdcf73ovw8tKj0Xce6YFD)) that these notes are based on.
 
-I've watched [the entire series](https://www.youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht) a few times, so I can promise you that a lot of it feels repetitive, boring, obvious, or useless. Still, I feel that there is a lot of value in each one.
+I've watched [the entire series](https://www.youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht) a few times, so I can promise you that a lot of it feels repetitive, boring, obvious, or useless. I don't think he's a strong presenter. Still, I feel that there is a lot of value in each one, and believe Mark to be a very good SE.
 
 [Systems Engineering and the Project Life Cycle](#systems-engineering-and-the-project-life-cycle) and [Systems Design vs Engineering Design](#systems-design-vs-engineering-design) were selected as the most critical for all team members by a previous team lead, Thomas Giattino.
 
@@ -552,3 +557,28 @@ Even one performance requirement may have many associated ility requirements. Ju
 In my opinion, his advice is for us to use our best judgment. I think we could try to self-study the specialties or find a graduate student studying them.
 
 # Verification
+
+## Why we verify
+the fundamental concept of verification
+whatcan happen without
+what finally happened
+another important concept
+
+## Why verification is hard
+more important concepts
+verification is expensive
+
+## How to verify
+don't forget 
+
+### Verification methods
+- inspect
+- test
+- demonstrate
+- analyze
+
+method proportions to expect
+
+### What to verify
+use common sense
+
