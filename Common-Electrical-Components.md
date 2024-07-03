@@ -4,8 +4,8 @@
 ***
 Part Name | Input| Output| Purpose| Example link
 -- | -- | -- | -- | --
-Buck Converter| Higher Voltage | Lower Voltage | To reduce voltage | REPLACE 
-Boost Converter| Lower Voltage | Higher Voltage | To increase voltage| REPLACE 
+Buck Converter| Higher Voltage | Lower Voltage | To efficiently convert to a lower voltage | REPLACE 
+Boost Converter| Lower Voltage | Higher Voltage | To convert to a higher voltage| REPLACE 
 Quartz Timer| REPLACE | REPLACE  | REPLACE | REPLACE 
 Linear Actuator| REPLACE | REPLACE  | REPLACE | REPLACE 
 Op Amp| REPLACE | REPLACE  | REPLACE | REPLACE 
