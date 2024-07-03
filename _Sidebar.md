@@ -103,6 +103,7 @@
 ### [[Systems Engineering]]
 - [[SE Overview]]
 - [[Video Series Summary]]
+- [[2022 SE Seminar]]
 
 ### [[Admin]]
 - [[Private Resource Directory]]
