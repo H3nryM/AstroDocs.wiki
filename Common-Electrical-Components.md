@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To list common electrical components and their uses.</h>
+<h2 align="center">Objective: To list common electrical components and their uses (largely for new people).</h>
 
 
 ***
