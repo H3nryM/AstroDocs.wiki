@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To provide a documentation page template.</h>
+<h2 align="center">Objective: To summarize the NASA-provided SE video series.</h>
 
 ***
 ### Contents
