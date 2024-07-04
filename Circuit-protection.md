@@ -32,11 +32,11 @@ TVS diodes, Varistors and Gas Discharge Tubes all perform the same essential fun
 Criteria | TVS Diodes| Varistors| Gas Discharge Tubes | Notes
 -- | -- | -- | -- | --
 What is it| Basically a potent zener diode| A variable resistor whose effective resistance changes with applied voltage| A tube with gas that is generally an open circuit but can behave like a short if sufficient voltage is applied across it | -
-Cost| Medium | Inexpensive| Varies | --
-Reaction time| Very fast | Fast| Relatively slow | --
-Size| Very small | Small| Larger | --
-Voltage| Small| Large | Very Large| --
-Lifespan| Medium| Small| Large| --
+Cost| Medium | Inexpensive| Varies | -
+Reaction time| Very fast | Fast| Relatively slow | -
+Size| Very small | Small| Larger | -
+Voltage| Small| Large | Very Large| -
+Lifespan| Medium| Small| Large| -
 Leakage Current| Low| Relatively Large| Very small| GDT have follow current which needs to be mitigated for proper use
 Applications| Sensitive electronics| High Energy Systems | Very High Energy Systems (power) | --
 
