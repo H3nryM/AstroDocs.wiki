@@ -68,8 +68,10 @@
 ### [[Electrical]]
 - [[Battery Safety]]
 - [[CAN Communication]]
-- [[Electronic Components Inventory]]
+- [[Circuit Protection]]
+- [[Common Electrical Components]]
 - [[KiCad & PCB Design]]
+- [[Parts and Connectors List]]
 
 ### [[Software]]
 - [[Software Setup]]
