@@ -8,6 +8,8 @@
   - [Fuses vs Circuit Breakers](#Fuses-vs-Circuit-Breakers)
   - [TVS diodes vs Varistors vs Gas Tubes](#TVS-diodes-vs-Varistors-vs-Gas-Discharge-Tubes)
   - [Other](#Other)
+- [Bypass Capacitor](#Bypass-Capacitor)
+
 # Prerequisites
 None
 # Circuit-Protection
@@ -41,4 +43,7 @@ Leakage Current| Low| Relatively Large| Very small| GDT have follow current whic
 Applications| Sensitive electronics| High Energy Systems | Very High Energy Systems (power) | --
 
 ## Other
+There are other a variety of other circuit protection devices out there, but they are far less commonly used. These include PPTC/Resettable Fuses, Thermistors, Transient Blocking Units, Current Limiting Diodes, Thyristors and Ferrite Beads with inductors. I do not suggest using these for Astrobotics purposes (as of Summer 2024), but they may be encountered in industry for specialized purposes. 
+
+# Bypass Capacitor
 I suggest having a 100uF (or more depending on the power source) capacitor going from power to ground near your power source, ideally beyond other circuit protection. This capacitor's job is largely to just absorb many short term fluctuations in the power supply, to smooth it out. While not circuit protection, it is often placed near the other components so it is included here. 
