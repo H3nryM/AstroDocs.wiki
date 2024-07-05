@@ -11,4 +11,4 @@ Linear Actuator| Power| Movement| An electric motor that pushes in a line| https
 Motor Controller| Power| Instructions to a motor| To enable easier control of a motor| https://www.revrobotics.com/rev-11-2158/
 Op Amp| Input signal| Output Signal| To do almost any kind of signal manipulation with other tools| https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fop07c
 Optocoupler| Signal| Isolated version of that signal| To help isolate data lines from their source| https://www.vishay.com/docs/81753/vo615a.pdf
-Transducer| One type of information| A different type of information  | To transform information into something usable by a different component| REPLACE 
+Transceiver| One type of information| A different type of information  | To transform information into something usable by a different component| [REPLACE](https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftlin1028-q1) 
