@@ -7,6 +7,8 @@
   - [Importing Footprints](#Importing-Footprints)
   - [Assigning Footprints](#Assigning-Footprints)
   - [Using PCB Editor](#PCB-Editor)
+- [Trace Width](#Trace-Width)
+
 # Prerequisites
 [[KiCad Schematic Design]]
 # KiCad PCB Basics
@@ -44,3 +46,18 @@ To automatically add parts from the schematic and/or refresh changed connections
 
 ### Running DRC
 Design Rule Checker (DRC) is a checking tool that helps reduce errors when designing PCBs. Under inspect at the top, select Design Rule Checker and then run DRC. It should provide you with a list of errors and warnings that you should attempt to correct (ideally).
+
+# Trace Width
+Try to have the width of the traces correspond to the maximum current that goes through them according to the table below.
+Current Maximum (A) | Width (mm)
+-- | --
+1 A | 0.25
+2 A | 0.76
+3 A | 1.27
+4 A | 2.03
+5 A | 2.79
+6 A | 3.81
+7 A | 4.57
+8 A | 5.59
+9 A | 6.60
+10 A | 7.62
