@@ -33,16 +33,6 @@
 
 ### [[CAD and Data Management]]
 - [[Onboarding]]
-  - [Getting Started](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#getting_started)
-  - [Getting Help](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#getting_help)
-  - [Installing Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#installing_solidworks)
-  - [Getting Started with Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#starting_solidworks)
-    - [New to Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#new_solidworks)
-    - [Experience in Other CAD Softwares / Basic Knowledge of Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#other_solidworks)
-    - [Proficient in Solidworks](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#proficent_solidworks)
-  - [File Naming](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#file_naming)
-  - [File Properties](https://github.com/VTAstrobotics/Documentation/wiki/Onboarding#file_properties)
-
   - [[Setup]]
   - [[General Tips]]
   - [[Technical Drawings]]
