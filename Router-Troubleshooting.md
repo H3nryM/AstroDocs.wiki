@@ -14,7 +14,7 @@ You will need
   - Technically, this is not a strict requirement, but I'll assume you have it set up. If you don't, you should at least know how to use your OS's terminal
 - proximity to our router
 
-> Note: our router in 2023 was a NETGEAR R6020 router. This is labeled on the router itself. in 2024, we used a TP-Link Archer C54 prior to the competition, but then a TP-Link (**TODO** insert router model) at the competition.
+> Note: our router in 2023 was a NETGEAR R6020 router. This is labeled on the router itself. in 2024, we used a TP-Link Archer C54 prior to the competition, but then a TP-Link AX3000 at the competition.
 
 > Note: the login credentials to the routers are labeled on the routers themselves. I will not include them in this public document.
 
