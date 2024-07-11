@@ -22,6 +22,8 @@ You will need
 ## Router Settings
 The router settings page gives you access to a variety of tools. Some of the most useful include easily viewing all other connected devices (and their IP addresses) and assigning a static IP address.
 
+If it is not working to transmit data, you likely need to update the date and time. Check that this is the case. To update the date and time, you need to connect the router to the Internet via an Ethernet cable to its input port, for about 30 seconds. It will automatically update its date and time. This is lost on a power loss. Very annoying!
+
 ### Getting There
 To actually get to the settings page,
 - Connect to the router
@@ -37,4 +39,8 @@ To actually get to the settings page,
 - Type in the credentials. I choose not to reproduce the credentials here, publicly, since they are on the router itself.
 
 # TP-Link
+To get the settings page, just go to tplinkwifi.net. That's always worked for me, unlike the NETGEAR...
+
 > Note: You cannot add letters to the password to join the network, at least on the Archer C54. When I tried to change the password, it seemed to work but then the router was basically just dead until I factory reset it. So, the password is all numbers.
+
+If it is not working to transmit data, you likely need to update the date and time. Check that this is the case. To update the date and time to the present, I like to go to the setting that lets it take the date and time from the host device (my computer). This is lost on a power loss. Very annoying!
