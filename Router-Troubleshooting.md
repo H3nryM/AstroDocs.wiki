@@ -3,23 +3,26 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Router Settings](#router-settings)
-  - [Getting There](#getting-there)
+- [NETGEAR](#netgear)
+  - [Router Settings](#router-settings)
+    - [Getting There](#getting-there)
+- [TP-Link](#tp-link)
 
 # Prerequisites
 You will need
-- The VM we set up in [[Software Setup]]
+- to have completed[[Software Setup]]
   - Technically, this is not a strict requirement, but I'll assume you have it set up. If you don't, you should at least know how to use your OS's terminal
-- Proximity to our WAP (aka router)
+- proximity to our router
 
-> Note: our router (as of 2023) is a NETGEAR R6020 router. This is labeled on the router itself, but in case that label is damaged, here you go.
+> Note: our router in 2023 was a NETGEAR R6020 router. This is labeled on the router itself. in 2024, we used a TP-Link Archer C54 prior to the competition, but then a TP-Link (**TODO** insert router model) at the competition.
 
-> Note: the login credentials to the router are also labeled on the router itself. I will not include them on this public document.
+> Note: the login credentials to the routers are labeled on the routers themselves. I will not include them in this public document.
 
-# Router Settings
+# NETGEAR
+## Router Settings
 The router settings page gives you access to a variety of tools. Some of the most useful include easily viewing all other connected devices (and their IP addresses) and assigning a static IP address.
 
-## Getting There
+### Getting There
 To actually get to the settings page,
 - Connect to the router
   - The router should be powered via its barrel jack connector. It needs nothing more, though it may have other things connected to it
@@ -32,3 +35,6 @@ To actually get to the settings page,
     - On Windows, run `ipconfig`. Find the router's address like [this](https://drive.google.com/file/d/1LyExTUOJ0AKgUlVq4wNBlj1c6QmmSmjC/view?usp=drive_link). Now try the address listed as `Default Gateway`.
     - Otherwise, run `ifconfig`. Find the router's address like [this](https://drive.google.com/file/d/1tS16-bUvMRItnpMWheF4a6QIw6-xCqSS/view?usp=drive_link).
 - Type in the credentials. I choose not to reproduce the credentials here, publicly, since they are on the router itself.
+
+# TP-Link
+> Note: You cannot add letters to the password to join the network, at least on the Archer C54. When I tried to change the password, it seemed to work but then the router was basically just dead until I factory reset it. So, the password is all numbers.
