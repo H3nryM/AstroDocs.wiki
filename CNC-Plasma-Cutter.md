@@ -41,7 +41,7 @@ To understand the content on this page, you should
 First, sign in on the sign-in sheet.
 
 ## Workpiece setup
-Place your workpiece (a piece of sheet metal) on the bed. I usually place mine somewhere in the middle because I don't want some of it outside the machine's limits.
+Place your workpiece (a piece of sheet metal) on the bed. I usually place mine somewhere in the middle because I don't want some of it outside the machine's limits and want the freedom to set my Home position, as often it is not on the part or workpiece.
 
 > Note: If the tool head isn't in the back corner, push it into the back corner to give your workpiece room. This will also help when homing the machine. If it doesn't want to move, chances are, the software is already open and you can go in there and click a button that says "ALL OFF" to shut off the motors. Then, close the software and push the tool head.
 
@@ -78,6 +78,18 @@ This is why someone invented the idea of a lead-in. A lead-in begins the cut off
 Once you have successfully selected each desired curve, click `End`. If this is a large, multifaceted, or repeated piece, save this as a `.tap` file to your flash drive. Then, you can load this at another time without having to select your lines again. Select `Close` to return to the regular software with your G-code generated.
 
 ### Align the part on the workpiece
+You should now see your part, in white, on the screen over the table. If not, at the bottom, there are two buttons: `Table view` and `Part view` that can help locate your part within the table.
+
+To align your part to the exact location you desire on your workpiece, you will move the tool head using the onscreen controls and set home positions. Eventually, you will get it where you want it.
+
+Here is the process I use:
+1. Move the tool head to a guessed Home position using the onscreen buttons `X-`, `X+`, `Y-`, and `Y+`. You should not need to move Z as it should be as high as possible, but you can using the `(uparrow) Torch` and `(downarrow) Torch` buttons.
+2. Select `Home XY`
+3. Right-click on a "corner" of your part in the software and select `Go to ...` (where ... is the XY coordinate where you right clicked). This moves the tool head to above that location of your part.
+4. Repeat Step 3 with all "corners" until you have either spotted an alignment error or are satisfied with your alignment.
+5. If you spotted an alignment error, repeat the process with an updated guessed Home position.
+
+> Note: If you know a little G-code, you can usually find the outer profile line in the list of commands in the bottom right corner of the screen. By selecting this command and running the machine, you can watch it trace the whole outer profile. Be 100% sure that the machine is off. This is not something to do your first time.
 
 ## Machine setup
 # Cutting
