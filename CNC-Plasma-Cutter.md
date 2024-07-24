@@ -5,9 +5,9 @@
 - [Prerequisites](#prerequisites)
 - [What to bring](#what-to-bring)
 - [Setup](#setup)
-  - [Machine setup](#machine-setup)
   - [Workpiece setup](#workpiece-setup)
   - [Software setup](#software-setup)
+  - [Machine setup](#machine-setup)
 - [Cutting](#cutting)
 - [Postprocessing](#postprocessing)
 - [Shutting down](#shutting-down)
@@ -36,9 +36,17 @@ To understand the content on this page, you should
   - More on this later, but the three parts are: [electrodes](https://www.amazon.com/Donwind-Electrodes-Hypertherm-Powermax-consumables/dp/B07QK9ZGGQ/ref=sr_1_4?s=hi&sr=1-4), [nozzles](https://www.amazon.com/Donwind-220816-Nozzles-Cutting-Consumables/dp/B07RBKX9SJ/ref=sr_1_3_sspa?s=hi&sr=1-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY), and [shields](https://www.amazon.com/220817-Machine-Mechanized-Cutting-Consumable/dp/B0981N8JYJ/ref=sr_1_4?s=hi&sr=1-4). The team should own some or you can ask Phil for some if they're in bad shape.
 
 # Setup
-## Machine setup
+First, sign in on the sign-in sheet.
+
 ## Workpiece setup
+Place your workpiece (a piece of sheet metal) on the bed. I usually place mine somewhere in the middle because I don't want some of it outside the machine's limits.
+
+*Optional:* You may want to clamp your workpiece down to the table. This helps prevent warping in larger or longer cuts. Phil recommends placing something heavy on the workpiece, but I find this gets in the way too often. Instead, I usually drill holes *where I'm sure I don't need material* and zip tie it down to the slats, hard.
+
+Now, take the ground connection and place it on your material. Anywhere off to the side should be fine. If you are lucky enough to be using steel, you can turn the handle on the head of this connector to engage an electromagnet for a better connection.
+
 ## Software setup
+## Machine setup
 # Cutting
 # Postprocessing
 # Shutting down
