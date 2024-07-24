@@ -92,7 +92,19 @@ Here is the process I use:
 > Note: If you know a little G-code, you can usually find the outer profile line in the list of commands in the bottom right corner of the screen. By selecting this command and running the machine, you can watch it trace the whole outer profile. Be 100% sure that the machine is off. This is not something to do your first time.
 
 ## Machine setup
+Okay, so we now have our workpiece mounted and grounded, as well as our part's G-code generated and placed in the desired location of our workpiece. Now is when I like to get set up the machine to cut.
+
+**If you are cutting aluminum,** it is absolutely critical that you turn on the bubbles or you will cause an explosion. There is a valve at the back of the machine. If you don't know, ASK.
+
+While at the back of the machine, look to the wall for yet another air valve and ensure this is ON. This is the air to the tool head, so it won't try to cut without it. It is usually left on, but every so often someone shuts it off.
+
+At the blue cabinet with the computer, open the bottom compartment. You can now see the Dynatorch machine. Reach around to the back and turn the knob 90°. The front display should now be illuminated.
+
+Now is the time to input your settings. You probably want to use the default cutting mode (2nd from the top of the 4 choices). The other two critical settings, heat (A) and speed (%), are subject to change based on the material and the thickness of your workpiece. If you're not sure, I'd recommend practicing with a small piece, such as a circle 1" in diameter (on scrap). For steel, I recommend copying the settings in the Notepad on the machine. For aluminum, I strongly recommend against that and instead recommend going much cooler, such as about 45A and 110% for 1/8" 6061.
+
 # Cutting
+
+
 # Postprocessing
 # Shutting down
 # Tips and tricks
