@@ -7,6 +7,8 @@
 - [Setup](#setup)
   - [Workpiece setup](#workpiece-setup)
   - [Software setup](#software-setup)
+    - [Generate G-code](#generate-g-code)
+    - [Align the part on the workpiece](#align-the-part-on-the-workpiece)
   - [Machine setup](#machine-setup)
 - [Cutting](#cutting)
 - [Postprocessing](#postprocessing)
@@ -41,11 +43,42 @@ First, sign in on the sign-in sheet.
 ## Workpiece setup
 Place your workpiece (a piece of sheet metal) on the bed. I usually place mine somewhere in the middle because I don't want some of it outside the machine's limits.
 
+> Note: If the tool head isn't in the back corner, push it into the back corner to give your workpiece room. This will also help when homing the machine. If it doesn't want to move, chances are, the software is already open and you can go in there and click a button that says "ALL OFF" to shut off the motors. Then, close the software and push the tool head.
+
 *Optional:* You may want to clamp your workpiece down to the table. This helps prevent warping in larger or longer cuts. Phil recommends placing something heavy on the workpiece, but I find this gets in the way too often. Instead, I usually drill holes *where I'm sure I don't need material* and zip tie it down to the slats, hard.
 
 Now, take the ground connection and place it on your material. Anywhere off to the side should be fine. If you are lucky enough to be using steel, you can turn the handle on the head of this connector to engage an electromagnet for a better connection.
 
 ## Software setup
+Now that our workpiece is set up, go to the computer and plug in your flash drive with your DXF(s). Launch the software, Dynatorch SuperBee whatever-its-called. (Hey, you, reading this. Help me out and put the name of the software, please!)
+
+The machine should now automatically home to the back corner. If you pushed the tool head as I suggested, this will take ~1 second.
+
+### Generate G-code
+Open your DXF file using `Converter -> Dynatorch` and then select `Open`. (Again, please correct me if this is wrong. If this is right, please remove this comment.) Your part should be in the window, but usually small and potentially partially offscreen. To fix this, click `Zoom`. (Or something similar. One of the buttons should automatically cause your part to fit the screen.) Alternatively, `Zoom in` can be used to draw a box that becomes the view. This can be helpful to zoom in on sections of an intricate workpiece, but usually, such pieces won't work with the plasma cutter (as stated before).
+
+Now we tell the machine which lines/curves we want to cut. Select `Start` to begin this process.
+
+> Note: It is crucial that you work inside out. If you were to cut your outermost profile before all internal features, the part would be free from the rest of your workpiece, losing connection to its ground and moving, resulting in an imperfect workpiece (if you are ever able to get the ground back on).
+
+Select `Lead in` and begin clicking near the curves you wish to cut. You have only one chance to click `Ooops` to undo. That is, you can only undo 1 step at a time. If you were to make a mistake and then click again, you would have to redo the entire part by importing it again. Finish with the outermost profile curve, thinking about where your lead-in will be on your material.
+
+<details>
+  <summary>What is a lead in?</summary>
+
+When the plasma cutter begins to cut, a huge stream of electrons flows as the tool head is stationary, allowing for full penetration of the material. This results in a circle that is a bit larger in diameter than the usual kerf.
+
+If cutting a circle, for example, it will look like you drilled a hole on the edge of the circle.
+
+This is why someone invented the idea of a lead-in. A lead-in begins the cut off of the curve on some scrap. If you are cutting an internal feature, such as a circle within a larger piece, then the center of the circle is waste material anyway. If you are cutting a profile, then the outside of this profile is scrap material. So, if we begin our cut a little bit off of the curve, we can cut a clean curve.
+
+***
+</details>
+
+Once you have successfully selected each desired curve, click `End`. If this is a large, multifaceted, or repeated piece, save this as a `.tap` file to your flash drive. Then, you can load this at another time without having to select your lines again. Select `Close` to return to the regular software with your G-code generated.
+
+### Align the part on the workpiece
+
 ## Machine setup
 # Cutting
 # Postprocessing
