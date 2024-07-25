@@ -111,7 +111,30 @@ Click the lightning bolt to enable cutting. Now, click `Start Cycle`.
 Your part almost certainly has some dross. Whenever possible, I recommend using a deburring tool over a hand file because it seems to give the best end result without too much elbow grease. Excessive dross may make this difficult, in which case, a quick pass over the belt sander can be useful before deburring by hand. Feel free to experiment, though, this is just what has worked for me.
 
 # Shutting down
+With your parts all cut, it is time to shut down. Basically, reverse all the [Setup](#setup) instructions. Please leave the tool head in the back corner for the next person. I do not recommend shutting off the air to the machine's tool head (because most people do not know of it), but I do recommend turning off the bubbles (because most people cut steel).
+
 # Tips and tricks
 You can film it cutting with your phone by holding it above the blue cabinet. This way, everyone remains safe and you still can see it cut, if desired.
 
-We played with it a decent amount, but only enough to get a usable end result. Settings should be tuned for less dross, for example.
+We played with the settings a decent amount, but only enough to get a usable end result with aluminum. Settings need further tuning for less dross, for example.
+
+If you find that your piece is warping while cutting, you have some basic choices:
+- You can press space bar after each few cuts to allow more time for the piece to cool down
+  - Do this during Z motions so you don't have to find the right line of G-code to restart from
+  - This can greatly increase the time you spend cutting depending on the length and frequency of your breaks
+- You can understand thermodynamics and select the places to cut on the piece intelligently such that heat has time to dissipate. After it cuts a few features, that area will be hot, but it can cut somewhere else that is cooler while the previous area cools.
+- Use the water jet
+
+If you are trying to cut, but it isn't able to arc properly, this is likely due to the consumables.
+- Clean the nose cone (shield). I use the polishing wheel on the grinder in the weld shop. It works great, but be careful, please.
+- Check the other two consumables. Are either in horrible condition? If so, replace them.
+- Is your ground on your material? If so, you can try to move it closer, when possible.
+
+If you get some message about an Ohm sensor error or Ohmic sensor fault something like that you need to understand that this is that sensor on the side of the toolhead. Basically, the machine touches its nose cone (shield) down to your material, which is grounded, to know that it has touched the material. This sensor thus needs good electrical contact to do so. Here are some troubleshooting steps in the order that I would go about them:
+- Pull the ferrule off of the metal nub on the side of the tool head. Is it making contact with that nub? If not, take some needle nose pliers to give it some more friction on the metal nub.
+- That metal piece has another end that is supposed to contact the nose cone (shield). Is it? After unscrewing the nose cone (shield) a lot, it can become loose and the connection disappears. If not, take some pliers to bend that piece of metal to touch the shield a little bit. It may help to unscrew the shield so you can overbend slightly. Too much though, and screwing it back is impossible.
+- Is the nose cone (shield) very dirty? This can make the connection suffer. If it is, unscrew it and clean it. I use the polishing wheel on the grinder in the weld shop. It works great, but be careful, please.
+- Follow the wire back up into the tool head. Confirm that it seems to be intact.
+- One last thing is the tool head is actually held on by some magnets. You can sort of twist the whole thing off. This will expose a place where the sensor bridges between the tool head and the rest of the machine. This area may need some cleaning, for which I use a wire brush.
+
+If you get some kind of a crash error, I have only found that this can be resolved by restarting and retrying.
