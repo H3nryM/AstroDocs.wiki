@@ -103,8 +103,15 @@ At the blue cabinet with the computer, open the bottom compartment. You can now 
 Now is the time to input your settings. You probably want to use the default cutting mode (2nd from the top of the 4 choices). The other two critical settings, heat (A) and speed (%), are subject to change based on the material and the thickness of your workpiece. If you're not sure, I'd recommend practicing with a small piece, such as a circle 1" in diameter (on scrap). For steel, I recommend copying the settings in the Notepad on the machine. For aluminum, I strongly recommend against that and instead recommend going much cooler, such as about 45A and 110% for 1/8" 6061.
 
 # Cutting
+Now we are ready to cut. Protect everyone by closing the blue curtain completely around the machine. You may also want to wear ear plugs.
 
+Click the lightning bolt to enable cutting. Now, click `Start Cycle`.
 
 # Postprocessing
+Your part almost certainly has some dross. Whenever possible, I recommend using a deburring tool over a hand file because it seems to give the best end result without too much elbow grease. Excessive dross may make this difficult, in which case, a quick pass over the belt sander can be useful before deburring by hand. Feel free to experiment, though, this is just what has worked for me.
+
 # Shutting down
 # Tips and tricks
+You can film it cutting with your phone by holding it above the blue cabinet. This way, everyone remains safe and you still can see it cut, if desired.
+
+We played with it a decent amount, but only enough to get a usable end result. Settings should be tuned for less dross, for example.
