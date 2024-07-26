@@ -3,6 +3,7 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
+- [Prep your design](#prep-your-design)
 - [What to bring](#what-to-bring)
 - [Setup](#setup)
   - [Workpiece setup](#workpiece-setup)
@@ -19,6 +20,19 @@
 To understand the content on this page, you should
 - have Ware Lab weld shop access (see: [[Getting Weld Lab Access]])
 
+# Prep your design
+Before you rush off to the weld shop, it is important that your design is suitable for the plasma cutter.
+
+Firstly, do not expect the machine to work well with small features. Any part with "small" features ("small" defined as <=0.125" in diameter) has failed or turned out very poorly every time we've tried. Even with slightly larger parts, the result can be unacceptable. Trying to cut small features with the plasma cutter has always resulted in additional manual work (often milling).
+
+When I must machine a part with small features, I use the [[Water Jet]]. The plasma cutter is old and cheap; the water jet is new and expensive. As such, a significantly better experience can be had with—not to mention the product produced by—the FLOW water jet at the AEDL. Regardless, I strongly prefer using the water jet.
+
+If you must use the plasma cutter, you will need to modify your part to account for the kerf. To do this, we usually follow these steps:
+1. Surface knit
+2. Thicken by 0.050 of an inch
+3. Switch document units to Inches
+4. Export DXF
+
 # What to bring
 - Your Ware Lab weld shop badge
 - Pencil or pen to sign in
@@ -28,9 +42,6 @@ To understand the content on this page, you should
 - Your workpiece, a flat piece of metal
   - To my knowledge, the machine has only been used thus far for steel and aluminum. Our team has cut with many types of both.
   - Steel works better than aluminum, but we've gotten aluminum to cut well by tinkering with the settings. You can continue experimenting and updating the best settings on this page.
-  - Do not expect the machine to work well with small features.
-    - Any part with "small" features ("small" defined as <=0.125" in diameter) has failed or turned out poorly. The result is always additional manual work (often milling).
-    - When I must machine a part with small features, I use the [[Water Jet]]. The plasma cutter is old and cheap; the water jet is new and expensive. As such, a significantly better experience can be had with—not to mention the product produced by—the FLOW water jet at the AEDL.
 - It is recommended, although not strictly required, to wear jeans and leather shoes whenever you're in the weld shop.
   - If you have never run the plasma cutter or seen it run before, know that there will be a lot of hot stuff flying around. I find that shorts and tennis shoes are OK if I stand far away from the machine when it is cutting, but do this at your own risk.
 - You may want to have additional consumables on hand.
