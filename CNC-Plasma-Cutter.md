@@ -28,10 +28,12 @@ Firstly, do not expect the machine to work well with small features. Any part wi
 When I must machine a part with small features, I use the [[Water Jet]]. The plasma cutter is old and cheap; the water jet is new and expensive. As such, a significantly better experience can be had with—not to mention the product produced by—the FLOW water jet at the AEDL. Regardless, I strongly prefer using the water jet.
 
 If you must use the plasma cutter, you will need to modify your part to account for the kerf. To do this, we usually follow these steps:
-1. Surface knit
-2. Thicken by 0.050 of an inch
-3. Switch document units to Inches
-4. Export DXF
+1. Filter faces
+2. Surface knit
+3. Press `Ctrl A` to select all
+4. Thicken by 0.050 of an inch
+5. Switch document units to Inches
+6. Export DXF
 
 # What to bring
 - Your Ware Lab weld shop badge
