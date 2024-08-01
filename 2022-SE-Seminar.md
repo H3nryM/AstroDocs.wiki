@@ -9,7 +9,7 @@
   - [Controls manager responsibilities](#controls-manager-responsibilities)
   - [Dividing these roles and responsibilities](#dividing-these-roles-and-responsibilities)
 - [How to create a system hierarchy](#how-to-create-a-system-hierarchy)
-  - [Schedule, Cost Budget, and TPMs](#schedule-cost-budget-and-tpms]
+  - [Schedule, Cost Budget, and TPMs](#schedule-cost-budget-and-tpms)
   - [Allocations to the system hierarchy](#allocations-to-the-system-hierarchy)
   - [Reviews](#reviews)
 
