@@ -8,7 +8,10 @@
   - [Chief SE responsibilities](#chief-se-responsibilities)
   - [Controls manager responsibilities](#controls-manager-responsibilities)
   - [Dividing these roles and responsibilities](#dividing-these-roles-and-responsibilities)
-- [How to create a systems hierarchy](#how-to-create-a-systems-hierarchy)
+- [How to create a system hierarchy](#how-to-create-a-system-hierarchy)
+  - [Schedule, Cost Budget, and TPMs](#schedule-cost-budget-and-tpms]
+  - [Allocations to the system hierarchy](#allocations-to-the-system-hierarchy)
+  - [Reviews](#reviews)
 
 # Prerequisites
 To understand the content on this page, you should have read the [[SE Overview]] Wiki, as well as the [[Video Series Summary]] Wiki. This seminar was directed at audiences that had viewed the video series, therefore, this Wiki is directed at those who have read both of the aforementioned Wikis.
@@ -56,13 +59,46 @@ If the project has 7 or fewer people, one person takes on PM, CSE, and Controls 
 
 If the project has 8 or more people, the roles can be broken down in a few ways:
 - One person is the PM & CSE, with another person as the Controls Manager.
-- One person is PM & Controls Management, with another person as the CSE.
+- One person is PM & Controls Manager, with another person as the CSE.
 
 If the project is *much* larger than 8, one person will do PM, one CSE, and a third will manage Controls. Each of these people typically has a large staff.
 
 From his description, I think our team of about 30 best fits the medium-sized organization.
 
-# How to create a systems hierarchy
+# How to create a system hierarchy
+There is no single "correct" system hierarchy. It is the result of a creative "d"esign (SE design) process.
 
+## Schedule, Cost Budget, and TPMs
+We do not want any schedule, cost budget, or TPM surprises. If they are large enough surprises, or late enough, we may fail to make it to the competition.
 
+These surprises come to be because the problem space always evolves. Therefore, the schedule, cost, and technical performance evolve too. To avoid big surprises late in the process, we plan for this evolution.
 
+He recommends planning how often to review the schedule, cost budget, and TPMs. Also, he suggests we have a plan for what to do when variances arise. For example, if a part comes in 10% over the expected cost, do you still buy it? 30%? 100%? As long as you have a plan, when variances arise, you will know what to do.
+
+Plans are just making decisions and writing them down. I would add that the justification for the decision should be written as well. This way, you can remind yourself why the choice was made and decide whether that logic still makes sense.
+
+## Allocations to the system hierarchy
+All allocations should be done with margins.
+
+Allocations to cost budget and TPMs can be managed with give-and-take (one item may be more expensive while others a bit cheaper, so you can reallocate resources). Not time. Time spent is gone forever. That's why it's so important to focus on your critical path (and schedule this with margins).
+
+Some allocations cannot be a simple add-up, such as reliability.
+
+## Reviews
+At every control gate, you should have (at a minimum):
+- the new hierarchy decomposition
+- new level of functional flow
+- new level of interfaces (N^2 chart)
+- new level of conops
+- new level of data/communication flow
+- new level of timeline analysis
+- new level of ility considerations
+- new level of verification and testing plan
+
+At SRR, we are trying to successfully constrain the problem space. The requirements are gleaned from customer documents (the guidebook). If there are any uncertainties, ask.
+
+At PDR, we have a formal baseline (stated as requirements) that we are ready to hand off to the traditional engineers.
+
+At CDR, we review the Design. That is, CAD models, drawings, electrical schematics, software pseudocode, etc. This tends to be about 90% of the final Design. There will be some *small* changes later. After this review, the team is ready to begin spending money on construction.
+
+There can be multiple PDRs and CDRs (by subsystem and then an overall system review), but only one SRR.
