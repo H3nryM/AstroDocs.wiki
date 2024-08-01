@@ -16,6 +16,8 @@
 # Prerequisites
 To understand the content on this page, you should have read the [[SE Overview]] Wiki, as well as the [[Video Series Summary]] Wiki. This seminar was directed at audiences that had viewed the video series, therefore, this Wiki is directed at those who have read both of the aforementioned Wikis.
 
+If you need confidence in the Systems Engineering process, I recommend that you watch 1:19:05 – 1:22:24 and 1:29:12 – 1:37:38. Honestly, I think it might be best to watch this before trying to learn SE so that you're a believer and not just a blind follower.
+
 # PM and SE roles and responsibilities
 Generally, the top level of management manages 3 things: the stakeholders (anyone who can affect the system or can be affected by the system), technical work, and controls (schedule and cost budget).
 
