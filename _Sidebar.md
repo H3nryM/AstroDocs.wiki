@@ -96,6 +96,8 @@
 - [[SE Overview]]
 - [[Video Series Summary]]
 - [[2022 SE Seminar]]
+- [[2024 Perfect SEP Seminar]]
+- [[2024 System design Seminar]]
 
 ### [[Admin]]
 - [[Private Resource Directory]]
