@@ -16,7 +16,7 @@
 To understand the content on this page, you should have read or viewed the [[2022 SE Seminar]] and the [[Video Series Summary]]. The reason is that he states this seminar is to fill in the gaps from his previous content.
 
 # Background
-I would name this seminar "How to get the perfect start to your project," but I left the name that he gave it.
+I would name this seminar "How to get the perfect start to your project," but I left the name that he gave it. [Seminar video](https://youtu.be/YGk-LNDmsDc).
 
 Customers (in our case NASA) always give point solutions. They never
 - tell you what they really need
