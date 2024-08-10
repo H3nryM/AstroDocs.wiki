@@ -100,6 +100,7 @@
 - [[2024 System design Seminar]]
 
 ### [[Admin]]
+- [[Admin Rationales]]
 - [[Private Resource Directory]]
 - [[PM Advice]]
 - [[PMP Advice]]
