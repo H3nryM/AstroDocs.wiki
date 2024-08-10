@@ -6,6 +6,7 @@ Please note almost all **private docs** are in [this Google Drive folder](https:
 Since that folder is large, the [[Private Resource Directory]] aims to help you find what you're looking for.
 
 ## Contents
+- [[Admin Rationales]]
 - [[Private Resource Directory]]
 - [[PM Advice]]
 - [[PMP Advice]]
