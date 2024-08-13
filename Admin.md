@@ -7,6 +7,7 @@ Since that folder is large, the [[Private Resource Directory]] aims to help you 
 
 ## Contents
 - [[Admin Rationales]]
+- [[Admin Onboarding]]
 - [[Private Resource Directory]]
 - [[PM Advice]]
 - [[PMP Advice]]
