@@ -10,7 +10,7 @@
 
 # Prerequisites
 You will need
-- to have completed[[Software Setup]]
+- to have completed [[Software Setup]]
   - Technically, this is not a strict requirement, but I'll assume you have it set up. If you don't, you should at least know how to use your OS's terminal
 - proximity to our router
 
@@ -34,8 +34,8 @@ To actually get to the settings page,
   - Next, try `routerlogin.net`
   - Then, try `routerlogin.com`
   - Failing those, assuming a Windows device, open [Windows Powershell](https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started?view=powershell-7.4#where-do-i-find-powershell). Otherwise, open your terminal if you are running [Mac](https://www.howtogeek.com/682770/how-to-open-the-terminal-on-a-mac/#how-to-open-terminal-using-spotlight-search) or [Linux](https://letmegooglethat.com/?q=how+to+uninstall+Linux).
-    - On Windows, run `ipconfig`. Find the router's address like [this](https://drive.google.com/file/d/1LyExTUOJ0AKgUlVq4wNBlj1c6QmmSmjC/view?usp=drive_link). Now try the address listed as `Default Gateway`.
-    - Otherwise, run `ifconfig`. Find the router's address like [this](https://drive.google.com/file/d/1tS16-bUvMRItnpMWheF4a6QIw6-xCqSS/view?usp=drive_link).
+    - On Windows, run `ipconfig`. Find the router's address like [this](https://drive.google.com/file/d/1C79v5bD_UWXHLJZgveoAPcv4-c7D2gHr/view?usp=drive_link). Now try the address listed as `Default Gateway`.
+    - Otherwise, run `ifconfig`. Find the router's address like [this](https://drive.google.com/file/d/1LTfoEq4QK2aZw4CE7PQ9zYG-F7_PNYpN/view?usp=drive_link).
 - Type in the credentials. I choose not to reproduce the credentials here, publicly, since they are on the router itself.
 
 # TP-Link
@@ -44,3 +44,5 @@ To get the settings page, just go to tplinkwifi.net. That's always worked for me
 > Note: You cannot add letters to the password to join the network, at least on the Archer C54. When I tried to change the password, it seemed to work but then the router was basically just dead until I factory reset it. So, the password is all numbers.
 
 If it is not working to transmit data, you likely need to update the date and time. Check that this is the case. To update the date and time to the present, I like to go to the setting that lets it take the date and time from the host device (my computer). This is lost on a power loss. Very annoying!
+
+To change the channel, go `Advanced -> Wireless -> Wireless Settings` [(image)](https://drive.google.com/file/d/1ISjrZYxuo3al_dtXubyOAUxLfaCVVAO3/view?usp=drive_link).
