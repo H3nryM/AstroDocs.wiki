@@ -5,6 +5,16 @@
   - [Getting Started](#getting_started)
   - [Feedback](#feedback)
 
+  - [[Installing Solidworks]]
+  - [[Getting Help]]
+  - [[Template Files]]
+  - [[Learning the Basics]]
+  - [[Practice Part]]
+  - [[File Naming]]
+  - [[File Properties]]
+  - [[General Tips]]
+  - [[Onboarding FAQ]]
+
 ***
 
 ## <a name="getting_started">Getting Started</a>
