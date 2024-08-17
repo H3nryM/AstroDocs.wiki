@@ -26,4 +26,9 @@ Why are we talking about it here?
 ***
 # Getting Started
 If you are looking for the basic idea of technical drawings, start here:
-- [this short video](https://www.youtube.com/watch?v=1Hm5Zyjmjac).
+- [Intro to Mechanical Engineering Drawing](https://www.youtube.com/watch?v=1Hm5Zyjmjac).
+
+If you looking for how to actually make a drawing in solidowrks, start here:
+- [SOLIDWORKS Drawings Basics](https://www.youtube.com/watch?v=KIS7Ij8vIfo)
+
+If you are looking for help, feel free to reach out in the discord.
