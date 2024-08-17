@@ -77,8 +77,19 @@ Make sure you monitor the first layer to make sure it goes down correctly. It do
 
 In order to view the live video, you have to press the green play button in the bottom left of the video. 
 
+## Changing filament
+
 ## Tips
 First Layer Defects:
+- Turn down the first layer speed.
+- Try using the textured PEI plate.
+- Add skirt loops to allow the filament to be purged before starting.
+- Add a raft if the base geometry is not flat or has a tendency to slide.
+Supports:
+- Use tree(auto) with "on build plate only" selected
+Speed modifiers:
+- Do not use a higher speed modifier until the first layer is down.
+- Only use "ludicrous" speed when print quality does not matter and the geometry is simple.
 
 
 # Troubleshooting
