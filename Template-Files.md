@@ -3,7 +3,7 @@
 ***
 # Contents
   - [Template Files](#template-files)
-
+***
   ## Template Files
 
 Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
