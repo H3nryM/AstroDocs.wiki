@@ -35,7 +35,7 @@
 - [[Onboarding]]
   - [[Installing Solidworks]]
   - [[Getting Help]]
-  - [[Setup]]
+  - [[Template Files]]
   - [[Learning the Basics]]
   - [[Practice Part]]
   - [[File Naming]]
