@@ -9,10 +9,10 @@
     - [PP](#pp)
     - [II](#ii)
     - [Description](#description)
-
+***
 ## Purpose
 This naming system is meant to simplify finding and communicating about CAD files. Each file is given a unique number that communicates information about the file and makes it easy to find in the file explorer. The rules for making the file name are meant to be simple and flexible. 
-
+***
 ## Structure
 [SS](#ss)-[AA](#aa)-[PP](#pp)-[II](#ii)_[Description](#description)
 
@@ -28,7 +28,7 @@ Example:
 01-23-45 is the 45th part of the assembly 01-23-00 which is a subassembly of 01-20-00 which is an main assembly of 01-00-00 which is a subsystem of 00-00-00 the complete robot.
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/2f64d02e-b8e5-407d-98c3-3f315b71b9b0)
-
+***
 <details>
 <summary>Why it works</summary>
 The naming system works because the file explorer sorts files (when you sort by name) in this order
@@ -58,7 +58,7 @@ Example:
 ![Untitled document](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/fbba0815-6d20-4908-835c-110eca4b310b)
 
 Notice how the assembly tree structure (left) is mirrored in the file explorer. *10 points to whomever can tell me the two things I did wrong in this example*
-
+***
 <details>
 <summary>Stock Parts</summary>
 Purchased parts get a vendor number in place of a assembly number.
@@ -70,7 +70,6 @@ Purchased parts get a vendor number in place of a assembly number.
 96 [Flipsky](https://flipsky.net/collections/e-skateboard)
 
 </details>
-
   ### PP
 Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
 
@@ -81,7 +80,7 @@ Examples:
   - Parts of assemblies being treated as parts, 
   - Different versions of the same part
   - Parts saved in different formats(.stp, .DXF, .PDF, etc.)
-
+***
   ### Description
 The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
 
@@ -91,7 +90,7 @@ Rules:
   - Always put an "_" between the part (or index) number and the description
 
   - Keep descriptions short two to four words/numbers so they will fit in tables and title blocks. 
-
+***
 Recommendations:
   - The description should be a plane English description of the file that anyone with a reasonable technical background can understand (eg. BASE_PLATE or M4_SOCKET_HEAD)
   - All letters should be uppercase unless that would interfere with the meaning (eg mm, in, or letters in stock numbers) 
