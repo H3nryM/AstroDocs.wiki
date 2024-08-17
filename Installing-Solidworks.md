@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To provide instructions for downloading solidworks.</h>
+<h2 align="center">Objective: To provide instructions for downloading and installing solidworks.</h>
 
 ***
 ## Contents
