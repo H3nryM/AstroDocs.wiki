@@ -321,7 +321,7 @@ The properties template is setup to apply custom properties to all configuration
 
 ***
 
-## <a name="faq">CAD FAQ</a>
+## <a name="CAD_FAQ">CAD FAQ</a>
 
 ***
 
