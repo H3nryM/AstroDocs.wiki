@@ -323,14 +323,6 @@ The properties template is setup to apply custom properties to all configuration
 
 ***
 
-## <a name="technical_drawing">Technical Drawings</a>
-
-***
-
-## <a name="test_part">Test Part</a>
-
-***
-
 ## <a name="faq">CAD FAQ</a>
 
 ***
