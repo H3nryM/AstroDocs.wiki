@@ -2,7 +2,7 @@
 
 ***
 # Contents
-  - [Onboarding]
+  - [[Onboarding]]
    - [Getting Started](#getting_started)
    - [Feedback](#feedback)
   - [[Installing Solidworks]]
