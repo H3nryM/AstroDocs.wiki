@@ -10,10 +10,9 @@
     - [Making the Practice Part](#proficent_solidworks)
   - [File Naming](#file_naming)
   - [File Properties](#file_properties)
-  - [Technical Drawings]
-  - [Tips]
-  - [Test Part](#test_part)
-  - [FAQ]
+  - [Technical Drawings](#technical_drawings)
+  - [Tips](#CAD_tips)
+  - [FAQ](#CAD_FAQ)
   - [Feedback](#feedback)
 
 ***
@@ -101,6 +100,7 @@ You are of course welcome to try to figure things out yourself, but be warned th
 
 The only way to truly get better at solidworks is through practice. Find a tutorial of a part or assembly that looks interesting to you and follow along. These are some of the tutorials that I would recommend.
 
+- [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/@CADCAMTUTORIALBYMAHTABALAM/videos)
 
 This whole learning process is up to you, and what you get out of it is up to you. Practice as much as you feel you need to effectively participate on the team. You are not expected to be an expert after this, you will continue to learn throughout the semester.
 
@@ -128,9 +128,11 @@ If you feel that you don't know any of those skills, make sure you either practi
 The practice part will be released and explained during the in-person CAD trainings and/or in the discord server.
 
 It is very similar to the modeling portion of the CSWA. 
-You can go here to look at the practice test for the CSWA:
+You can go here to look at the practice test for the CSWA: [Practice Test](https://www.solidworks.com/sites/default/files/2017-12/CSWASampleExam.pdf)
+
 Or
-You can go here to follow along making the part:
+
+You can go here to follow along making the part: [Tutorial](https://www.youtube.com/watch?v=ul7OsNkCFng)
 
 Once you complete the practice part, you have completed the CAD onboarding process. You will be ready for the work we will do through the rest of the semester
 ***
