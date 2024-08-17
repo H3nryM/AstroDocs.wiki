@@ -25,4 +25,5 @@ Why are we talking about it here?
 - However, drafting is an extremely important skill to have and learning it now allows to be prepared for when you do have to do it at your next internship or job.
 ***
 # Getting Started
-The basic idea of technical drawings is explained in [this short video](https://www.youtube.com/watch?v=1Hm5Zyjmjac).
+If you are looking for the basic idea of technical drawings, start here:
+- [this short video](https://www.youtube.com/watch?v=1Hm5Zyjmjac).
