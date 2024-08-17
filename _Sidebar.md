@@ -38,6 +38,8 @@
   - [[Setup]]
   - [[Learning the Basics]]
   - [[Practice Part]]
+  - [[File Naming]]
+  - [[File Properties]]
   - [[General Tips]]
   - [[Technical Drawings]]
   - [[CAD FAQ]]
