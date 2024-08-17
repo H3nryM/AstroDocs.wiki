@@ -4,7 +4,6 @@
 # Contents
   - [Getting Started](#getting_started)
   - [Feedback](#feedback)
-
   - [[Installing Solidworks]]
   - [[Getting Help]]
   - [[Template Files]]
