@@ -33,7 +33,11 @@
 
 ### [[CAD and Data Management]]
 - [[Onboarding]]
+  - [[Installing Solidworks]]
+  - [[Getting Help]]
   - [[Setup]]
+  - [[Learning the Basics]]
+  - [[Practice Part]]
   - [[General Tips]]
   - [[Technical Drawings]]
   - [[CAD FAQ]]
