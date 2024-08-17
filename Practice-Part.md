@@ -4,7 +4,7 @@
 # Contents
   - [Skills](#intro)
   - [Resources](#Resources)
-
+***
 ## <a name="intro">Skills</a>
 
 As mentioned before, these are the skills required to complete the practice part:
