@@ -10,8 +10,6 @@
     - [Making the Practice Part](#proficent_solidworks)
   - [File Naming](#file_naming)
   - [File Properties](#file_properties)
-  - [Technical Drawings](#technical_drawings)
-  - [Tips](#CAD_tips)
   - [FAQ](#CAD_FAQ)
   - [Feedback](#feedback)
 
