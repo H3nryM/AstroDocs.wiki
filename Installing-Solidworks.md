@@ -1,3 +1,10 @@
+<h2 align="center">Objective: To provide instructions for downloading solidworks.</h>
+
+***
+## Contents
+- [[Installing Solidworks]]
+***
+
 Solidworks is the CAD software the team uses. It is a very powerful tool and is widely used in the real world. So it is worth getting experience in and it might help you get your next internship.
 If you are in engineering department you will already have access to solidworks through "Network Software". 
 1. Click the following link to access Virginia Tech's [network software page](https://onecampus.vt.edu/launch-task/all/network-software). Log in with and  [VT Username (PID)](https://4help.vt.edu/sp?id=kb_article&sys_id=658fdb950f42f900d3254b9ce1050e98) and [passphrase](https://4help.vt.edu/sp?id=kb_article&sys_id=5e76ba690f266500d3254b9ce1050eff).
