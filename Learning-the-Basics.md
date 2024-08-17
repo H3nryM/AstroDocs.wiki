@@ -1,3 +1,12 @@
+<h2 align="center">Objective: Instructions for setting up SOLIDWORKS.</h>
+
+***
+# Contents
+  - [Introduction](#intro)
+  - [New to Solidworks](#new_solidworks)
+  - [Skills](#skills)
+
+## <a name="intro">Introduction</a>
 Where you decide to start is going to be based on your experience level. Click the link that you feel describes your skill level to get started.
 - New to CAD or Experience in other CAD softwares
 - Already proficient in Solidworks
@@ -23,6 +32,8 @@ The only way to truly get better at solidworks is through practice. Find a tutor
 This whole learning process is up to you, and what you get out of it is up to you. Practice as much as you feel you need to effectively participate on the team. You are not expected to be an expert after this, you will continue to learn throughout the semester.
 
 ***
+
+## <a name="skills">Skills</a>
 
 At this point you should have the basic tools for modeling in solidworks. This includes: 
 - Sketch entities - lines, rectangles, circles, arcs, ellipses, centerlines
