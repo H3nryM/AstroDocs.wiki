@@ -31,4 +31,14 @@ If you are looking for the basic idea of technical drawings, start here:
 If you looking for how to actually make a drawing in solidowrks, start here:
 - [SOLIDWORKS Drawings Basics](https://www.youtube.com/watch?v=KIS7Ij8vIfo)
 
+***
+
 If you are looking for help, feel free to reach out in the discord.
+
+To be added in the future:
+- Drawing Views
+- Geometric Tolerancing / Datum Features
+- Weld Callouts
+- Surface Finishing
+- Bill of Materials
+- General Standards
