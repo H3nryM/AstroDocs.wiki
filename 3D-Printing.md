@@ -1,4 +1,4 @@
-<h2 align="center">Objective: To provide a documentation page template.</h>
+<h2 align="center">Objective: To provide instructions for operating the 3D printers.</h>
 
 ***
 ### Contents
@@ -92,8 +92,10 @@ First Layer Defects:
 - Try using the textured PEI plate.
 - Add skirt loops to allow the filament to be purged before starting.
 - Add a raft if the base geometry is not flat or has a tendency to slide.
+
 Supports:
 - Use tree(auto) with "on build plate only" selected
+
 Speed modifiers:
 - Do not use a higher speed modifier until the first layer is down.
 - Only use "ludicrous" speed when print quality does not matter and the geometry is simple.
