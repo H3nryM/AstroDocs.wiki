@@ -6,9 +6,8 @@
   - [Getting Help](#getting_help)
   - [Installing Solidworks](#installing_solidworks)
   - [Getting Started with Solidworks](#starting_solidworks)
-    - [New to Solidworks](#new_solidworks)
-    - [Experience in Other CAD Softwares / Basic Knowledge of Solidworks](#other_solidworks)
-    - [Proficient in Solidworks](#proficent_solidworks)
+    - [New to Solidworks / Experience in Other CAD Softwares](#new_solidworks)
+    - [Making the Practice Part](#proficent_solidworks)
   - [File Naming](#file_naming)
   - [File Properties](#file_properties)
   - [Technical Drawings]
@@ -83,8 +82,7 @@ If you need any help in the installation process, the best place to go is the SW
 ## <a name="starting_solidworks">Getting Started with Solidworks</a>
 
 Where you decide to start is going to be based on your experience level. Click the link that you feel describes your skill level to get started.
-- New to CAD
-- Experience in other CAD softwares / basic knowledge of solidworks
+- New to CAD or Experience in other CAD softwares
 - Already proficient in Solidworks
 
 Note: This is not the time to skip to the end. We will use Solidworks extensively throughout the fall semester. Additionally, we will have a test part the everyone will need to make and get checked before completing the onboarding process. It will test all the skills that should be gained through this onboarding process. The third option will skip to this step. 
@@ -101,14 +99,40 @@ If you are like "I have no idea where to start," you should watch (some of) the 
 
 You are of course welcome to try to figure things out yourself, but be warned that SOLIDWORKS' documentation is terrible. **Your best bet is to reach out to someone for help** instead of getting frustrated by SOLIDWORKS documentation. 
 
+The only way to truly get better at solidworks is through practice. Find a tutorial of a part or assembly that looks interesting to you and follow along. These are some of the tutorials that I would recommend.
+
+
+This whole learning process is up to you, and what you get out of it is up to you. Practice as much as you feel you need to effectively participate on the team. You are not expected to be an expert after this, you will continue to learn throughout the semester.
+
 ***
 
-## <a name="other_solidworks">Experience in Other CAD Softwares / Basic Knowledge of Solidworks</a>
+## <a name="proficent_solidworks">Making the Practice Part</a>
 
-***
+At this point you should have the basic tools for modeling in solidworks. This includes: 
+- Sketch entities - lines, rectangles, circles, arcs, ellipses, centerlines
+- Sketch tools - offset, convert, trim
+- Sketch relations
+- Boss and cut features - extrudes, revolves, sweeps, lofts
+- Fillets and chamfers
+- Linear, circular, and fill patterns
+- Dimensions
+- Feature conditions – start and end
+- Mass properties
+- Materials
+- Inserting components
+- Standard mates - coincident, parallel, perpendicular, tangent, concentric, distance, angle
+- Reference geometry – planes, axis, mate references
 
-## <a name="proficent_solidworks">Proficient in Solidworks</a>
+If you feel that you don't know any of those skills, make sure you either practice them with an online resource or reach out to a team member before making the practice part. 
 
+The practice part will be released and explained during the in-person CAD trainings and/or in the discord server.
+
+It is very similar to the modeling portion of the CSWA. 
+You can go here to look at the practice test for the CSWA:
+Or
+You can go here to follow along making the part:
+
+Once you complete the practice part, you have completed the CAD onboarding process. You will be ready for the work we will do through the rest of the semester
 ***
 
 ## <a name="file_naming">File Naming</a>
