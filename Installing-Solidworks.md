@@ -38,4 +38,6 @@ Note: if you get a Microsoft SQL error, ignore it and simply press resume after 
 
 11. Once activation is complete, click Finish.
 
+***
+
 If you need any help in the installation process, the best place to go is the SWAT in the library. Located at 2080 Torgersen Hall. Additionally, Virginia Tech has other resources. You can browse the knowledge base [here](https://4help.vt.edu/sp).
