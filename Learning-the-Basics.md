@@ -10,7 +10,7 @@
 ## <a name="intro">Introduction</a>
 Where you decide to start is going to be based on your experience level. 
 - New to CAD or Experience in other CAD softwares
-- Already proficient in Solidworks -> Review skills page
+- Already proficient in Solidworks -> Review skills page and prepare for practice part
 
 Note: This is not the time to skip to the end. We will use Solidworks extensively throughout the fall semester. Additionally, we will have a test part the everyone will need to make and get checked before completing the onboarding process. It will test all the skills that should be gained through this onboarding process. The third option will skip to this step. 
 
