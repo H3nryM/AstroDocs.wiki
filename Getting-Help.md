@@ -1,3 +1,9 @@
+<h2 align="center">Objective: To describe the process for getting help with Soldiworks.</h>
+
+***
+## Contents
+- [[Getting Help]
+
 If at any point in the process you feel that you are lost or need help, this is the process for getting help. 
 1. Make sure you read through the relevant page thoroughly
 2. Check the FAQ to make sure your question isn't there
