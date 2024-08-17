@@ -1,10 +1,11 @@
-<h2 align="center">Objective: Instructions for setting up SOLIDWORKS.</h>
+<h2 align="center">Objective: Instructions for basic Solidworks skills.</h>
 
 ***
 # Contents
   - [Introduction](#intro)
   - [New to Solidworks](#new_solidworks)
   - [Skills](#skills)
+***
 
 ## <a name="intro">Introduction</a>
 Where you decide to start is going to be based on your experience level. Click the link that you feel describes your skill level to get started.
