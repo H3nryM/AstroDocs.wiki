@@ -1,17 +1,8 @@
-<h2 align="center">Objective: Instructions for setting up SOLIDWORKS.</h>
+<h2 align="center">Objective: Instructions for setting up template files in Solidowrks.</h>
 
 ***
 # Contents
-  - [Installing SOLIDWORKS](#installing-solidworks)
-  - [3D Experience Setup](#3d-experience-setup)
   - [Template Files](#template-files)
-
-  ## Installing SOLIDWORKS
-
-
-
-  ## 3D Experience Setup
-
 
   ## Template Files
 
