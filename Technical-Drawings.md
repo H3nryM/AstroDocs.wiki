@@ -18,7 +18,9 @@ Why are drawings important and what are they used for?
 - When the initial design cycle starts to end, physical parts will need to be made. Drawings are use to communicate how a part or assembly should be made for someone other than yourself to follow.
 - They are used in every design role to communicate between you and the associates making the parts everyday.
 - They need to be clear, concise and unambiguous. 
+
 Why are we talking about it here?
+
 - Drawings are ultimately not necessary in this setting, there is not a large disconnect between the people designing and making the parts.
 - However, drafting is an extremely important skill to have and learning it now allows to be prepared for when you do have to do it at your next internship or job.
 ***
