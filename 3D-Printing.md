@@ -77,7 +77,14 @@ Make sure you monitor the first layer to make sure it goes down correctly. It do
 
 In order to view the live video, you have to press the green play button in the bottom left of the video. 
 
-## Changing filament
+## Changing Filament
+Read the wiki page on Bambu Labs website
+- Found [here](https://wiki.bambulab.com/en/x1/manual/ams-setup-and-filament-loading#:~:text=After%20the%20AMS%20has%20been,will%20start%20the%20loading%20procedure.)
+
+**DO NOT** load old filament that has been left out. It has a tendency to crack and break in the tubes for the AMS and will cause the AMS to break. 
+
+If this happens, you need to remove the AMS unit and clear any of the broken filament out of the extrusion lines.
+- Here is the solution if it does happen: [How to Clear Broken Filament from the Bambu Lab AMS](https://www.youtube.com/watch?v=TjAco4BvD-E)
 
 ## Tips
 First Layer Defects:
