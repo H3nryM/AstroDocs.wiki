@@ -17,6 +17,3 @@
   - [[Weldments]]
   - [[Configurations]]
   - [[File Properties]]
-  - [[Improving Performance]]
-  - [[Weldments]]
-  - [[Configurations]]
