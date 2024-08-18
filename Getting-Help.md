@@ -5,4 +5,5 @@ If at any point in the process you feel that you are lost or need help, this is 
 1. Make sure you read through the relevant page thoroughly
 2. Check the FAQ to make sure your question isn't there
 3. Reach out to a member
-(The best point of contact is your subteam lead. Don't hesitate to reach out, we are here to help. Additionally, feel free to put a message in #general-mechteam)
+
+The best point of contact is your subteam lead. Don't hesitate to reach out, we are here to help. Additionally, feel free to put a message in #general-mechteam
