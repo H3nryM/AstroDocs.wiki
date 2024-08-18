@@ -42,7 +42,6 @@
   - [[General Tips]]
   - [[Onboarding FAQ]]
 - [[File Management]]
-- [[CAD Troubleshooting]]
 - [[Additional Training]]
   - [[Technical Drawings]]
   - [[Improving Performance]]
