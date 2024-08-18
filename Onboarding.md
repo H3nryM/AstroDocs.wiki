@@ -12,7 +12,6 @@
   - [[Learning the Basics]]
   - [[Practice Part]]
   - [[File Naming]]
-  - [[File Properties]]
   - [[General Tips]]
   - [[Onboarding FAQ]]
 
