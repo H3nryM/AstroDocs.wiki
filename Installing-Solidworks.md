@@ -1,9 +1,6 @@
 <h2 align="center">Objective: To provide instructions for downloading and installing solidworks.</h>
 
 ***
-## Contents
-- [[Installing Solidworks]]
-***
 
 Solidworks is the CAD software the team uses. It is a very powerful tool and is widely used in the real world. So it is worth getting experience in and it might help you get your next internship.
 If you are in engineering department you will already have access to solidworks through "Network Software". 
