@@ -1,7 +1,17 @@
 <h2 align="center">Objective: Instructions for setting up template files in Solidowrks.</h>
 
+## Purpose
+
+This section provides template files for the team to standardize their drawings and unit systems.
+
+What is a template file in soldworks?
+- Templates are part, drawing, and assembly documents that include user-defined parameters and are the basis for new documents. 
+- For example, you can create: A document template using millimeters and another template using inches.
+
+Ultimately it will allow you to create parts by simply clicking the template and you do not have to worry about standardizing your document settings with the rest of the team.
+
 ***
-  ## Template Files
+  ## Instillation
 
 Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
 
