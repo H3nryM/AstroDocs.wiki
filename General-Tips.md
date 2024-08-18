@@ -4,7 +4,7 @@
 # Contents
   - [Force a Rebuild (Ctrl-Q)](#ctrl-q)
   - [Switch Between Open Documents (Ctrl-Tab)](#ctrl-tab)
-  - [Collapse Feature Tree (Ctrl-C)](#shift-c)
+  - [Collapse Feature Tree (Shift-C)](#shift-c)
   - [Midplanes](#midplanes)
   - [Don't use "fix"](#dont-use-fix)
   - [Mouse Gestures](#mouse-gestures)
@@ -25,7 +25,7 @@ Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasi
 
 ![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/8ad9021a-c54e-41a7-9cc8-5dcbea84bd5f)
 ***
-## <a name="ctrl-c">Collapse Feature Tree (Shift-C)</a>
+## <a name="shift-c">Collapse Feature Tree (Shift-C)</a>
 
 This command collapses all the items in the feature tree. Great when working with assemblies and you have to start scrolling in the feature tree.
 ***
