@@ -28,6 +28,8 @@ Download the "Customize" File from the shared drive and move it to your "Documen
 
 https://drive.google.com/drive/u/0/folders/1TyqiTlcQNLBqTx2K9ws3EZyOtwLVRfE8
 
+Make sure you unzip the file before moving it.
+
 At this point if you want to load existing SOLIDWORKS settings you can go to save/restore settings and select the settings you want to use. My settings are under ~Astrobotics\Customize\Jack082023.sldreg if you want to use those. Or you can continue with the default/current settings. 
 
 ![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/b14561b6-52aa-4dc7-828b-e8b9e17b49b5)
