@@ -2,9 +2,9 @@
 
 ***
 # Contents
-  - [Force a Rebuild (Ctrl-Q)](#force-a-rebuild-(ctrl-q))
-  - [Ctrl-Tab](#ctrl-tab)
-  - [Shift-C](#shift-c)
+  - [Force a Rebuild (Ctrl-Q)](#ctrl-q)
+  - [Switch Between Open Documents (Ctrl-Tab)](#ctrl-tab)
+  - [Collapse Feature Tree (Ctrl-C)](#shift-c)
   - [Midplanes](#midplanes)
   - [Don't use "fix"](#dont-use-fix)
   - [Mouse Gestures](#mouse-gestures)
@@ -12,7 +12,7 @@
   - [Width Mate](#width-mate)
 
 ***
-  ## Force a Rebuild (Ctrl-Q)
+## <a name="ctrl-q">Force a Rebuild (Ctrl-Q)</a>
 Whenever a something looks wrong with a model hit Ctrl-Q. This is by default bound to "force rebuild" which means it will make SOLIDWORKS rethink the model. 
 
 Some common uses:
@@ -20,12 +20,12 @@ Some common uses:
   - Unexpectedly broken mates
   - Models not updating when features or mates are changed. 
 ***
-  ## Switch Between Open Documents (Ctrl-Tab)
+ ## <a name="ctrl-tab">Switch Between Open Documents (Ctrl-Tab)</a>
 Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasing will switch to the last open model. Holding down Ctrl opens this window where you can hit Tab to cycle through all the open models or click the one you want. 
 
 ![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/8ad9021a-c54e-41a7-9cc8-5dcbea84bd5f)
 ***
-  ## Collapse Feature Tree (Shift-C)
+## <a name="ctrl-c">Collapse Feature Tree (Shift-C)</a>
 
 This command collapses all the items in the feature tree. Great when working with assemblies and you have to start scrolling in the feature tree.
 ***
