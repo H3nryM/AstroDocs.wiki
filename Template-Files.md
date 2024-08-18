@@ -26,7 +26,7 @@ If you want to learn more about template files or how to set up your own you can
 
 Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
 
-https://drive.google.com/drive/folders/1wl4Kmy80IVg5p3FUv05hu4SU2rb3FXdQ?usp=drive_link
+https://drive.google.com/drive/u/0/folders/1TyqiTlcQNLBqTx2K9ws3EZyOtwLVRfE8
 
 At this point if you want to load existing SOLIDWORKS settings you can go to save/restore settings and select the settings you want to use. My settings are under ~Astrobotics\Customize\Jack082023.sldreg if you want to use those. Or you can continue with the default/current settings. 
 
