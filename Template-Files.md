@@ -13,6 +13,7 @@ This section provides template files for the team to standardize their drawings 
 What is a template file in Soldworks?
 - Templates are part, drawing, and assembly documents that include user-defined parameters and are the basis for new documents. 
 - For example, you can create: A document template using millimeters and another template using inches.
+- They are especially useful when creating drawings, so the format of the drawing and title block can be uniform.
 
 Ultimately it will allow you to create parts by simply clicking the template and you do not have to worry about standardizing your document settings with the rest of the team.
 
