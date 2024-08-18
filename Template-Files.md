@@ -1,5 +1,9 @@
 <h2 align="center">Objective: Instructions for setting up template files in Solidowrks.</h>
 
+# Contents
+    - [Purpose](#purpose)
+    - [Instillation](#instillation)
+
 ## Purpose
 
 This section provides template files for the team to standardize their drawings and unit systems.
