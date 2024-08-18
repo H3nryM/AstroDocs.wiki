@@ -1,9 +1,6 @@
 <h2 align="center">Objective: Instructions for setting up template files in Solidowrks.</h>
 
 ***
-# Contents
-  - [Template Files](#template-files)
-***
   ## Template Files
 
 Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
