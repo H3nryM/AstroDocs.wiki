@@ -18,7 +18,7 @@
 
 ***
 
-## <a name="purpose">Purpose</a>
+## <a name="getting_started">Getting Started</a>
 
 The purpose of this page is to guide you through the onboarding process. This process is designed to get you to a point where you can contribute to the team in a meaningful way. The hope is that you will develop the following skills:
 * Develop basic modeling skills
@@ -30,7 +30,8 @@ The subsequent pages will walk you through how to begin this process.
 
 ***
 
-## <a name="getting_started">Getting Started</a>
+## <a name="purpose">Purpose</a>
+
 The purpose of this onboarding process is to provide you with the basic skills to meaningfully contribute to the team during our design process. The main tool in any engineeringing design process is CAD (Computer Aided Design), which allows for 3D geometry to be modeled and simulated under various conditions to make sure it meets the design requirements. The software we use is called Solidworks, and it is one the largest industry standard tools. It shares many of the same features as other CAD softwares, but has a slightly different interface and tools. The hope is that by the end of this onboarding process, you will have become well acquainted with Solidworks and how to use it's features effectively.
 
 
