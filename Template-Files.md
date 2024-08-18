@@ -1,8 +1,9 @@
 <h2 align="center">Objective: Instructions for setting up template files in Solidowrks.</h>
 ***
+
 ## Contents
   - [Purpose](#purpose)
-  - [Instillation](#instillation)
+  - [Installation](#installation)
 
 ***
 
@@ -21,7 +22,7 @@ If you want to learn more about template files or how to set up your own you can
 - [SOLIDWORKS: Part and Assembly Templates](https://www.youtube.com/watch?v=EoFSThzNn6k)
 
 ***
-## <a name="instillation">Instillation</a>
+## Installation
 
 Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
 
