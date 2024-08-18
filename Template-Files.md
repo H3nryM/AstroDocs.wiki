@@ -4,18 +4,18 @@
     - [Purpose](#purpose)
     - [Instillation](#instillation)
 
-## Purpose
+## <a name="purpose">Purpose</a>
 
 This section provides template files for the team to standardize their drawings and unit systems.
 
-What is a template file in soldworks?
+What is a template file in Soldworks?
 - Templates are part, drawing, and assembly documents that include user-defined parameters and are the basis for new documents. 
 - For example, you can create: A document template using millimeters and another template using inches.
 
 Ultimately it will allow you to create parts by simply clicking the template and you do not have to worry about standardizing your document settings with the rest of the team.
 
 ***
-  ## Instillation
+## <a name="instillation">Instillation</a>
 
 Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
 
