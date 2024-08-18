@@ -33,8 +33,8 @@
 
 ### [[CAD and Data Management]]
 - [[Onboarding]]
-  - [[Installing Solidworks]]
   - [[Getting Help]]
+  - [[Installing Solidworks]]
   - [[Template Files]]
   - [[Learning the Basics]]
   - [[Practice Part]]
