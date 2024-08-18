@@ -31,7 +31,7 @@ The subsequent pages will walk you through how to begin this process.
 
 ## <a name="feedback">Feedback</a>
 
-If there are issues with the wiki please let someone know. If it is as simple as a spelling or grammatical issue please take a minute to update it. If you are not sure how to edit the wiki you can find information [here]([[How To Use (START HERE!)]]). The hope is that the wikis will be a useful resource for current and future team members and feedback is the most important thing to making that happen. 
+If there are issues with the wiki please let someone know. If it is as simple as a spelling or grammatical issue please take a minute to update it. If you are not sure how to edit the wiki you can find information here:[[How To Use (START HERE!)]]. The hope is that the wikis will be a useful resource for current and future team members and feedback is the most important thing to making that happen. 
 
 If you feel there is a mistake with the content itself or have suggestions for content that should be added, please reach out to your subteam lead and discuss it with them.
 
