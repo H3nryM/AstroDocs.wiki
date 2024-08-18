@@ -41,7 +41,7 @@
   - [[File Naming]]
   - [[General Tips]]
   - [[Onboarding FAQ]]
-- [[File Management Software]]
+- [[File Management]]
 - [[CAD Troubleshooting]]
 - [[Additional Training]]
   - [[Technical Drawings]]
