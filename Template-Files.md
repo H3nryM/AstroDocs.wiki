@@ -17,6 +17,9 @@ What is a template file in Soldworks?
 
 Ultimately it will allow you to create parts by simply clicking the template and you do not have to worry about standardizing your document settings with the rest of the team.
 
+If you want to learn more about template files or how to set up your own you can watch the following:
+- [SOLIDWORKS: Part and Assembly Templates](https://www.youtube.com/watch?v=EoFSThzNn6k)
+
 ***
 ## <a name="instillation">Instillation</a>
 
