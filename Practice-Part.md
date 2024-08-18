@@ -25,7 +25,7 @@ As mentioned before, these are the skills required to complete the practice part
 If you feel that you don't know any of those skills, make sure you either practice them with an online resource or reach out to a team member before making the practice part. The practice part will be released and explained during the in-person CAD trainings and/or in the discord server.
 ***
 ## <a name="resources">Resources</a>
-It is very similar to the modeling portion of the CSWA. 
+It is very similar to the modeling portion of the CSWA (SOLIDWORKS CAD Design Associate) test. 
 - You can go here to look at the practice test for the CSWA: [Practice Test](https://www.solidworks.com/sites/default/files/2017-12/CSWASampleExam.pdf)
 - You can go here to follow along making the part: [Tutorial](https://www.youtube.com/watch?v=ul7OsNkCFng)
 
