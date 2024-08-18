@@ -11,7 +11,7 @@
   - [Keyboard Commands](#keyboard-commands)
   - [Width Mate](#width-mate)
 
-  ## Ctrl-Q
+  ## Force a Rebuild (Ctrl-Q)
 Whenever a something looks wrong with a model hit Ctrl-Q. This is by default bound to "force rebuild" which means it will make SOLIDWORKS rethink the model. 
 
 Some common uses:
@@ -19,12 +19,12 @@ Some common uses:
   - Unexpectedly broken mates
   - Models not updating when features or mates are changed. 
 
-  ## Ctrl-Tab
+  ## Switch Between Open Documents (Ctrl-Tab)
 Use Ctrl-Tab to quickly switch between open models. Hitting Ctrl-Tab and releasing will switch to the last open model. Holding down Ctrl opens this window where you can hit Tab to cycle through all the open models or click the one you want. 
 
 ![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/8ad9021a-c54e-41a7-9cc8-5dcbea84bd5f)
 
-  ## Shift-C
+  ## Collapse Feature Tree (Shift-C)
 
 This command collapses all the items in the feature tree. Great when working with assemblies and you have to start scrolling in the feature tree.
 
