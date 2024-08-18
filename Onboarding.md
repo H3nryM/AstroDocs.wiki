@@ -18,7 +18,7 @@
 
 ***
 
-## <a name="getting_started">Getting Started</a>
+## <a name="purpose">Purpose</a>
 
 The purpose of this page is to guide you through the onboarding process. This process is designed to get you to a point where you can contribute to the team in a meaningful way. The hope is that you will develop the following skills:
 * Develop basic modeling skills
