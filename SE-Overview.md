@@ -11,10 +11,32 @@ To understand this page, you need to have a somewhat significant amount of engin
 
 > Note: This team is not some incredible engineering machine, but we actively use SE, so those on the team for a year have some exposure to SE. That's why I believe it to be easier for them to understand this content.
 
-# What is Systems Engineering?
 Systems engineering (SE) is a step above traditional engineering (mechanical, electrical, software, etc.). It may be taught in graduate school, but systems engineers (SEs) typically have a decade or more of traditional engineering industry experience. *None* of us are expert systems engineers.
 
 As such, understand that this guide, written by your fellow team members, is a case of the blind leading the blind. We are doing our best to accelerate your SE ability but take nothing here as gospel.
+
+# What is Systems Engineering?
+Not to be ornery, but SE is all about engineering a system.
+
+Often, SEs get a technical project and are in charge of making it happen. We (SEs) don't know what the system will be, or exactly what it'll look like. We make no assertions of the techniques or materials used. Black boxes.
+
+What we do know is what the customer (in our case NASA) wants. In our case, we know that they want some kind of robot. The objective changes year-to-year, so I'll just use the 2023–2024 objective (to build a regolith-based berm aka a pile of moon dust). So we know that they want some way for a machine to be on the moon and construct these berms. Ideally, it would be autonomous, such that no human need to watch over such a mundane task. It would also be preferable if it could operate for a significant duration without maintenance, to further decrease human dependency. What does this tell us about our final system? *Think*.
+
+So we get these rules from NASA in a rulebook that we call the Guidebook. In SE-land, we call those *requirements*. These are things that the system *must* do, comply with, minimize, maximize, or whatever.
+
+Our customer does not deliver us these requirements how we'd like them, so of course we convert them to our preferred format. Almost certainly, our customer (unknowingly) delivers us requirements that are invalid, incomplete, incoherent, and/or inconsistent. In other words, they don't tell us everything that we need to know about our system.
+
+So we ask them for clarification, but often we must use our best judgment to fill in these gaps. We use a variety of tools to ensure that we haven't forgotten anything. This forms our system requirements, which we *review* at our System Requirements Review (SRR). This is just a meeting where everyone on the team (and hopefully some smart people not on the team) gets together and does their best to ensure the system requirements are valid, complete, coherent, and consistent.
+
+We have begun to get an idea of what the system will look like to meet these requirements (i.e. a scoop, a bucket elevator, etc.), and now we break it down into its components. We use our SE toolkit to determine what is an electrical problem, what is going to be handled by software, etc. These subsystems all get their own set of requirements. This process continues until we have decomposed and defined to a level of detail that we find acceptable.
+
+Notice that we (SEs) do a significant (~30%) of the design ("D"esign) for a project, so we do know the gist, but at a high level *only*.
+
+We then transition the project to the traditional engineers (which is, of course, to ourselves). The system is fully designed (about 90%). We then conduct another review of this final design. The goal is to ensure that we won't have any redesigns (or re"D"esigns). Once we correct any issues, we begin manufacturing and assembly.
+
+As entities of the system hierarchy begin to be put together, we (SEs) test them to be sure that we got what we needed. For example, a beam that needs to support 100 lbs of force but cannot will likely cause the robot to break. In this way, we (SEs) do our best to confirm that we (Astrobotics team members) are not putting a bad piece into our (Astro team members) system.
+
+Once the system is fully assembled, it is of course tested, just like all of its entities were (to be clear, this includes subsystems).
 
 ## Purpose of SE
 I think the easiest way to understand the purpose of SE is with the following analogy:
