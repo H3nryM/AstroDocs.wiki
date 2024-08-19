@@ -73,9 +73,9 @@
 # Prerequisites
 To understand the content on this page, you should have read the [[SE Overview]] Wiki.
 
-Why? When I first watched the videos, a lot of it didn't stick. More bluntly—I thought they were stupid. When I revisited them after *doing* SE for a year, I was like wow these are so useful, why didn't I give them credit?
+Why? When I first watched the videos, a lot of it didn't stick. More bluntly—I thought they were stupid. When I revisited them after *doing* SE for a year, I was like wow these literally told me exactly how to avoid a zillion issues we ran into, why didn't I give them credit before?
 
-I think I needed a primer to understand why this stuff is useful and some context as to what everything is. Hopefully, the [[SE Overview]] Wiki accomplishes that for you. If not—if you find yourself thinking that a particular video was a waste of time—you can try reaching out to the leadership team. If you're on the leadership team, try asking your team lead. If you're the team lead, I would recommend bringing it up with your faculty advisor. Hopefully, these people can help you get meaning from them. And maybe then you can improve our SE documentation for the next person :)
+I think I needed a primer to understand why this stuff is useful and some context as to what everything is. Hopefully, the [[SE Overview]] Wiki accomplishes that for you. If not—if you find yourself thinking that a particular video was a waste of time—you can try reaching out to the leadership team. If you're on the leadership team, try asking your team lead. If you're the team lead, I would recommend bringing it up with your faculty advisor. Hopefully, this can help you get meaning from them. And maybe then you can improve our SE documentation for the next person :)
 
 # FYI
 Here is [the video series](https://www.youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht) ([backup copy](https://www.youtube.com/playlist?list=PLEo3m7RSC7BtSdcf73ovw8tKj0Xce6YFD)) that these notes are based on.
