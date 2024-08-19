@@ -5,6 +5,7 @@
 - [Prerequisites](#prerequisites)
 - [Scheduling](#scheduling)
   - [Why Microsoft Project](#why-microsoft-project)
+  - [How to get Microsoft Project](#how-to-get-microsoft-project)
   - [Microsoft Project tips](#microsoft-project-tips)
 - [Meetings](#meetings)
 
@@ -22,6 +23,25 @@ Microsoft Project was the software chosen as the project management scheduling t
 - The resulting Gantt chart is compact and aesthetically pleasing. This makes us look professional and shows off our extensive planning.
 - It's industry standard. The software is just, good.
   - It has more features and capabilities than we will ever need. The downside is the software is not as user friendly or easy-to-use at first, but the upside is in the end it has more functionality.
+
+## How to get Microsoft Project
+If you are not using Windows, you may choose to install Windows (via dual boot or VM) or figure out how to use the online version of MS Project.
+
+Assuming Windows...
+
+Go to [the engineering software bundle download page](https://network.software.vt.edu/).
+
+Search for `MS Project`.
+
+Follow the onscreen instructions.
+
+Once signed into https://azureforeducation.microsoft.com/devtools, select `Learning Resources` on the left sidebar, then `Software` then search for `Project`. I see two options: `Project Professional 2019` and `Project Professional 2021 - DVD`. I chose to download the 2021 version. I recommend Ethernet. It is 4.2 GB.
+
+Open the disc image file. If possible, with ethernet, run `Setup`.
+
+`Super` then type `Project` and `Enter`. It should launch. Paste your product key (from Azure).
+
+I `Eject`ed the DVD and deleted the disc installer from my Downloads folder.
 
 ## Microsoft Project tips
 - To create a new task, press `insert`.
