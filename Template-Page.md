@@ -1,6 +1,7 @@
 <h2 align="center">Objective: To provide a documentation page template.</h>
 
 ***
+# Remember that everyone owns this documentation and if you find any errors or out of date information you should fix it.
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Content](#no-spaces-in-tag)
