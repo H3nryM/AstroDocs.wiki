@@ -11,6 +11,8 @@
   - [Initial system requirements](#Initial-system-requirements)
   - [Deriving additional system requirements](#deriving-additional-system-requirements)
   - [Reviewing our work](#reviewing-our-work)
+  - [Handing off control](#handing-off-control)
+  - [Retaking control](#retaking-control)
 
 # Prerequisites
 To understand this page, you need to have a somewhat significant amount of engineering experience. At least 1 year on this team would be ideal, but a few years of some engineering project(s) elsewhere might suffice.
@@ -102,13 +104,17 @@ So we ask them for clarification, but often we must use our best judgment to fil
 ## Reviewing our work
 We then *review* our system requirements at our System Requirements Review (SRR). This is just a meeting where everyone on the team and some smart engineers not on the team get together to do their best to ensure the system requirements are valid, complete, coherent, and consistent.
 
-We have begun to get an idea of what the system will look like to meet these requirements (i.e. a scoop, a bucket elevator, etc.), and now we break it down into its components. We use our SE toolkit to determine what is an electrical problem, what is going to be handled by software, etc. These subsystems all get their own set of requirements. This process continues until we have decomposed and defined to a level of detail that we find acceptable.
+We know vaguely what the system will look like to meet these requirements (i.e. a front-end loader), and now we break it down into its components. We use our SE toolkit to determine what is an electrical problem, what is going to be handled by software, mechanical, etc. These *subsystems* all get their own set of requirements. This process continues until we have decomposed and defined to a level of detail that we find acceptable.
 
-Notice that we (SEs) do a significant (~30%) of the design ("D"esign) for a project, so we do know the gist, but at a high level *only*.
+Notice that we (SEs) do a significant (~30%) of the "D"esign for a project, so we do know the gist, but at a high level *only*.
 
-We then transition the project to the traditional engineers (which is, of course, to ourselves). The system is fully designed (about 90%). We then conduct another review of this final design. The goal is to ensure that we won't have any redesigns (or re"D"esigns). Once we correct any issues, we begin manufacturing and assembly.
+## Handing off control
+We then transition the project to the traditional engineers (which is, in our case, to ourselves (wearing different hats)).
 
-As entities of the system hierarchy begin to be put together, we (SEs) test them to be sure that we got what we needed. For example, a beam that needs to support 100 lbs of force but cannot will likely cause the robot to break. In this way, we (SEs) do our best to confirm that we (Astrobotics team members) are not putting a bad piece into our (Astro team members) system.
+The traditional engineers fully design the system (about 90% design maturity). We then support them by conducting another review of their final design (CDR). The goal is to ensure that we won't have any redesigns (or re"D"esigns). Once we correct any issues, we begin manufacturing and assembly.
 
-Once the system is fully assembled, it is of course tested, just like all of its entities were (to be clear, this includes subsystems).
+## Retaking control
+As entities of the system hierarchy begin to be put together, we (SEs) test them to be sure that we got what we needed. For example, a beam that needs to support 100 lbs of force but cannot will likely affect the rest of the system. In this way, we (SEs) do our best to confirm that we (Astrobotics team members) are not putting a bad piece into our system.
+
+Once the system is fully assembled, it is of course tested, just like all of its entities were (to be clear, this includes subsystems and any subentities of those subsystems).
 
