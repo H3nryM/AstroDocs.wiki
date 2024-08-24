@@ -3,8 +3,11 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
-- [What is Systems Engineering](#what-is-systems-engineering)
+- [What is Systems Engineering?](#what-is-systems-engineering)
+  - [What is a system?](#what-is-a-system)
+  - [What do systems engineers do?](#what-do-systems-engineers-do)
   - [Purpose of SE](#purpose-of-se)
+- [Example for Lunabotics](#example-for-lunabotics)
 
 # Prerequisites
 To understand this page, you need to have a somewhat significant amount of engineering experience. At least 1 year on this team would be ideal, but a few years of some engineering project(s) elsewhere might suffice.
@@ -16,27 +19,22 @@ Systems engineering (SE) is a step above traditional engineering (mechanical, el
 As such, understand that this guide, written by your fellow team members, is a case of the blind leading the blind. We are doing our best to accelerate your SE ability but take nothing here as gospel.
 
 # What is Systems Engineering?
-Not to be ornery, but SE is all about engineering a system.
+Not to be ornery, but systems engineering is all about engineering systems.
 
-Often, SEs get a technical project and are in charge of making it happen. We (SEs) don't know what the system will be, or exactly what it'll look like. We make no assertions of the techniques or materials used. Black boxes.
+## What is a system?
+Everything is a system. My watch is a system. My watch is composed of systems (so-called "sub-systems"). My watch is a subsystem in the system of getting me to class on time.
 
-What we do know is what the customer (in our case NASA) wants. In our case, we know that they want some kind of robot. The objective changes year-to-year, so I'll just use the 2023–2024 objective (to build a regolith-based berm aka a pile of moon dust). So we know that they want some way for a machine to be on the moon and construct these berms. Ideally, it would be autonomous, such that no human need to watch over such a mundane task. It would also be preferable if it could operate for a significant duration without maintenance, to further decrease human dependency. What does this tell us about our final system? *Think*.
+In our case? You might think that the system is the robot, but you would be wrong. The system is *everything*. The system includes writing the papers and submitting them to NASA. The system includes emailing NASA questions about their guidebook. The system includes cleaning the bay. The system includes me writing this, and you reading it! Of course, you will spend most of your time working on the robot but do not make the mistake of thinking that this is the entire system.
 
-So we get these rules from NASA in a rulebook that we call the Guidebook. In SE-land, we call those *requirements*. These are things that the system *must* do, comply with, minimize, maximize, or whatever.
+## What do systems engineers do?
+Often, SEs are given a technical project and are in charge of making it happen.
 
-Our customer does not deliver us these requirements how we'd like them, so of course we convert them to our preferred format. Almost certainly, our customer (unknowingly) delivers us requirements that are invalid, incomplete, incoherent, and/or inconsistent. In other words, they don't tell us everything that we need to know about our system.
+We (SEs) don't know what the system will be, or exactly what it'll look like. We make no assertions of the techniques or materials used.
 
-So we ask them for clarification, but often we must use our best judgment to fill in these gaps. We use a variety of tools to ensure that we haven't forgotten anything. This forms our system requirements, which we *review* at our System Requirements Review (SRR). This is just a meeting where everyone on the team (and hopefully some smart people not on the team) gets together and does their best to ensure the system requirements are valid, complete, coherent, and consistent.
+We use what we know to narrow the solution space down into something manageable for a traditional engineer. Think about it: assuming that you are a mechanical engineer, how hard would it be to sit down right now and design a competition-winning robot in a year? Compare that to if I break the system down into small pieces and you only focus on one at a time. For example, I task you with designing a bucket for a front-end loader style design, and I specify its mounting points, its required total load capacity, its maximum mass, dimensions, etc. *The idea is that we have broken down one very hard problem into a series of easy problems, so all the engineer needs to do is to focus on their discipline in one small piece of the overall system, one thing at a time.*
 
-We have begun to get an idea of what the system will look like to meet these requirements (i.e. a scoop, a bucket elevator, etc.), and now we break it down into its components. We use our SE toolkit to determine what is an electrical problem, what is going to be handled by software, etc. These subsystems all get their own set of requirements. This process continues until we have decomposed and defined to a level of detail that we find acceptable.
+SEs are also responsible for managing the successful integration of these subentities.
 
-Notice that we (SEs) do a significant (~30%) of the design ("D"esign) for a project, so we do know the gist, but at a high level *only*.
-
-We then transition the project to the traditional engineers (which is, of course, to ourselves). The system is fully designed (about 90%). We then conduct another review of this final design. The goal is to ensure that we won't have any redesigns (or re"D"esigns). Once we correct any issues, we begin manufacturing and assembly.
-
-As entities of the system hierarchy begin to be put together, we (SEs) test them to be sure that we got what we needed. For example, a beam that needs to support 100 lbs of force but cannot will likely cause the robot to break. In this way, we (SEs) do our best to confirm that we (Astrobotics team members) are not putting a bad piece into our (Astro team members) system.
-
-Once the system is fully assembled, it is of course tested, just like all of its entities were (to be clear, this includes subsystems).
 
 ## Purpose of SE
 I think the easiest way to understand the purpose of SE is with the following analogy:
@@ -84,4 +82,28 @@ The analogy breaks down a little with the snake because SEs prepare for surprise
 SE takes additional time in the beginning as well as near the end of a project. It raises the "floor." That is, the minimum possible time to complete increases. In turn, it greatly reduces the "ceiling," or the maximum possible time to complete decreases.
 
 We choose this tradeoff because the time invested is so small compared with the time saved. It is almost a 100% guarantee that a project will be completed *significantly* faster when using SE (properly).
+
+# Example for Lunabotics
+I will use the 2024–2025 Lunabotics challenge (to build a regolith-based berm (pile of moon dust)) for this example.
+
+## Getting system requirements
+NASA gives us a PDF document called a guidebook that lists the rules of the competition. That's about it.
+
+To a systems engineer, this is both a description of the problem space and a list of constraints on the solution space. We (SEs) call this list of constraints *requirements*. These are things that the system *shall* do, not do, comply with, minimize, maximize, or whatever.
+
+Our customer does not deliver us these requirements how we'd like them. You may have noticed that there are always some things in the guidebook that are unclear. We convert these requirements to our preferred format (proper requirements with "shall" language, one possible interpretation, and only one constraint per). Almost certainly, our customer (unknowingly) delivers us requirements that are invalid, incomplete, incoherent, and/or inconsistent. In other words, they don't tell us everything that we need to know about our system.
+
+So we ask them for clarification, but often we must use our best judgment to fill in these gaps. We use a variety of tools to ensure that we haven't forgotten anything (data flow, functional flow, N^2, etc.). This forms our system requirements, which may be in the range of hundreds to thousands.
+
+We then *review* our system requirements at our System Requirements Review (SRR). This is just a meeting where everyone on the team and some smart engineers not on the team get together to do their best to ensure the system requirements are valid, complete, coherent, and consistent.
+
+We have begun to get an idea of what the system will look like to meet these requirements (i.e. a scoop, a bucket elevator, etc.), and now we break it down into its components. We use our SE toolkit to determine what is an electrical problem, what is going to be handled by software, etc. These subsystems all get their own set of requirements. This process continues until we have decomposed and defined to a level of detail that we find acceptable.
+
+Notice that we (SEs) do a significant (~30%) of the design ("D"esign) for a project, so we do know the gist, but at a high level *only*.
+
+We then transition the project to the traditional engineers (which is, of course, to ourselves). The system is fully designed (about 90%). We then conduct another review of this final design. The goal is to ensure that we won't have any redesigns (or re"D"esigns). Once we correct any issues, we begin manufacturing and assembly.
+
+As entities of the system hierarchy begin to be put together, we (SEs) test them to be sure that we got what we needed. For example, a beam that needs to support 100 lbs of force but cannot will likely cause the robot to break. In this way, we (SEs) do our best to confirm that we (Astrobotics team members) are not putting a bad piece into our (Astro team members) system.
+
+Once the system is fully assembled, it is of course tested, just like all of its entities were (to be clear, this includes subsystems).
 
