@@ -5,9 +5,9 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Content](#no-spaces-in-tag)
-- [MicroROS]
-- [Pico]
-- [MicroROSpt2]
+- [MicroROS](#MicroROS)
+- [Pico](#Pico)
+- [MicroROSpt2](#MicroROSpt2)
 
 # Prerequisites
 To understand the content on this page, you should know how to
