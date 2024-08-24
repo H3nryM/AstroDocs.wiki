@@ -8,7 +8,8 @@
   - [What do systems engineers do?](#what-do-systems-engineers-do)
   - [Why do systems engineering?](#why-do-systems-engineering)
 - [Example for Lunabotics](#example-for-lunabotics)
-  - [Getting our system requirements](#getting-our-system-requirements)
+  - [Initial system requirements](#Initial-system-requirements)
+  - [Deriving additional system requirements](#deriving-additional-system-requirements)
   - [Reviewing our work](#reviewing-our-work)
 
 # Prerequisites
@@ -88,14 +89,15 @@ We choose this tradeoff because the time invested is so small compared with the 
 # Example for Lunabotics
 I will use the 2024–2025 Lunabotics challenge (to build a regolith-based berm (pile of moon dust)) for this example.
 
-## Getting system requirements
+## Initial system requirements
 NASA gives us a PDF document called a guidebook that lists the rules of the competition. That's about it.
 
 To a systems engineer, this is both a description of the problem space and a list of constraints on the solution space. We (SEs) call this list of constraints *requirements*. These are things that the system *shall* do, not do, comply with, minimize, maximize, or whatever.
 
+## Deriving additional system requirements
 Our customer does not deliver us these requirements how we'd like them. You may have noticed that there are always some things in the guidebook that are unclear. We convert these requirements to our preferred format (proper requirements with "shall" language, one possible interpretation, and only one constraint per). Almost certainly, our customer (unknowingly) delivers us requirements that are invalid, incomplete, incoherent, and/or inconsistent. In other words, they don't tell us everything that we need to know about our system.
 
-So we ask them for clarification, but often we must use our best judgment to fill in these gaps. We use a variety of tools to ensure that we haven't forgotten anything (data flow, functional flow, N^2, etc.). This forms our system requirements, which may be in the range of hundreds to thousands.
+So we ask them for clarification, but often we must use our best judgment to fill in these gaps. We use a variety of tools to ensure that we haven't forgotten anything (data flow, functional flow, N^2, trade studies, etc.). This forms our system requirements, which may be in the range of hundreds to thousands.
 
 ## Reviewing our work
 We then *review* our system requirements at our System Requirements Review (SRR). This is just a meeting where everyone on the team and some smart engineers not on the team get together to do their best to ensure the system requirements are valid, complete, coherent, and consistent.
