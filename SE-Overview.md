@@ -21,7 +21,7 @@ To understand this page, you need to have a somewhat significant amount of engin
 
 Systems engineering (SE) is a step above traditional engineering (mechanical, electrical, software, etc.). It may be taught in graduate school, but systems engineers (SEs) typically have a decade or more of traditional engineering industry experience. *None* of us are expert systems engineers.
 
-As such, understand that this guide, written by your fellow team members, is a case of the blind leading the blind. We are doing our best to accelerate your SE ability but take nothing here as gospel.
+As such, understand that this guide, written by your fellow team members, is a case of the blind leading the blind. We are doing our best to accelerate your SE ability such that you can get more value out of the [[Video Series Summary]], [[2022 SE Seminar]], [[2024 Perfect SEP Seminar]], [[2024 System design Seminar]], etc. but take nothing here as gospel.
 
 # What is Systems Engineering?
 Not to be ornery, but systems engineering is all about engineering systems.
@@ -29,20 +29,19 @@ Not to be ornery, but systems engineering is all about engineering systems.
 ## What is a system?
 Everything is a system. My watch is a system. My watch is composed of systems (so-called "sub-systems"). My watch is a subsystem in the system of getting me to class on time.
 
-In our case? You might think that the system is the robot, but you would be wrong. The system is *everything*. The system includes writing the papers and submitting them to NASA. The system includes emailing NASA questions about their guidebook. The system includes cleaning the bay. The system includes me writing this, and you reading it! Of course, you will spend most of your time working on the robot but do not make the mistake of thinking that this is the entire system.
+In our case? You might think that the system is the robot, but you would be wrong. The system is *everything* that we do for Lunabotics. The system includes writing the papers and submitting them to NASA. The system includes emailing NASA questions about their guidebook. The system includes cleaning the bay. The system includes me writing this, and you reading it! Of course, you will spend most of your time working on the robot, but do not make the mistake of thinking that this is the entire system.
 
 ## What do systems engineers do?
 Often, SEs are given a technical project and are in charge of making it happen.
 
 We (SEs) don't know what the system will be, or exactly what it'll look like. We make no assertions of the techniques or materials used.
 
-We use what we know to narrow the solution space down into something manageable for a traditional engineer. Think about it: assuming that you are a mechanical engineer, how hard would it be to sit down right now and design a competition-winning robot in a year? Compare that to if I break the system down into small pieces and you only focus on one at a time. For example, I task you with designing a bucket for a front-end loader style design, and I specify its mounting points, its required total load capacity, its maximum mass, dimensions, etc. *The idea is that we have broken down one very hard problem into a series of easy problems, so all the engineer needs to do is to focus on their discipline in one small piece of the overall system, one thing at a time.*
+We use what we know to narrow the solution space down into something manageable for a traditional engineer. Think about it: assuming that you are a mechanical engineer, how hard would it be to sit down right now and design a competition-winning robot in a year? Compare that to if I break the system down into small pieces and you only focus on one at a time. For example, I task you with designing a bucket for a front-end loader style design, and I specify its mounting points, its required total load capacity, its maximum mass, dimensions, etc. *The idea is that we have broken down one very hard problem into a series of much easier problems, so all the engineer needs to do is to focus on their discipline in one small piece of the overall system, one thing at a time.*
 
 SEs are also responsible for managing the successful integration of these subentities.
 
-
 ## Why do systems engineering?
-I think the easiest way to understand the purpose of SE is with the following analogy:
+I think the easiest way to understand the purpose and goal of SE is with the following analogy:
 <details>
     <summary>Analogy</summary>
 
