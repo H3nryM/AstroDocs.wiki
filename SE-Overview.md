@@ -8,6 +8,8 @@
   - [What do systems engineers do?](#what-do-systems-engineers-do)
   - [Purpose of SE](#purpose-of-se)
 - [Example for Lunabotics](#example-for-lunabotics)
+  - [Getting our system requirements](#getting-our-system-requirements)
+  - [Reviewing our work](#reviewing-our-work)
 
 # Prerequisites
 To understand this page, you need to have a somewhat significant amount of engineering experience. At least 1 year on this team would be ideal, but a few years of some engineering project(s) elsewhere might suffice.
@@ -95,6 +97,7 @@ Our customer does not deliver us these requirements how we'd like them. You may 
 
 So we ask them for clarification, but often we must use our best judgment to fill in these gaps. We use a variety of tools to ensure that we haven't forgotten anything (data flow, functional flow, N^2, etc.). This forms our system requirements, which may be in the range of hundreds to thousands.
 
+## Reviewing our work
 We then *review* our system requirements at our System Requirements Review (SRR). This is just a meeting where everyone on the team and some smart engineers not on the team get together to do their best to ensure the system requirements are valid, complete, coherent, and consistent.
 
 We have begun to get an idea of what the system will look like to meet these requirements (i.e. a scoop, a bucket elevator, etc.), and now we break it down into its components. We use our SE toolkit to determine what is an electrical problem, what is going to be handled by software, etc. These subsystems all get their own set of requirements. This process continues until we have decomposed and defined to a level of detail that we find acceptable.
