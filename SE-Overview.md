@@ -6,7 +6,7 @@
 - [What is Systems Engineering?](#what-is-systems-engineering)
   - [What is a system?](#what-is-a-system)
   - [What do systems engineers do?](#what-do-systems-engineers-do)
-  - [Purpose of SE](#purpose-of-se)
+  - [Why do systems engineering?](#why-do-systems-engineering)
 - [Example for Lunabotics](#example-for-lunabotics)
   - [Getting our system requirements](#getting-our-system-requirements)
   - [Reviewing our work](#reviewing-our-work)
@@ -38,7 +38,7 @@ We use what we know to narrow the solution space down into something manageable 
 SEs are also responsible for managing the successful integration of these subentities.
 
 
-## Purpose of SE
+## Why do systems engineering?
 I think the easiest way to understand the purpose of SE is with the following analogy:
 <details>
     <summary>Analogy</summary>
