@@ -3,6 +3,7 @@
 ***
 ## Contents
 - [[Software Setup]]
+- [[Software Onboarding]]
 - [[How To Drive It]]
 - [[Writing a Basic Teleop]]
 - [[Router Troubleshooting]]
