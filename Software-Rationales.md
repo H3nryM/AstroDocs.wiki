@@ -11,7 +11,7 @@
 To understand the content on this page, you should be willing to 
 - Think and understand that sometimes perfection can be the enemy of good enough
 
-#Arduino to Pico
+# Arduino to Pico
 Preface Arduinos are wonderful prototyping tools and if you know their limitations then they can make complex and interesting projects. Noting that, why are we phasing them out? Their limitations are poorly documented, based on the specific board, and come up often in our robotics problem space. 
 
 Issues I have encountered while working with our Arduino Nanos that have made me waste huge amounts of time debugging.
