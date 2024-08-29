@@ -1,5 +1,6 @@
 <h2 align="center">Objective: To help you facilitate the whole project development</h>
 
+# Remember that everyone owns this documentation and if you find any errors or out of date information you should fix it.
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
@@ -36,6 +37,8 @@ Search for `MS Project`.
 Follow the onscreen instructions.
 
 Once signed into https://azureforeducation.microsoft.com/devtools, select `Learning Resources` on the left sidebar, then `Software` then search for `Project`. I see two options: `Project Professional 2019` and `Project Professional 2021 - DVD`. I chose to download the 2021 version. I recommend Ethernet. It is 4.2 GB.
+
+NOTE: you can end up on the home Azure version even if you login to your VT account. Just click on the azure for education link above again to open the proper page.
 
 Open the disc image file. If possible, with ethernet, run `Setup`.
 
