@@ -7,6 +7,7 @@
 
 # Prerequisites
 - Be a VT student
+  - If you cannot view something in the Drive, please first ensure that you are signed in with your VT email.
 
 # How do it?
 You just need to follow [these simple instructions](https://drive.google.com/file/d/1u_oKY0DxFFLiNtZU6A7ERn7xwSHLdq9K/view?usp=drive_link) for 2024–2025.
