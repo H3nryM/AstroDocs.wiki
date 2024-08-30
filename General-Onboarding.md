@@ -23,7 +23,7 @@ We are here to help you! We want you to join! Do not hesitate to ask us any ques
 # Ware Lab Badge
 The steps on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 
-> Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F).
+> Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less.
 
 # GitHub
 [Create a GitHub account for free](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
