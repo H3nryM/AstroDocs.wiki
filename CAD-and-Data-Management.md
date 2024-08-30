@@ -3,7 +3,7 @@
 ***
 # Contents
 
-- [[Onboarding]]
+- [[CAD Onboarding]]
   - [[Installing Solidworks]]
   - [[Getting Help]]
   - [[Template Files]]
@@ -11,7 +11,7 @@
   - [[Practice Part]]
   - [[File Naming]]
   - [[General Tips]]
-  - [[Onboarding FAQ]]
+  - [[CAD Onboarding FAQ]]
 - [[File Management]]
 - [[Additional Training]]
   - [[Technical Drawings]]
