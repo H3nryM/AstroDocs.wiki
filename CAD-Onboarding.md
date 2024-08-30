@@ -2,7 +2,7 @@
 
 ***
 # Contents
-  - [[Onboarding]]
+  - [[CAD Onboarding]]
     - [Getting Started](#getting_started)
     - [Feedback](#feedback)
     - [What is CAD?](#purpose)
@@ -13,7 +13,7 @@
   - [[Practice Part]]
   - [[File Naming]]
   - [[General Tips]]
-  - [[Onboarding FAQ]]
+  - [[CAD Onboarding FAQ]]
 
 ***
 
