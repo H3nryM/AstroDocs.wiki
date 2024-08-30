@@ -32,7 +32,7 @@
 - [[Getting Truck And Trailer Trained]]
 
 ### [[CAD and Data Management]]
-- [[Onboarding]]
+- [[CAD Onboarding]]
   - [[Getting Help]]
   - [[Installing Solidworks]]
   - [[Template Files]]
@@ -40,7 +40,7 @@
   - [[Practice Part]]
   - [[File Naming]]
   - [[General Tips]]
-  - [[Onboarding FAQ]]
+  - [[CAD Onboarding FAQ]]
 - [[File Management]]
 - [[Additional Training]]
   - [[Technical Drawings]]
