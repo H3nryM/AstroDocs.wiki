@@ -1,7 +1,6 @@
 <h2 align="center">Objective: To provide general onboarding steps.</h>
 
 ***
-# Remember that everyone owns this documentation and if you find any errors or out of date information you should fix it.
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Ware Lab Badge](#ware-lab-badge)
