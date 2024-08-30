@@ -6,6 +6,7 @@ If you are new here, please check out the pages under [[Getting Started]]. They 
 
 ## Contents
 - [[Getting Started]]
+- [[Onboarding]]
 - [[Competition]]
 - [[Ware Lab]]
 - [[CAD and Data Management]]
