@@ -23,30 +23,45 @@ If you want to learn more about template files or how to set up your own you can
 
 ***
 ## Installation
+**You must go through the process for setting up the OneDrive before adding template files.**
+> That can be found [here]()
 
-Download the "Customize" File from the shared drive and move it to your "Documents" folder. 
+1. Open solidworks and navigate to the gear icon on the start page.
 
-https://drive.google.com/drive/u/0/folders/1TyqiTlcQNLBqTx2K9ws3EZyOtwLVRfE8
+![](https://cdn.discordapp.com/attachments/1079061016031268934/1279459058797252679/image.png?ex=66d4849a&is=66d3331a&hm=7c0d1572f8d9fef176ab13766a7ff253ef8f20bc32d15e24ef4310ce3e9fbcc9&)
 
-Make sure you unzip the file before moving it.
+2. Click the gear (not the drop down) and it will open the following menu. Navigate to file locations.
 
-At this point if you want to load existing SOLIDWORKS settings you can go to save/restore settings and select the settings you want to use. My settings are under ~Astrobotics\Customize\Jack082023.sldreg if you want to use those. Or you can continue with the default/current settings. 
+![](https://cdn.discordapp.com/attachments/1079061016031268934/1279460528900804689/image.png?ex=66d485f9&is=66d33479&hm=cef94c3935ee074e8bbc87db240ea4c95e442f62fa948e37bc9fbe7acd45c215&)
 
-![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/b14561b6-52aa-4dc7-828b-e8b9e17b49b5)
-
-Once you have the the settings you want loaded you need to change the file locations in SOLIDWORKS. Go to Tools>Options>File Locations
-
-![image](https://github.com/VTAstrobotics/Documentation/assets/125409836/bb778363-40f7-4c96-90cc-2b1ce57a2348)
+3. In the "File Locations" tab you will need to add two file locations for the following:
+- Document Templates
+- Custom Property Files
 
 Use the "Show folders for:" to select the type of template the linked folder is for and use "add..." to choose the relevant folder. 
+> When you open the menu it should default to "Document Templates" so you will only need to go into the drop down menu for "Custom Property Files"
 
-The following need to be linked to Customize/TEMPLATES
-  - Document Templates
-  - BOM Templates
-  - Custom Property Files
-  - Sheet Formats
-  - Title Block Table Template
-  - Weldment Cut List Templates
+![](https://cdn.discordapp.com/attachments/1079061016031268934/1279465003166203994/image.png?ex=66d48a24&is=66d338a4&hm=63d03060bfa0bab36f290e1e53b8d5bd9aa6ba59d4c74743ccc2cd44fa9c20f2&)
+
+The file path you will need to add to each location is: C:\Users\username\OneDrive - Virginia Tech\Documents - Astrobotics CAD Workspace\Additional Resources\Astrobotics SW Custom Settings\Astrobotics Templates
+
+You will need to change the "username" part of the path to match your computer username.
+> To find your username:
+> 1. Press Control + Alt + Delete.
+> 2. Click Task Manager.
+> 3. Click Users. Your username will be listed under 'User'. 
+
+> ![](https://gatekeeperhelp.zendesk.com/hc/article_attachments/360089535574/mceclip0.png)
+
+This video will walk you through how to do this:
+
+[![Installing Template Files](https://img.youtube.com/vi/EAWfiTNMI8k/0.jpg)](https://www.youtube.com/watch?v=EAWfiTNMI8k)
+
+
+
+
+***
+Additional for Weldments (Not required)
 
 For the above you don't need to remove the existing folder links
 
