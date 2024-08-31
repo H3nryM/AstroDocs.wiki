@@ -1,4 +1,5 @@
 <h2 align="center">Objective: Instructions for setting up template files in Solidowrks.</h>
+
 ***
 
 ## Contents
@@ -57,7 +58,7 @@ This video will walk you through how to do this:
 
 [![Installing Template Files](https://img.youtube.com/vi/EAWfiTNMI8k/0.jpg)](https://www.youtube.com/watch?v=EAWfiTNMI8k)
 
-
+4. Once you can see the template files when you press the "New" command, you are done.
 
 
 ***
