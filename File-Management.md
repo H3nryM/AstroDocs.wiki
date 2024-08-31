@@ -42,10 +42,22 @@ The share point is divided into folders
 - The last years robot is stored in "2023-2024 Robot" for reference.
 - The last folder is called "Workspaces". This is where any work you are currently doing will live. 
 
-To start, open the "Workspaces" folder and create a new folder with your first and last name as the title: "Joe Doe"
+**To start, open the "Workspaces" folder and create a new folder with your first and last name as the title: "Joe Doe"**
 
-To check out a file right click and hover over "More". The "Check Out" button will be there.
+***
+To check out a file, right click and hover over "More". The "Check Out" button will be there.
 
 ![](https://cdn.discordapp.com/attachments/1079061016031268934/1279259585466728488/image.png?ex=66d3cad4&is=66d27954&hm=e36b68ba4c797870bc88b879dba0b61db3ac50640fab60cd7f47f65215bc85cf&)
 
-When
+**Whenever you are working on files outside of your workspace, you must check out the file.**
+- This will put the file in a "read only" state for everyone else and ensure that no one else is trying to edit the file you.
+- It also allows revisions of files to be saved and restored. 
+- When a part is checked back in, it will create a revision of the part and store the previous revision under the version history.
+
+![](https://cdn.discordapp.com/attachments/1079061016031268934/1279262265845223445/image.png?ex=66d3cd53&is=66d27bd3&hm=0fdc3a3c0bccf514c6ed97f0aca370796a88f64ce25c892a12383b1d059b0d14&)
+
+![](https://cdn.discordapp.com/attachments/1079061016031268934/1279261300014186537/image.png?ex=66d3cc6d&is=66d27aed&hm=db406036708ce42122de703261c7130163a232ff9357a7c5ede4b3423a1dd12d&)
+
+> You must be in the "Files" page to see the option for "Version History"
+
+If you have any questions, reach out in the #general_mechteam on discord.
