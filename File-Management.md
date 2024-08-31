@@ -60,5 +60,5 @@ To check out a file, right click and hover over "More". The "Check Out" button w
 ![](https://cdn.discordapp.com/attachments/1079061016031268934/1279261300014186537/image.png?ex=66d3cc6d&is=66d27aed&hm=db406036708ce42122de703261c7130163a232ff9357a7c5ede4b3423a1dd12d&)
 
 > You must be in the "Files" page to see the option for "Version History"
-
+***
 If you have any questions, reach out in the #general_mechteam on discord.
