@@ -25,7 +25,7 @@ If you want to learn more about template files or how to set up your own you can
 ***
 ## Installation
 **You must go through the process for setting up the OneDrive before adding template files.**
-> That can be found [here]()
+> That can be found [here](https://github.com/VTAstrobotics/Documentation/wiki/File-Management)
 
 1. Open solidworks and navigate to the gear icon on the start page.
 
