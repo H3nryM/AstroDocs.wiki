@@ -43,7 +43,8 @@ The share point is divided into folders
 - The last folder is called "Workspaces". This is where any work you are currently doing will live. 
 
 **To start, open the "Workspaces" folder and create a new folder with your first and last name as the title: "Joe Doe"**
-
+***
+**Important:** If you are making an assembly, all files in the assembly must be present in the sharepoint. You can not create any external reference to files on your local machine.
 ***
 To check out a file, right click and hover over "More". The "Check Out" button will be there.
 
