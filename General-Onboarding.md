@@ -49,3 +49,5 @@ You will receive an email for each calendar. You are then responsible for using 
 ## Discord
 We will also send you an invite to our team's Discord server upon your completion of the roster form.
 
+This is the team's main channel of communication. Under 24-hour response time is expected.
+
