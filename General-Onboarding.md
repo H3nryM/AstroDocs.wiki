@@ -62,8 +62,8 @@ When you join, please change your server nickname (this is only your name on our
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
-- [ ] I have joined the team's GitHub organization and uploaded a screenshot as proof to the confirmation form.
-- [ ] I have joined the team's 3 Google calendars and uploaded a screenshot as proof to the confirmation form.
-- [ ] I have joined the team's Discord server and uploaded a screenshot as proof to the confirmation form.
+- [ ] I have joined the team's GitHub organization.
+- [ ] I have joined the team's 3 Google calendars.
+- [ ] I have joined the team's Discord server.
 - [ ] I have filled out the confirmation of WL badge, GitHub, Gcal, Discord [form](https://forms.gle/YRRbo5QHcVLSwhZb7).
 
