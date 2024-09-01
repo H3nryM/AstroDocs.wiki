@@ -3,6 +3,7 @@
 ***
 ### Contents
 - [Introduction](#introduction)
+  - [Deadlines](#deadlines)
 - [Before the roster form](#before-the-roster-form)
   - [Ware Lab Badge](#ware-lab-badge)
   - [GitHub](#github)
@@ -15,9 +16,6 @@
 # Introduction
 This page is to guide you through the process of joining Astrobotics at Virginia Tech. 
 
-To be a member of the team you need to meet the following criteria:
-- Be a student at Virginia Tech
-
 - [ ] Get your Ware Lab badge and place it in the bay.
 - [ ] Create a GitHub account.
 - [ ] Fill out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
@@ -26,10 +24,12 @@ To be a member of the team you need to meet the following criteria:
 - [ ] Join the team's Discord server.
 - [ ] Fill out the confirmation of WL badge, GitHub, Gcal, Discord [form](https://forms.gle/YRRbo5QHcVLSwhZb7).
 
+To be a member of the team you need to meet the following criteria:
+- Be a student at Virginia Tech
 
  ***
 
-Deadlines:
+## Deadlines
 - As of 2024–2025, we are only recruiting very early in the Fall. These steps must be completed by the end of Tuesday, 9/10/24.
 - You are responsible for getting these basic items done in the time allotted. Procrastination will not work on this team, so this process is designed to make it hard for procrastinators to join (because procrastination drags the rest of the team down).
 - The forms will close at midnight on the 9/10, the team will not be accepting new members after that date even if they have partially completed the onboarding process. If you believe you have truly *extraordinary extenuating* circumstances, you can email the team email at vtastrobotics@gmail.com. Requests will be handled on a case-by-case basis.
