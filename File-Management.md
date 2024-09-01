@@ -39,8 +39,9 @@ If you have a better way to manage the files (that is free), please reach out an
 ## Using the Sharepoint
 The share point is divided into folders
 - Each subsystem (01, 02, 03) have their own folder. This is dedicated to the current most progressed model of their subsystem. 
-- The last years robot is stored in "2023-2024 Robot" for reference.
-- The last folder is called "Workspaces". This is where any work you are currently doing will live. 
+- Any additional resources are stored in the "Additional Resources" folder.
+  - This includes last year's robot and projects specific to the bay.
+- The last folder is called "Workspaces". This is where any work you are developing will live.
 
 **To start, open the "Workspaces" folder and create a new folder with your first and last name as the title: "Joe Doe"**
 ***
