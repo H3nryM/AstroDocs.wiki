@@ -19,7 +19,7 @@ This page is to guide you through the process of joining Astrobotics at Virginia
 To be a member of the team you need to meet the following criteria:
 - Be a student at Virginia Tech
 
-The required items are as follows:
+The following items are required:
 - [ ] Get your Ware Lab badge and place it in the bay.
 - [ ] Create a GitHub account.
 - [ ] Fill out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
