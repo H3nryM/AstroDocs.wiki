@@ -16,6 +16,10 @@
 # Introduction
 This page is to guide you through the process of joining Astrobotics at Virginia Tech. 
 
+To be a member of the team you need to meet the following criteria:
+- Be a student at Virginia Tech
+
+The required items are as follows:
 - [ ] Get your Ware Lab badge and place it in the bay.
 - [ ] Create a GitHub account.
 - [ ] Fill out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
@@ -23,9 +27,6 @@ This page is to guide you through the process of joining Astrobotics at Virginia
 - [ ] Join the team's 3 Google calendars.
 - [ ] Join the team's Discord server.
 - [ ] Fill out the confirmation of WL badge, GitHub, Gcal, Discord [form](https://forms.gle/YRRbo5QHcVLSwhZb7).
-
-To be a member of the team you need to meet the following criteria:
-- Be a student at Virginia Tech
 
  ***
 
@@ -36,24 +37,24 @@ To be a member of the team you need to meet the following criteria:
 
 We are here to help you! We want you to join! Do not hesitate to ask us any questions you may have.
 
-# Before the roster form
+# Getting started
 
 ## Ware Lab Badge
-The steps on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/vGH2PARtHSvhCCC76) later.
+1. Review the steps found on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. 
+2. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/vGH2PARtHSvhCCC76) later.
 
 You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 
 > Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less.
 
 ## GitHub
-[Create a GitHub account for free](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+Create a github account with your VT email using the following [link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
-# Roster form
-Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17).
+## Roster form
+Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17) to be included on the teams roster.
 
-If you are having trouble, please confirm that you are signed in with your VT email.
+> If you are having trouble, please confirm that you are signed in with your VT email.
 
-# After the roster form
 Once you complete the below steps, upload screenshots to [this form](https://forms.gle/YRRbo5QHcVLSwhZb7).
 
 ## GitHub organization
@@ -71,7 +72,12 @@ This is the team's main channel of communication. Under 24-hour response time is
 
 When you join, please change your server nickname (this is only your name on our server, nowhere else) to include your first name.
 
+## Confirmation Form
+Once you have completed all of the above items, fill out this [form](https://forms.gle/YRRbo5QHcVLSwhZb7) to confirm everything was completed.
+
 # Conclusion
+If you do not fill out the roster form and the confirmation form you will not be able to continue the onboarding process after 9/10.
+
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
