@@ -13,7 +13,17 @@
   - [Team calendars](#team-calendars)
 
 # Prerequisites
-This page is to guide you through the process of joining Astrobotics at Virginia Tech. To join, you need to be a student at Virginia Tech with $5 for your Ware Lab badge.
+This page is to guide you through the process of joining Astrobotics at Virginia Tech. 
+
+- [ ] Get your Ware Lab badge and place it in the bay.
+- [ ] Create a GitHub account.
+- [ ] Fill out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
+- [ ] Join the team's GitHub organization.
+- [ ] Join the team's 3 Google calendars.
+- [ ] Join the team's Discord server.
+- [ ] Fild out the confirmation of WL badge, GitHub, Gcal, Discord [form](https://forms.gle/YRRbo5QHcVLSwhZb7).
+
+To join, you need to be a student at Virginia Tech with $5 for your Ware Lab badge.
 
 As of 2024–2025, we are only recruiting very early in the Fall. These steps must be completed by the end of Tuesday, 9/10/24.
 
