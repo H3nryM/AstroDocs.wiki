@@ -1,15 +1,22 @@
 <h2 align="center">Objective: To describe the process for accessing the teams Solidworks files.</h>
 
 ***
-## Introduction
+# Contents
+  - [Introduction](#intro)
+  - [Setup](#setup)
+  - [Using the Sharepoint](#using)
+
+***
+## <a name="intro">Introduction</a>
 
 The team is using One Drive as the storage solution for our Solidworks files. The software to manage these files is sharepoint. 
 The teams sharepoint can be found here:
 - [Astrobotics CAD Workspace](https://virginiatech.sharepoint.com/sites/AstroboticCAD)
 
 If you have a better way to manage the files (that is free), please reach out and work with us.
+
 ***
-## Setup 
+## <a name="setup">Setup</a>
 
 1. To start, you will need to go to [here](https://www.microsoft.com/en-us/microsoft-365/onedrive/download) and click "Start OneDrive"
 2. Log in with your virginia tech email and password.
@@ -36,7 +43,9 @@ If you have a better way to manage the files (that is free), please reach out an
 9. You have now set up your computer to interact with the team's file management system.
 
 ***
-## Using the Sharepoint
+
+## <a name="using">Using the Sharepoint</a>
+
 The share point is divided into folders
 - Each subsystem (01, 02, 03) have their own folder. This is dedicated to the current most progressed model of their subsystem. 
 - Any additional resources are stored in the "Additional Resources" folder.
