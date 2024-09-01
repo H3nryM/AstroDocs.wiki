@@ -76,7 +76,7 @@ When you join, please change your server nickname (this is only your name on our
 Once you have completed all of the above items, fill out this [form](https://forms.gle/YRRbo5QHcVLSwhZb7) to confirm everything was completed.
 
 # Conclusion
-If you do not fill out the roster form and the confirmation form you will not be able to continue the onboarding process after 9/10.
+If you do not fill out the roster and confirmation form you will not be able to continue the onboarding process after 9/10.
 
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
