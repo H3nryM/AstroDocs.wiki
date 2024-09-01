@@ -2,7 +2,7 @@
 
 ***
 ### Contents
-- [Prerequisites](#prerequisites)
+- [Introduction](#introduction)
 - [Before the roster form](#before-the-roster-form)
   - [Ware Lab Badge](#ware-lab-badge)
   - [GitHub](#github)
@@ -12,7 +12,7 @@
   - [Discord](#discord)
   - [Team calendars](#team-calendars)
 
-# Prerequisites
+# Introduction
 This page is to guide you through the process of joining Astrobotics at Virginia Tech. 
 
 - [ ] Get your Ware Lab badge and place it in the bay.
