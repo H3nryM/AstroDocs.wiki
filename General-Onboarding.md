@@ -4,14 +4,14 @@
 ### Contents
 - [Introduction](#introduction)
   - [Deadlines](#deadlines)
-- [Before the roster form](#before-the-roster-form)
+- [Steps](#steps)
   - [Ware Lab Badge](#ware-lab-badge)
   - [GitHub](#github)
-- [The roster form](#the-roster-form)
-- [After the roster form](#after-the-roster-form)
+  - [Roster form](#roster-form)
   - [GitHub organization](#github-organization)
   - [Discord](#discord)
   - [Team calendars](#team-calendars)
+- [Conclusion](#conclusion)
 
 # Introduction
 This page is to guide you through the process of joining Astrobotics at Virginia Tech. 
@@ -37,9 +37,7 @@ The following items are required:
 
 We are here to help you! We want you to join! Do not hesitate to ask us any questions you may have.
 
-***
-
-# Getting started
+# Steps
 
 ## Ware Lab Badge
 1. Review the steps found on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. 
