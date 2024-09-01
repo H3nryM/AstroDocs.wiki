@@ -5,12 +5,13 @@
 - [Introduction](#introduction)
   - [Deadlines](#deadlines)
 - [Steps](#steps)
-  - [Ware Lab Badge](#ware-lab-badge)
+  - [Ware Lab badge](#ware-lab-badge)
   - [GitHub](#github)
   - [Roster form](#roster-form)
   - [GitHub organization](#github-organization)
-  - [Discord](#discord)
   - [Team calendars](#team-calendars)
+  - [Discord](#discord)
+  - [Confirmation form](#confirmation-form)
 - [Conclusion](#conclusion)
 
 # Introduction
@@ -39,7 +40,7 @@ We are here to help you! We want you to join! Do not hesitate to ask us any ques
 
 # Steps
 
-## Ware Lab Badge
+## Ware Lab badge
 1. Review the steps found on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. 
 2. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/vGH2PARtHSvhCCC76) later.
 
@@ -72,7 +73,7 @@ This is the team's main channel of communication. Under 24-hour response time is
 
 When you join, please change your server nickname (this is only your name on our server, nowhere else) to include your first name.
 
-## Confirmation Form
+## Confirmation form
 Once you have completed all of the above items, fill out this [form](https://forms.gle/YRRbo5QHcVLSwhZb7) to confirm everything was completed.
 
 # Conclusion
