@@ -39,6 +39,7 @@ Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17).
 If you are having trouble, please confirm that you are signed in with your VT email.
 
 # After the roster form
+Once you complete the below steps, upload screenshots to [this form](https://forms.gle/YRRbo5QHcVLSwhZb7).
 
 ## GitHub organization
 We will send you an invitation to join the team's GitHub organization after you submit the roster form with your details. You then are responsible for joining.
@@ -52,4 +53,14 @@ You will receive an email for each calendar. You are then responsible for using 
 We will also send you an invite to our team's Discord server upon your completion of the roster form.
 
 This is the team's main channel of communication. Under 24-hour response time is expected.
+
+When you join, please change your server nickname (this is only your name on our server, nowhere else) to include your first name.
+
+# Summary
+- [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
+- [ ] I have a GitHub account.
+- [ ] I have filled out the roster form.
+- [ ] I have joined the team's GitHub organization and uploaded a screenshot as proof to the confirmation form.
+- [ ] I have joined the team's 3 Google calendars and uploaded a screenshot as proof to the confirmation form.
+- [ ] I have joined the team's Discord server and uploaded a screenshot as proof to the confirmation form.
 
