@@ -36,6 +36,8 @@ The steps on the [[Getting Your Badge]] page, then place your badge in alphabeti
 # Roster form
 Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17).
 
+If you are having trouble, please confirm that you are signed in with your VT email.
+
 # After the roster form
 
 ## GitHub organization
