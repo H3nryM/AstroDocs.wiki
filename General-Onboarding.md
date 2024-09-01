@@ -71,7 +71,7 @@ This is the team's main channel of communication. Under 24-hour response time is
 
 When you join, please change your server nickname (this is only your name on our server, nowhere else) to include your first name.
 
-# Summary
+# Conclusion
 - [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
