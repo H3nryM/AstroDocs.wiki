@@ -1,6 +1,5 @@
 <h2 align="center">Objective: To describe the process for accessing the teams Solidworks files.</h>
 
-***
 # Contents
   - [Introduction](#intro)
   - [Setup](#setup)
