@@ -26,7 +26,9 @@ We are here to help you! We want you to join! Do not hesitate to ask us any ques
 # Before the roster form
 
 ## Ware Lab Badge
-The steps on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
+The steps on the [[Getting Your Badge]] page, then place your badge in alphabetical order on our bay fence. Take a picture of your badge on the fence so you can fill out [this form](https://forms.gle/vGH2PARtHSvhCCC76) later.
+
+You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 
 > Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less.
 
@@ -63,4 +65,5 @@ When you join, please change your server nickname (this is only your name on our
 - [ ] I have joined the team's GitHub organization and uploaded a screenshot as proof to the confirmation form.
 - [ ] I have joined the team's 3 Google calendars and uploaded a screenshot as proof to the confirmation form.
 - [ ] I have joined the team's Discord server and uploaded a screenshot as proof to the confirmation form.
+- [ ] I have filled out the confirmation of WL badge, GitHub, Gcal, Discord form.
 
