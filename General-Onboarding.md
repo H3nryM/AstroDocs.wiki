@@ -37,6 +37,8 @@ The following items are required:
 
 We are here to help you! We want you to join! Do not hesitate to ask us any questions you may have.
 
+***
+
 # Getting started
 
 ## Ware Lab Badge
