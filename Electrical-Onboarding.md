@@ -7,3 +7,5 @@ https://www.kicad.org/download/
 
 For KiCAD help:
 - [[KiCad & PCB Design]]
+
+For more thorough help, I suggest youtube or contacting the subteam lead.
