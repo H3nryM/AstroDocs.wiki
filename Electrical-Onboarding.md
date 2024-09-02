@@ -6,4 +6,4 @@ Install KiCAD:
 https://www.kicad.org/download/
 
 For KiCAD help:
-- [[KiCAD and PCB Design]]
+- [[KiCad and PCB Design]]
