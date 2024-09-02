@@ -4,3 +4,6 @@ KiCAD is used for the electrical subteam's schematic and PCB Design. Unlike LTSp
 
 Install KiCAD:
 https://www.kicad.org/download/
+
+For KiCAD help:
+- [[KiCAD and PCB Design]]
