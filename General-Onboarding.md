@@ -21,7 +21,7 @@ To be a member of the team you need to meet the following criteria:
 - Be a student at Virginia Tech
 
 The following items are required:
-- [ ] Get your Ware Lab badge and place it in the bay.
+- [ ] ~~Get your Ware Lab badge and place it in the bay~~ Submit your Ware Lab badge information.
 - [ ] Create a GitHub account.
 - [ ] Fill out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
 - [ ] Join the team's GitHub organization.
@@ -49,14 +49,14 @@ You may find [this Ware Lab tour video](https://youtu.be/F9_hkWRYJ18) useful.
 > Note: When you email your information, 2 busy individuals must manually process your submission. Only then can you pick up your badge when Hokie Passport Services is open (typically 9–5 M–F). Do not count on them processing your info in 24 hours or less.
 
 ## GitHub
-Create a github account with your VT email using the following [link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+Create a GitHub account using the following [link](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
 ## Roster form
-Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17) to be included on the teams roster.
+Fill out [this form](https://forms.gle/S1ZbXHVztqh8gCT17).
 
 > If you are having trouble, please confirm that you are signed in with your VT email.
 
-Once you complete the below steps, upload screenshots to [this form](https://forms.gle/YRRbo5QHcVLSwhZb7).
+Wait 24 hours. You should receive some invitations to complete the remaining steps.
 
 ## GitHub organization
 We will send you an invitation to join the team's GitHub organization after you submit the roster form with your details. You then are responsible for joining.
@@ -79,7 +79,7 @@ Once you have completed all of the above items, fill out this [form](https://for
 # Conclusion
 If you do not fill out the roster and confirmation form you will not be able to continue the onboarding process after 9/10.
 
-- [ ] My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name.
+- [ ] ~~My Ware Lab badge is on Astrobotics' bay fence in alphabetical order by last name~~ I have submitted my Ware Lab badge information and understand that I am not allowed to do anything in the Ware Lab until I get my badge on Astrobotics' bay fence in alphabetical order by last name.
 - [ ] I have a GitHub account.
 - [ ] I have filled out the roster [form](https://forms.gle/S1ZbXHVztqh8gCT17).
 - [ ] I have joined the team's GitHub organization.
