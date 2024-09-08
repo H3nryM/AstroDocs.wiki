@@ -2,14 +2,31 @@
 
 ***
 ### Contents
-- [Rationales](#rationales)
-  - [Why share your rationales](#why-share-your-rationales)
-  - [Why write rationales](#why-write-rationales)
+- [Documentation](#documentation)
+  - [Rationales](#rationales)
+    - [Why share your rationales](#why-share-your-rationales)
+    - [Why write rationales](#why-write-rationales)
 
-# Rationales
-Why bother writing down decisions and justifications? That sounds like a lot of work, but I do it. Do you think that I like writing? I'm an engineer.
+# Documentation
+Why bother writing things down? That sounds like a lot of work, but I do it. Do you think that I like writing? I'm an engineer.
 
-## Why share your rationales
+I didn't write anything down for years. What changed? I came to believe that the annoying task of writing things down was worth it. Here are some big reasons why I try to write as much as I can:
+- To not forget something
+  - Many times I have solved some problem, only to find it returns a few weeks later. It pains me as I don't remember what the heck I did that fixed it before.
+- To save time
+  - On occasion, I have been the only person on the team who knows something. For example, how to turn on, connect to, and drive the robot. I could explain it to everyone who needs to know when they ask, but that would take forever. So I write once and they can read as much as they want without bothering me. It also saves them the time of waiting for me to get back to them, and for some, the embarrassment of asking for help.
+- To let others learn from my mistakes
+- To keep my message clear
+  - Have you ever played a game of [telephone](https://en.wikipedia.org/wiki/Telephone_game)? That's mirrored by the oral tradition that's so common among all organizations.
+- To have a lasting impact on the team
+  - If you want anything you do to have a *lasting* impact on the team, you'd better document it.
+  - I joined the team in Fall 2021. Due to the pandemic, we had *nothing* from previous teams besides the documents they had left behind in our Google Drive and junk in our bay. It took us 3 years to make it back to the competition with a functioning robot. Three years of making the same mistakes they did. Three years of trying to figure out how to use the components they left behind. Two years of failing to meet the basic competition requirements. If someone who graduated in 2011 or 2012 returned, I think they would have been very disappointed that their efforts had gone to waste. After all those years, we were still struggling with the same problems they'd solved. What a waste.
+
+
+## Rationales
+Why bother writing down decisions and justifications?
+
+### Why share your rationales
 I didn't share my rationales in the past. I did a lot of researching, studying, and thinking to solve administrative problems. At some point, I arrived at the best solution that I could and was ready to move forward.
 
 In the past, I would take all of my evidence, use my best judgment, and make a decision. Then, I would share this decision and expect others to agree and enthusiastically support my brilliant solution. What do you think happened?
@@ -18,7 +35,7 @@ Now, I share the evidence with others so we can make the decision together. If I
 
 Almost every single time, someone thinks of something that I didn't. So we converge on a different <sub><sup>better</sup></sub> idea.
 
-## Why write rationales
+### Why write rationales
 I write rationales because I believe this to be the most important thing that I can do to help the team be better this year, next year, in 5 years, in 10 years, and in 100 years.
 
 I have the memory of a goldfish. Perhaps you can relate? Ever solved a problem, only to have it occur a few weeks, months, or years later, but forget how you solved it? I have, and it's *really* annoying when it takes a while to solve it again. So, I try to write. Then, I can forget, but if it happens again, I can find the solution easily.
