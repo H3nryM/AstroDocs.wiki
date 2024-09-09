@@ -10,7 +10,11 @@
 To understand the content on this page, you should have gone through our [[Software Setup]]. It would help, but is not required, for you to have read and understood the explanations of the tools at the bottom of that page. 
 
 # What exactly am I doing
+     You are going to be writing a ROS2 Node that will convert a message(A ros object with some data inside) into 2 separate messages that will get sent to the testbot to drive it around.
 
+![Testbot Diagram drawio](https://github.com/user-attachments/assets/4bbdd795-72a8-41c8-8d5e-7eded1be0df4)
+
+you'll just need to write the code for the middle section and this guide will lead you through doing that.
 # FAQ
 Q: It says `Make sure the Docker daemon is running`. What do I do?
 A: Launch Docker Desktop. This starts the daemon (background process that lets Docker work).
