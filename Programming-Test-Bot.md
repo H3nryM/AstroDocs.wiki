@@ -4,7 +4,7 @@
 # Remember that everyone owns this documentation and if you find any errors or out of date information you should fix it.
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Goals](#What-exactly-am I-doing)
+- [Goals](#What-exactly-am-I-doing)
 
 # Prerequisites
 To understand the content on this page, you should have gone through our [[Software Setup]]. It would help, but is not required, for you to have read and understood the explanations of the tools at the bottom of that page. 
