@@ -17,6 +17,8 @@ To understand the content on this page, you should have gone through our [[Softw
 The project you'll need to complete to actually get the code running is [here](https://github.com/VTAstrobotics/TestBotTeaching.git)
 
 you'll just need to write the code for the middle section and this guide will lead you through doing that.
+
+you'll need to learn what a publisher/subscriber is, the best documentation for that is the [ROS2 documentation itself](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
 # FAQ
 Q: It says `Make sure the Docker daemon is running`. What do I do?
 A: Launch Docker Desktop. This starts the daemon (background process that lets Docker work).
