@@ -14,6 +14,8 @@ To understand the content on this page, you should have gone through our [[Softw
 
 ![Testbot Diagram drawio](https://github.com/user-attachments/assets/4bbdd795-72a8-41c8-8d5e-7eded1be0df4)
 
+The project you'll need to complete to actually get the code running is [here](https://github.com/VTAstrobotics/TestBotTeaching.git)
+
 you'll just need to write the code for the middle section and this guide will lead you through doing that.
 # FAQ
 Q: It says `Make sure the Docker daemon is running`. What do I do?
