@@ -14,8 +14,6 @@
     - [Linux USB setup](#linux-usb-setup)
   - [How to get a working VM](#how-to-get-a-working-vm)
 - [What is all this stuff?](#what-is-all-this-stuff)
-  - [Why Arduino IDE](#why-arduino-ide)
-  - [Why we can't just use Arduino IDE for everything](#why-we-cant-just-use-arduino-ide-for-everything)
   - [Why Linux](#why-linux)
   - [Why containers](#why-containers)
   - [Why git](#why-git)
@@ -39,11 +37,6 @@ For our high-level programming, rather than installing a virtual machine and eac
 - The current Astrobotics repository (our codebase)
 
 > Note: this is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
-
-# Low-level programming
-Download [Arduino IDE](https://www.arduino.cc/en/software). Install it. Open it.
-
-Yes, that's it.
 
 # High-level programming
 ## Download VSC and Docker
@@ -113,18 +106,6 @@ If you have a Linux host, you don't need to do anything. The `devcontainer.json`
 # What is all this stuff?
 The goal of this section is to provide an intuition for this setup and to explain the need for all the software in this document.
 
-## Why Arduino IDE
-The most basic action of a robot is to move a motor. To do that, you just need to power the motor (assume brushed DC). But we'd also like to tell it to stop at some point, so we need some kind of input. You could stick your laptop on the robot (the input is the keyboard and the output is a USB port). Obviously, there are several issues with that, so we use a [microcontroller](https://www.google.com/search?sca_esv=597300995&q=microcontroller&tbm=isch&source=lnms&prmd=isvnbmhtz&sa=X&ved=2ahUKEwjF64jz19ODAxXKIEQIHbHGBTgQ0pQJegQIDhAB&biw=1536&bih=726&dpr=1.25#imgrc=CYQrLHe_bsA61M) instead. A microcontroller is a small, lightweight computer designed to power motors and read sensor inputs.
-
-We write code on our computer and then "copy" that code to the microcontroller, which will execute it. If our microcontroller is an Arduino, all we need is Arduino IDE.
-
-So why can't we just use Arduino IDE and be done with it?
-
-## Why we can't just use Arduino IDE for everything
-
-Some problems arise when we need to do more than move a motor or get some basic sensor data. For example, Arduinos can't support real-time image processing.
-
-So we need a bigger onboard computer, such as a Jetson Nano. The Jetson can do the heavy lifting and send the Arduino simple instructions to move motors (and vice versa: the Arduino can send sensor data to the Jetson).
 
 As things get more complicated though, we need [abstraction](https://www.geeksforgeeks.org/why-are-abstractions-important-in-system-design/). That is the role of ROS: to help us live at a higher level of abstraction.
 
