@@ -29,8 +29,14 @@ Every file should follow the following structure:
 
 - AA: Assembly number
   - This should start with the number 10, 20, 30 ... ect.
+  - The part number should be 00 for assemblies.
   - When there is an assembly with one of those assemblies they should follow 11, 12, 13.
-  - So 11, 12, 13 would all be sub assemblies of 10.
+ 
+  > Example: 01-10-00_EXAMPLE is the first assembly of the Dig subsystem
+
+  > 01-11-00_EXAMPLE Would be the first sub-assembly in the 01-10-00
+  
+  > 01-11-01_EXAMPLE Would be the first part in the sub-assembly
 
 - PP: Part number
   - This should start with the number 01 and go sequentially up as you add more parts into the assemblie.
