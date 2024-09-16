@@ -15,6 +15,7 @@ This naming system is meant to simplify finding and communicating about CAD file
 Every file should follow the following structure:
 
 **`SS-AA-PP-II_Description`**
+***
 
 ### What does each part stand for?
 - SS: Subsystem
