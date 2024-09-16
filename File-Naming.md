@@ -46,6 +46,8 @@ Every file should follow the following structure:
   - Keep descriptions short two to four words/numbers so they will fit in tables and title blocks. 
   - For example, the first part of the first assembly in the drive chassi should be 03-10-01_EXAMPLE
 
+***
+
 Using this naming system results in a file that looks like this:
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/367311a1-92c3-4702-92a7-dc66c0683bc5)
