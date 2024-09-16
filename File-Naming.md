@@ -29,9 +29,9 @@ Every file should follow the following structure:
   `03 = Drive/Chassis`
 
 - AA: Assembly number
-  - This should start with the number 10, 20, 30 ... ect.
+  - This should start with the number 10, 20, 30, ..., ect.
   - The part number should be 00 for assemblies.
-  - When there is an assembly within one of those assemblies they should follow sequentially (11, 12, 13...)
+  - When there is an sub-assembly within one of the top level assemblies (10, 20, 30, ...) they should follow sequentially (11, 12, 13...)
 
   `Example: 01-10-00_EXAMPLE is the first assembly of the Dig subsystem`
 
