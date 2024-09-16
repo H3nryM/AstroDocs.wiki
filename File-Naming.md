@@ -4,11 +4,7 @@
 # Contents
   - [Purpose](#purpose)
   - [Structure](#structure)
-    - [SS](#ss)
-    - [AA](#aa)
-    - [PP](#pp)
-    - [II](#ii)
-    - [Description](#description)
+
 ***
 ## Purpose
 This naming system is meant to simplify finding and communicating about CAD files. Each file is given a unique number that communicates information about the file and makes it easy to find in the file explorer. The rules for making the file name are meant to be simple and flexible. 
@@ -16,7 +12,39 @@ This naming system is meant to simplify finding and communicating about CAD file
 ***
 
 ## Structure
-[SS](#ss)-[AA](#aa)-[PP](#pp)-[II](#ii)_[Description](#description)
+Every file should follow the following structure:
+
+**`SS-AA-PP-II_Description`**
+
+### What does each part stand for?
+- SS: Subsystem
+  > 00 = Overall System
+
+  > 01 = Dig
+
+  > 02 = Dump
+
+  > 03 = Drive/Chassis
+
+- AA: Assembly number
+  - This should start with the number 10, 20, 30 ... ect.
+  - When there is an assembly with one of those assemblies they should follow 11, 12, 13.
+  - So 11, 12, 13 would all be sub assemblies of 10.
+
+- PP: Part number
+  - This should start with the number 01 and go sequentially up as you add more parts into the assemblie.
+  - So, 03-10-01_EXAMPLE, 03-10-02_EXAMPLE, 03-10-01_EXAMPLE, ect.
+
+- II: Identification number
+  - This should only be used when there is something that can't be captured with the rest of the numbers
+  - Like a mirror version of a part or a different file type (DXF, STL, ect.)
+  - It can be left off otherwise
+
+- Description
+  - It should have a "_" before the description and should have no spaces.
+  - "_" should be used instead of spaces
+  - Keep descriptions short two to four words/numbers so they will fit in tables and title blocks. 
+  - For example, the first part of the first assembly in the drive chassi should be 03-10-01_EXAMPLE
 
 Using this naming system results in a file that looks like this:
 
@@ -30,9 +58,8 @@ Example:
 01-23-45 is the 45th part of the assembly 01-23-00 which is a subassembly of 01-20-00 which is an main assembly of 01-00-00 which is a subsystem of 00-00-00 the complete robot.
 
 ![image](https://github.com/VTAstrobotics/PHOENIX/assets/125409836/2f64d02e-b8e5-407d-98c3-3f315b71b9b0)
-***
-<details>
-<summary>Why it works</summary>
+
+## Why it works?
 The naming system works because the file explorer sorts files (when you sort by name) in this order
 
  1. Symbols (eg. ~, -, and _)
@@ -40,20 +67,6 @@ The naming system works because the file explorer sorts files (when you sort by 
  3. Letters (alphabetical)
 
 </details>
-
-  ### SS
-
-Subsystem Number: 
-  - 01: Main scoring 
-  - 02: Secondary scoring
-  - 03: Drive/Chassis
-
-Each subsystem will get its own folder, but **the subsystem number still needs to be included**.
-
-  ### AA
-Assembly Number: The top level assembly for a sub system gets 00. Main assemblies within the top level assembly get 10, 20, 30…. Subassemblies within the main assemblies get non-zero digits in the one's place (eg. 11, 27, 32).
-
-*I recommend making 10 the assembly that best defines the overall shape of the subsystem or that most other assemblies mount to like the frame assembly for the drive system.*
 
 Example:
 
@@ -63,7 +76,6 @@ Notice how the assembly tree structure (left) is mirrored in the file explorer. 
 ***
 <details>
 <summary>Stock Parts</summary>
-Purchased parts get a vendor number in place of a assembly number.
 
 98 [McMASTER-CARR](https://www.mcmaster.com/)
 
@@ -71,28 +83,6 @@ Purchased parts get a vendor number in place of a assembly number.
 
 96 [Flipsky](https://flipsky.net/collections/e-skateboard)
 
-</details>
-  ### PP
-Part Number: Each part in an assembly gets its own number. Can be chronological or however makes sense. 
-
-  ### II
-Index Number: Used for extraneous circumstances. Leave out if not needed.
-
-Examples:
-  - Parts of assemblies being treated as parts, 
-  - Different versions of the same part
-  - Parts saved in different formats(.stp, .DXF, .PDF, etc.)
-***
-  ### Description
-The description is there to tell people what a file is without opening it. A description does not need to be unique as long as this doesn't interfere with clarity.
-
-Rules:
-  - Descriptions cannot include "-" or spaces. Use "_" for spaces
-
-  - Always put an "_" between the part (or index) number and the description
-
-  - Keep descriptions short two to four words/numbers so they will fit in tables and title blocks. 
-***
 Recommendations:
   - The description should be a plane English description of the file that anyone with a reasonable technical background can understand (eg. BASE_PLATE or M4_SOCKET_HEAD)
   - All letters should be uppercase unless that would interfere with the meaning (eg mm, in, or letters in stock numbers) 
