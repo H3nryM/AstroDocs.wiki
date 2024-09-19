@@ -77,6 +77,7 @@
 ### [[Software]]
 - [[Software Setup]]
 - [[Software Onboarding]]
+- [[Programming Test Bot]]
 - [[How To Drive It]]
 - [[Writing a Basic Teleop]]
 - [[Router Troubleshooting]]
