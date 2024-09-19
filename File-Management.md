@@ -19,6 +19,7 @@ If you have a better way to manage the files (that is free), please reach out an
 
 1. To start, you will need to go to [here](https://www.microsoft.com/en-us/microsoft-365/onedrive/download) and click "Start OneDrive"
 2. Log in with your virginia tech email and password.
+> Note: If it gets stuck loading, restart your computer.
 > Note: Skip any of the prompts that ask you to sync your personal files with OneDrive.
 3. Now you will need to gain access to the sharepoint. Click the link [here](https://virginiatech.sharepoint.com/sites/AstroboticCAD/SitePages/LearningTeamHome.aspx) and press "Request Access"
 > Note: You will need to wait for a team member to grant you access to the site.
