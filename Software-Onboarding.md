@@ -2,4 +2,5 @@
 
 ***
 ## Contents
+- [[Software Setup]]
 - [[Programming Test Bot]]
