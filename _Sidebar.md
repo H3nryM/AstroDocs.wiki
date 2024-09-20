@@ -64,7 +64,7 @@
   - [[Welding]]
   - [[Tapped / Drilled Holes]]
 - [[Operation]]
-  - [[Bay]]    
+  - [[Ware Lab Bay]]    
     - [[3D Printing]]
   - [[Ware Lab Machine Shop]]
     - [[Horizontal Bandsaw]]
