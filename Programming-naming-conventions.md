@@ -5,7 +5,7 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [GIT](#GIT)
-  - [Custom Small](#custom-tag)
+
 
 # Prerequisites
 To understand the content on this page, you should know how to
