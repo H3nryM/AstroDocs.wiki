@@ -14,11 +14,14 @@ To understand the content on this page, you should know how to
 
 # GIT
 
-When naming git branches, you should follow a couple standards
+When naming git branches, you should follow a couple of standards
 when making a new branch you should ideally be trying to add one feature
 name your branch something like
 features/<thingy>
+
 if your branch is trying to capture something like a certain milestone in the robot program
 name it something like
-COMPCODE
-Demo_Code_For_Stem_DAY
+
+
+``` COMPCODE
+``` Demo_Code_For_Stem_DAY
