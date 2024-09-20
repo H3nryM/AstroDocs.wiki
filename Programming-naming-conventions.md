@@ -13,6 +13,7 @@ To understand the content on this page, you should know how to
 - Read
 
 #GIT
+
 When naming git branches, you should follow a couple standards
 when making a new branch you should ideally be trying to add one feature
 name your branch something like
