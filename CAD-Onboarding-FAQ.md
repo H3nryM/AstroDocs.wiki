@@ -8,9 +8,3 @@ Start questions here:
 
 1. It says I don't have access to the sharepoint?
 > Answer: Press "Request Access" and a team member will approve your request.
-
-2. "Enter question here"?
-> Answer: "Enter answer here"
-
-3. "Enter question here"?
-> Answer: "Enter answer here"
