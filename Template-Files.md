@@ -42,6 +42,8 @@ If you want to learn more about template files or how to set up your own you can
 Use the "Show folders for:" to select the type of template the linked folder is for and use "add..." to choose the relevant folder. 
 > When you open the menu it should default to "Document Templates" so you will only need to go into the drop down menu for "Custom Property Files"
 
+> **Note: You will need to delete the original “Custom Property File” before you are able to add a new one.**
+
 ![](https://cdn.discordapp.com/attachments/1079061016031268934/1279465003166203994/image.png?ex=66d48a24&is=66d338a4&hm=63d03060bfa0bab36f290e1e53b8d5bd9aa6ba59d4c74743ccc2cd44fa9c20f2&)
 
 The file path you will need to add to each location is: C:\Users\username\OneDrive - Virginia Tech\Documents - Astrobotics CAD Workspace\Additional Resources\Astrobotics SW Custom Settings\Astrobotics Templates
