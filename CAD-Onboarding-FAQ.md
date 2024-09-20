@@ -6,5 +6,5 @@ Add your questions here with the following format:
 ***
 Start questions here:
 
-1. It says I don't have access to the sharepoint?
+**1. It says I don't have access to the sharepoint?**
 > Answer: Press "Request Access" and a team member will approve your request.
