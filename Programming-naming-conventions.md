@@ -30,7 +30,9 @@ name it something like
 `demo_code_for_stem_day `
 
 When fixing a bug already committed you should create a `bug/` branch
+
 `bug/current_over_10M`
+
 `bug/only_goes_forward`
 
 # Notes: 
