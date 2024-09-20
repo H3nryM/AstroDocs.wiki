@@ -5,6 +5,7 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [GIT](#GIT)
+- [Additonal rules](#Notes:)
 
 
 # Prerequisites
@@ -28,7 +29,7 @@ name it something like
 
 `demo_code_for_stem_day `
 
-Notes: 
+# Notes: 
 use _ for spaces
 use all lowercase
 if you need to put a date use
