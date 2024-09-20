@@ -70,6 +70,7 @@
     - [[Horizontal Bandsaw]]
     - [[Vertical Mill]]
     - [[Lathe]]
+    - [[CNC]]
   - [[Ware Lab Weld Shop]]
   - [[Ware Lab Material Prep Bay]]
     - [[Bend Brake]]
