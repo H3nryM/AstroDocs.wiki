@@ -26,4 +26,10 @@ name it something like
 
 `COMPCODE`
 
-`Demo_Code_For_Stem_DAY `
+`demo_code_for_stem_day `
+
+Notes: 
+use _ for spaces
+use all lowercase
+if you need to put a date use
+mm-dd-yy
