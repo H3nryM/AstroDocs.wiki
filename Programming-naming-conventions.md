@@ -25,12 +25,19 @@ name your branch something like
 if your branch is trying to capture something like a certain milestone in the robot program
 name it something like
 
-`COMPCODE`
+`comp_code`
 
 `demo_code_for_stem_day `
 
+When fixing a bug already committed you should create a `bug/` branch
+`bug/current_over_10M`
+`bug/only_goes_forward`
+
 # Notes: 
 use _ for spaces
+
 use all lowercase
+
 if you need to put a date use
+
 mm-dd-yy
