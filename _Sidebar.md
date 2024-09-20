@@ -56,6 +56,13 @@
   - [[File Properties]]
 
 ### [[Manufacturing]]
+- [[Manufacturing / Design Standards]]
+  - [[Plasma / Waterjet]]
+  - [[CNC]]
+  - [[Lathe]]
+  - [[Press Break]]
+  - [[Welding]]
+  - [[Tapped / Drilled Holes]]
 - [[3D Printing]]
 - [[Ware Lab Machine Shop]]
   - [[Horizontal Bandsaw]]
