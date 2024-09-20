@@ -53,6 +53,7 @@
   - [[Weldments]]
   - [[Configurations]]
   - [[File Properties]]
+- [[Modeling Standards]]
 - [[File Management]]
 
 ### [[Manufacturing]]
