@@ -104,8 +104,7 @@ If you have a Linux host, you don't need to do anything. The `devcontainer.json`
 * Step 11 - Click the Finish button.
 * Step 12 - Click the Yes button to restart the computer.
 * Step 13 - Choose the “Use VMware Workstation 17 for Personal Use” option.
-* Step 14 - After finishing downloading the Workstation.
-* Step 15 - Select create a new Virtual machine. And proceed to download Ubuntu. 
+* Step 14 - After finishing downloading the Workstation. Select create a new Virtual machine. And proceed to download Ubuntu. 
 
 
 
