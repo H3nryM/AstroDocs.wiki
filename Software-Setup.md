@@ -91,7 +91,25 @@ If you have a Linux host, you don't need to do anything. The `devcontainer.json`
 ## How to get a working VM
 *Optional*
 - Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
-  - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer
+* Step 1 - Create a Broadcom account.
+* Step 2 - Go to the VMWare download link and click on download workstation. And sign in to your Broadcom account. 
+* Step 3 - Click on the software menu or search for VMware Cloud Foundation on the My dashboard menu on your Broadcom account.
+* Step 4 - Click on VMware Workstation Pro from the right side.
+* Step 5 - Click the “VMware Workstation Pro 17.0 for Personal Use (Windows)” option.
+* Step 6 - Click the latest version available, for example, 17.5.2.
+* Step 7 - Check the “I agree” option to make the installer downloadable.
+* Step 8 - Click the Download button.
+* Step 9 - Click the download file of the VMWare workstation and give it some time to download.
+* Step 10 - Click the Next button. And click the Install button.
+* Step 11 - Click the Finish button.
+* Step 12 - Click the Yes button to restart the computer.
+* Step 13 - Choose the “Use VMware Workstation 17 for Personal Use” option.
+* Step 14 - After finishing downloading the Workstation.
+* Step 15 - Select create a new Virtual machine. And proceed to download Ubuntu. 
+
+
+
+  - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
 - Download the latest LTS (Long Term Service) version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
   - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
 - Create a new VM using VMWare and select your operating system disk image (`.iso`)
