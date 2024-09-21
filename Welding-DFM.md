@@ -34,7 +34,7 @@ correct orientation obvious, and pokeyoke where possible.
 
 - Use Self-Locating Parts
   - Incorporate features such as tabs and slots into your design so that parts are self-locating during assembly. This reduces errors and speeds up production time.
-  - See more on slots and tabs here.
+  - See more on slots and tabs [here](https://github.com/VTAstrobotics/Documentation/wiki/Slots-and-Tabs).
 
 - Heat
   - Plan early to counteract the effects of heat distortion. Work with manufacturing early in the
