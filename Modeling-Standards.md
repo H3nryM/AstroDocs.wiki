@@ -15,6 +15,10 @@
 - [Supplier Models](#Supplier-Models)
 - [Drawings](#Drawings)
 
+## Prerequisites
+To understand the content on this page, you should know how to
+- Have a basic understanding of Solidworks and 3D modeling.
+
 ***
 
 ## Purpose
