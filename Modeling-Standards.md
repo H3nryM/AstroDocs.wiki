@@ -3,16 +3,16 @@
 ***
 # Modeling Standards
 ### Contents
-- [Purpose](#prerequisites)
-- [Definitions](#no-spaces-in-tag)
-- [General Requirements]
-- [Sketches]
-- [Parts]
-- [Assemblies]
-- [Configurations / Display States]
-- [Mates]
-- [Supplier Models]
-- [Drawings]
+- [Purpose](#Purpose)
+- [Definitions](#Definitions)
+- [General Requirements](#General-Requirements)
+- [Sketches](#Sketches)
+- [Parts](#Parts)
+- [Assemblies](#Assemblies)
+- [Configurations / Display States](#Configurations-Display-States)
+- [Mates](#Mates)
+- [Supplier Models](#Supplier-Models)
+- [Drawings](#Drawings)
 
 
 ## Purpose
