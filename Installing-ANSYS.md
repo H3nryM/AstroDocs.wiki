@@ -1,7 +1,7 @@
-<h2 align="center">Objective: To provide a documentation page template.</h>
+<h2 align="center">Objective: To provide a documentation for installing ANSYS.</h>
 
 ***
-# In progress
+# Installing ANSYS
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Installation](#Installation)
