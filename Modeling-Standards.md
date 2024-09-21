@@ -76,6 +76,10 @@ To understand the content on this page, you should know how to
 
 4.5 The Hole Wizard or Feature Patterns should be used to create multiple identical features (such as mounting holes). This implies design intent as well as reduces the feature tree and adds enhanced control of features. 
 
+4.6 Features, Planes, Origins, and Mates should be renamed as necessary to provide more clarity or convey design intent.
+
+4.7 Folders should be used in the FeatureManager to organize groups of components or features. 
+
 ***
 
 ## Assemblies
