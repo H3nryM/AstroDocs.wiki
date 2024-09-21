@@ -40,7 +40,7 @@
 
 ***
 
-## General Requirements
+## <a name="General-Requirements">General Requirements</a>
 2.1. SOLIDWORKS documents shall be opened from and saved into Sharepoint.
 
 2.2 New SOLIDWORKS documents shall be created using the appropriate template files synced from the master template file location.
@@ -80,7 +80,7 @@
 
 ***
 
-## Configurations / Display States
+## <a name="Configurations-Display-States">Configurations/ Display-States</a>
 6.1 Configurations shall not be used to hide or show components for specific views in a drawing. 
 
 6.2 Display states shall be used to hide and show specific components in assembly drawings.
