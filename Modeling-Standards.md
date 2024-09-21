@@ -6,6 +6,13 @@
 - [Purpose](#prerequisites)
 - [Definitions](#no-spaces-in-tag)
 - [General Requirements]
+- [Sketches]
+- [Parts]
+- [Assemblies]
+- [Configurations / Display States]
+- [Mates]
+- [Supplier Models]
+- [Drawings]
 
 
 ## Purpose
