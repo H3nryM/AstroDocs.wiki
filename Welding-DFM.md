@@ -6,7 +6,7 @@
 - [Prerequisites](#prerequisites)
 - [Introduction](#Introduction)
 - [Design Considerations](#Design-Considerations)
-- [#Types of Weld Joints](#Types-of-Weld-Joints)
+- [Types of Weld Joints](#Types-of-Weld-Joints)
   - [Tee Joint](#Tee-Joint)
   - [Lap Joint](#Lap-Joint)
   - [Corner Joint](#Corner-Joint)
