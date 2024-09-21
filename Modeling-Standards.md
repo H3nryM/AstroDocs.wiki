@@ -14,6 +14,7 @@
 - [Supplier Models](#Supplier-Models)
 - [Drawings](#Drawings)
 
+***
 
 ## Purpose
 - The purpose of this document is to provide the team with a standard for the creation and maintenance of CAD models in SolidWorks.
