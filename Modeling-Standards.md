@@ -112,6 +112,7 @@ To understand the content on this page, you should know how to
 ## Supplier Models
 8.1 Externally supplied models shall be evaluated for appropriate detail and accuracy. 
 
+8.2 SOLIDWORKS component mass shall be verified with supplier specifications or by weighing the physical component.
 ***
 
 ## Drawings
