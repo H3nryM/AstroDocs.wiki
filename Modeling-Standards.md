@@ -36,7 +36,7 @@
 
 3.3. Sketches shall concisely convey the design intent of the part using both Sketch Relations and Sketch Dimensions. 
 
-## Models
+## Parts
 4.1  The main part features should be centered on the part origin when possible. Midpoint relations, lines of symmetry, and the Mid Plane extrude direction should be used to center Base features. Base feature Revolve centerlines shall be coincident with the part origin. 
 
 4.2 Parts should be oriented to match the orientation of the component where it will most commonly be used (ex. The front plane of a part should be parallel with the front plane of the assembly where it will be used).
@@ -44,3 +44,35 @@
 4.3  Parts shall have a material specified that match the intended design material.
 
 4.4 Parts that will be cut out of flat stock or plate material including, but not limited to, sheet metal, plastic, rubber, and plywood, shall be modeled using SOLIDWORKS Sheet Metal features and have a DXF file of the SOLIDWORKS.
+
+4.5 The Hole Wizard or Feature Patterns should be used to create multiple identical features (such as mounting holes). This implies design intent as well as reduces the feature tree and adds enhanced control of features. 
+
+## Assemblies
+5.1 Assembly origin position shall be carefully chosen to best represent design intent and make positioning in higher-level assemblies more efficient.
+
+5.2 Assembly Models shall be in the Collapsed (un-exploded) state when saved in.
+
+5.3  Component Patterns should be used to reduce the number of mates and parts in the feature tree.
+
+## Configurations / Display States
+6.1 Configurations shall not be used to hide or show components for specific views in a drawing. 
+
+6.2 Display states shall be used to hide and show specific components in assembly drawings.
+
+6.3 Part numbered configurations within the same SOLIDWORKS document shall be significantly similar and should be limited to one parameter or part variation among configurations.
+
+6.4 Display States should be named for clarity
+
+6.5 Components and features that are suppressed in all configurations of an assembly shall be removed from the assembly. 
+
+## Mates
+7.1 Standard Mates shall be used to constrain models whenever possible. 
+
+7.2  Mechanical Mates should be avoided unless no other mating technique can adequately constrain components.
+
+7.3 Components should have their position fully defined by no more than 3 mates. 
+
+## Supplier Models
+8.1 Externally supplied models shall be evaluated for appropriate detail and accuracy. 
+
+## Drawings
