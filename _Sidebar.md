@@ -59,6 +59,7 @@
   - [[Material Selection]]
   - [[Plasma / Waterjet DFM]]
   - [[Welding DFM]]
+    - [[Slots and Tabs]]
   - [[Press Break DFM]]
   - [[Machining DFM]]
   - [[Assemblies]]
