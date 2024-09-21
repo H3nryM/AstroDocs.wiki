@@ -57,6 +57,7 @@
 - [[Modeling Standards]]
 - [[Design for Manufacturing (DFM)]]
   - [[Material Selection]]
+  - [[Plasma / Waterjet DFM]]
   - [[Welding DFM]]
   - [[Press Break DFM]]
   - [[Machining DFM]]
