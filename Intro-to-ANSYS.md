@@ -1,11 +1,16 @@
 <h2 align="center">Objective: To provide a documentation page template.</h>
 
 ***
-# In progress
+# Intro to ANSYS
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Content](#no-spaces-in-tag)
 
-# Prerequisites
+## Prerequisites
 To understand the content on this page, you should know how to
-- Read
+- Install ANSYS
+- Have an understanding of Solidworks
+
+## Where to Start
+The best resource is this free course by Cornell hosted on edX
+- [https://www.edx.org/course/a-hands-on-introduction-to-engineering-simulations](https://www.edx.org/course/a-hands-on-introduction-to-engineering-simulations)
