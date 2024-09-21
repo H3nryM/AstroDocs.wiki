@@ -122,8 +122,7 @@
   - [[Brecoflex Catalog]]
 - [[Controls Research]]
   - [[Sensor Research]]
-  - [[Battery Research]]
-    - [[Single Cell Research]]
+  - [[Single Cell Research]]
 
 ### [[Systems Engineering]]
 - [[SE Overview]]
