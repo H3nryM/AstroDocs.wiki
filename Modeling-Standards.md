@@ -1,3 +1,12 @@
+<h2 align="center">Objective: To provide a the teams standards for Solidworks.</h>
+
+***
+# Modeling Standards
+### Contents
+- [Purpose](#prerequisites)
+- [Definitions](#no-spaces-in-tag)
+- [General Requirements]
+
 
 ## Purpose
 - The purpose of this document is to provide the team with a standard for the creation and maintenance of CAD models in SolidWorks.
@@ -16,7 +25,7 @@
 
 &emsp; 1.1.4. Shall – Indicates a requirement.
 
-&emsp; 1.1.5. CAD– Computer Aided Drafting
+&emsp; 1.1.5. CAD– Computer Aided Design
 
 &emsp; 1.1.6. Design Intent – A CAD modeling philosophy that incorporates the designer’s expectations of how the model will be used and how it will change when modified.
 
