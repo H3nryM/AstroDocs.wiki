@@ -91,7 +91,7 @@ If you have a Linux host, you don't need to do anything. The `devcontainer.json`
 ## How to get a working VM
 *Optional*
 - Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
-* Step 1 - Create a Broadcom account. https://www.broadcom.com/support/symantec/getting-started
+* Step 1 - Create a Broadcom account. https://support.broadcom.com/
 * Step 2 - Go to the VMWare download link above and click on download workstation. And sign in to your Broadcom account. 
 * Step 3 - Click on the software menu or search for VMware Cloud Foundation on the My dashboard menu on your Broadcom account.
 * Step 4 - Click on VMware Workstation Pro from the right side.
