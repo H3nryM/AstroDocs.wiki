@@ -22,6 +22,8 @@
 
 &emsp; 1.1.7. FeatureManager – The FeatureManager design tree on the left side of the SOLIDWORKS window provides an outline view of the active part, assembly or drawing. 
 
+***
+
 ## General Requirements
 2.1. SOLIDWORKS documents shall be opened from and saved into Sharepoint.
 
@@ -29,12 +31,16 @@
 
 2.3  New SOLIDWORKS document file names shall be in the team part number format ##-##-##_DESCRIPTION
 
+***
+
 ## Sketches
 3.1. User-created or modified sketches in SOLIDWORKS shall be fully defined.
 
 3.2. Fillets, chamfers, and sketch patterns shall not be used in sketches. Part and assembly features allow for greater feature control, increased modeling efficiency, and improved file stability.
 
 3.3. Sketches shall concisely convey the design intent of the part using both Sketch Relations and Sketch Dimensions. 
+
+***
 
 ## Parts
 4.1  The main part features should be centered on the part origin when possible. Midpoint relations, lines of symmetry, and the Mid Plane extrude direction should be used to center Base features. Base feature Revolve centerlines shall be coincident with the part origin. 
@@ -47,12 +53,16 @@
 
 4.5 The Hole Wizard or Feature Patterns should be used to create multiple identical features (such as mounting holes). This implies design intent as well as reduces the feature tree and adds enhanced control of features. 
 
+***
+
 ## Assemblies
 5.1 Assembly origin position shall be carefully chosen to best represent design intent and make positioning in higher-level assemblies more efficient.
 
 5.2 Assembly Models shall be in the Collapsed (un-exploded) state when saved in.
 
 5.3  Component Patterns should be used to reduce the number of mates and parts in the feature tree.
+
+***
 
 ## Configurations / Display States
 6.1 Configurations shall not be used to hide or show components for specific views in a drawing. 
@@ -65,6 +75,8 @@
 
 6.5 Components and features that are suppressed in all configurations of an assembly shall be removed from the assembly. 
 
+***
+
 ## Mates
 7.1 Standard Mates shall be used to constrain models whenever possible. 
 
@@ -72,7 +84,12 @@
 
 7.3 Components should have their position fully defined by no more than 3 mates. 
 
+***
+
 ## Supplier Models
 8.1 Externally supplied models shall be evaluated for appropriate detail and accuracy. 
 
+***
+
 ## Drawings
+9.1 Drawing title blocks and tables shall be linked to the model properties. 
