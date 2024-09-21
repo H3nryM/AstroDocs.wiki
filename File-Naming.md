@@ -22,18 +22,18 @@ Every file should follow the following structure:
 
   `00 = Overall System`
 
-  `01 = Dig`
+  `01 = Drive/Chassis`
 
-  `02 = Dump`
+  `02 = Dig`
 
-  `03 = Drive/Chassis`
+  `03 = Dump`
 
 - AA: Assembly number
   - This should start with the number 10, 20, 30, ..., ect.
   - The part number should be 00 for assemblies.
   - When there is an sub-assembly within one of the top level assemblies (10, 20, 30, ...) they should follow sequentially (11, 12, 13...)
 
-  `Example: 01-10-00_EXAMPLE is the first assembly of the Dig subsystem`
+  `Example: 01-10-00_EXAMPLE is the first assembly of the Drive/Chassis subsystem`
 
   `01-11-00_EXAMPLE Would be the first sub-assembly in the 01-10-00`
   
@@ -43,7 +43,7 @@ Every file should follow the following structure:
   - This should start with the number 01 and go sequentially up as you add more parts into the assemblie.
   - The parts in the first assembly of the Drive/Chassis would look like this: 
 
-  `03-10-01_EXAMPLE, 03-10-02_EXAMPLE, 03-10-01_EXAMPLE, ect.`
+  `01-10-01_EXAMPLE, 01-10-02_EXAMPLE, 01-10-01_EXAMPLE, ect.`
 
 - II: Identification number
   - This should only be used when there is something that can't be captured with the rest of the numbers
