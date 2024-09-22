@@ -62,7 +62,7 @@
   - [[Welding DFM]]
     - [[Slots and Tabs]]
   - [[Press Break DFM]]
-  - [[Machining DFM]]
+  - [[Subtractive Machining DFM]]
   - [[Assemblies]]
 - [[FEA]]
   - [[Installing ANSYS]]
