@@ -29,11 +29,11 @@ If you want to learn more about template files or how to set up your own you can
 
 1. Open solidworks and navigate to the gear icon on the start page.
 
-<img src="https://cdn.discordapp.com/attachments/1079061016031268934/1279459058797252679/image.png?ex=66d4849a&is=66d3331a&hm=7c0d1572f8d9fef176ab13766a7ff253ef8f20bc32d15e24ef4310ce3e9fbcc9&" width=75% height=75%>
+<img src="https://i.imgur.com/EVBhyVM.png" width=75% height=75%>
 
 2. Click the gear (not the drop down) and it will open the following menu. Navigate to file locations.
 
-<img src="https://cdn.discordapp.com/attachments/1079061016031268934/1279460528900804689/image.png?ex=66d485f9&is=66d33479&hm=cef94c3935ee074e8bbc87db240ea4c95e442f62fa948e37bc9fbe7acd45c215&" width=75% height=75%>
+<img src="https://i.imgur.com/TJ1jinW.png" width=75% height=75%>
 
 3. In the "File Locations" tab you will need to add two file locations for the following:
 - Document Templates
@@ -44,7 +44,7 @@ Use the "Show folders for:" to select the type of template the linked folder is 
 
 > **Note: You will need to delete the original “Custom Property File” before you are able to add a new one.**
 
-<img src="https://cdn.discordapp.com/attachments/1079061016031268934/1279465003166203994/image.png?ex=66d48a24&is=66d338a4&hm=63d03060bfa0bab36f290e1e53b8d5bd9aa6ba59d4c74743ccc2cd44fa9c20f2&" width=75% height=75%>
+<img src="https://i.imgur.com/nIWXIrB.png" width=75% height=75%>
 
 The file path you will need to add to each location is: C:\Users\username\OneDrive - Virginia Tech\Documents - Astrobotics CAD Workspace\Additional Resources\Astrobotics SW Custom Settings\Astrobotics Templates
 
