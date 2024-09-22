@@ -8,55 +8,80 @@
 
 # Prerequisites
 To understand the content on this page, you should know how to
-- Read
+- Taken Engineering Statistics
 
-# Tolerance Stack Up
-
-## Overview
-Tolerance stack up refers to the cumulative effect of individual part tolerances in an assembly. It ensures that the final assembly meets design specifications and functions correctly. Proper tolerance stack up analysis helps in predicting and controlling the variations in the final product.
-
+***
 ## What is Tolerance Stack Up?
 Tolerance stack up is the process of adding individual tolerances of components to understand their cumulative effect on the final assembly. This analysis is crucial to ensure that all parts fit together properly and function as intended.
 
 ## Example
-!Tolerance Stack Up Example
-*Figure 1: Example of Tolerance Stack Up in an Assembly*
+<img src="https://isopara.com/admin_uploads/webcourses/applied-course-in-tolerance-stack-up-beginner.webp" width=50% height=50%>
 
 In this example, each component's tolerance is considered to ensure the final assembly meets the required specifications.
 
-## Methods for Analysis
+# Methods for Analysis
 
-### Statistical Tolerance Analysis / RSS – Root Sum-Squared
-Statistical Tolerance Analysis, also known as Root Sum-Squared (RSS), is a method that assumes the variations are normally distributed. It provides a more realistic estimate of the cumulative tolerance by considering the statistical distribution of individual tolerances.
+## Statistical Tolerance Analysis / RSS – Root Sum-Squared
+The statistical tolerance stack analysis method takes a slightly more realistic and methodical approach to tolerance stacking. It uses statistical analysis to estimate the probability distribution of deviations in each tolerance dimension.
 
-#### Example
-1. **Calculate the nominal value**: Sum the nominal dimensions of all components.
-2. **Calculate the tolerance**: Use the formula \( T_{total} = \sqrt{T_1^2 + T_2^2 + ... + T_n^2} \) where \( T \) represents the tolerance of each component.
+For this, the basic hypothesis is that each dimension will be different. Some will be less off, some more, exactly like it is in a real factory. Consequently, it is widely applicable in mass production environments where a small number of errors are acceptable.
 
-### Worst Case Tolerance Analysis
-Worst Case Tolerance Analysis assumes that all components are at their maximum or minimum tolerance limits. This method ensures that the assembly will always meet the design requirements, but it can be overly conservative.
+After calculating these individual probability distributions, it adds them up to compute the probability of the overall part tolerance, which gives a reasonable estimate of how many parts are expected to fail the quality tests.
 
-#### Example
-1. **Create the dimension chain**: Identify the dimensions contributing to the stack up.
-2. **Calculate the total nominal thickness**: Sum the nominal dimensions.
-3. **Calculate the total tolerance**: Sum the individual tolerances.
+It utilizes various statistical techniques, but the Root Sum Squared (RSS) method is by far the most popular, which assumes a normal distribution for the dimensional deviations.
 
-## Tolerance Stacking Best Practices
+<img src="https://waykenrm.com/wp-content/uploads/2023/07/dimensional-deviation-diagram-optimized.jpg" width=50% height=50%>
 
-### Drawings
+The formula to calculate the assembly tolerance, Tasm, is:
+
+<img src="https://waykenrm.com/wp-content/uploads/2023/07/assembly-tolerance-formula-optimized.jpg" width=50% height=50%>
+
+### Example
+1. To understand statistical tolerance stacking, let us use the same example. The nominal X dimension will remain the same at 23. The tolerance is calculated using the RSS formula.
+
+<img src="https://waykenrm.com/wp-content/uploads/2023/07/rss-formula-optimized.jpg" width=50% height=50%>
+
+2. Therefore, using RSS, X is 23 ± 5.29.
+
+## Worst Case Tolerance Analysis
+The worst case tolerance stack analysis is the simpler of the two. It assumes that all features are at their maximum deviation levels, which is the ‘worst-case scenario’ for a manufacturer.
+
+While this is an unlikely event in a real production environment, the worse case technique is adopted when the stakes are high. Especially for high-accuracy parts in industries like aviation and medicine.
+
+<img src="https://waykenrm.com/wp-content/uploads/2023/07/part-dimension-distribution-optimized.jpg" width=50% height=50%>
+
+For a part with n features and bilateral tolerances, the formula to find the total variation is:
+
+<img src="https://waykenrm.com/wp-content/uploads/2023/07/total-variation-formula-optimized.jpg" width=50% height=50%>
+
+The worse case method guarantees that all parts will be within tolerance and achieve the desired engineering fit. However, this confidence comes at the cost of tighter tolerances. Due to this, it is more suitable for low-volume production as the likelihood of manufacturing parts within tolerance gets lower as the number of parts grows.
+
+### Example
+1. Tolerance stacking can be involved and difficult to comprehend. Thus, we present a simple tolerance stack up example to drive the point home. The figure below shows a tolerance stack with multiple features, each having its dimension and tolerance. The goal is to calculate X, the total assembly tolerance based on the worse case principle.
+
+<img src="https://waykenrm.com/wp-content/uploads/2023/07/example-of-worst-case-tolerance-optimized.jpg" width=50% height=50%>
+
+2. In the worse case tolerance stacking, the nominal dimension and tolerance are the sum of feature dimensions. Hence, X is calculated as:
+
+
+
+3. Therefore, X = 23 ± 10
+
+# Tolerance Stacking Best Practices
+
+## Drawings
 - Ensure clear and detailed drawings with all necessary dimensions and tolerances.
 - Use Geometric Dimensioning and Tolerancing (GD&T) to communicate design intent effectively.
 
-### Understanding Machining Challenges
+## Understanding Machining Challenges
 - Be aware of the limitations and capabilities of manufacturing processes.
 - Consider the impact of machining variations on the final assembly.
 
-### Tools for Tolerance Stacking
+## Tools for Tolerance Stacking
 - Use software tools like CETOL 6 Sigma, VSA (Variation Simulation Analysis), and GEGCalculators for accurate tolerance stack up analysis.
 - Leverage statistical methods and simulations to predict and control variations.
 
-## References
-- WayKen: What is Tolerance Stacking?
-- Sigmetrix: What is Tolerance Stack-Up?
-- SyBridge Technologies: Tolerance Stacking 101
+# References
+- [WayKen: What is Tolerance Stacking?](https://waykenrm.com/blogs/what-is-tolerance-stacking/)
+
 
