@@ -8,6 +8,7 @@
 
 # Prerequisites
 To understand the content on this page, you should have gone through our [[Software Setup]]. It would help, but is not required, for you to have read and understood the explanations of the tools at the bottom of that page. 
+Read [ROS2 Publisher subscriber tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
 
 # What exactly am I doing
      You are going to be writing a ROS2 Node that will convert a message(A ros object with some data inside) into 2 separate messages that will get sent to the testbot to drive it around.
@@ -16,6 +17,7 @@ To understand the content on this page, you should have gone through our [[Softw
 
 The project you'll need to complete to actually get the code running is [here](https://github.com/VTAstrobotics/TestBotTeaching.git)
 it has comments inside to tell you where things go.
+you'll need to look in the 
 you'll just need to write the code for the middle section and this guide will lead you through doing that.
 
 you'll need to learn what a publisher/subscriber is, the best documentation for that is the [ROS2 documentation itself](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
