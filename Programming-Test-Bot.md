@@ -17,7 +17,7 @@ Read [ROS2 Publisher subscriber tutorial](https://docs.ros.org/en/humble/Tutoria
 
 The project you'll need to complete to actually get the code running is [here](https://github.com/VTAstrobotics/TestBotTeaching.git)
 it has comments inside to tell you where things go.
-you'll need to look in the 
+you'll need to look in [this file in your cloned repo](https://github.com/VTAstrobotics/TestBotTeaching/blob/main/drivetrain/src/drivesub.cpp)
 you'll just need to write the code for the middle section and this guide will lead you through doing that.
 
 you'll need to learn what a publisher/subscriber is, the best documentation for that is the [ROS2 documentation itself](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
