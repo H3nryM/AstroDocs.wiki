@@ -1,27 +1,33 @@
-<h2 align="center">Objective: To provide a documentation page template.</h>
+<h2 align="center">Objective: To provide a information on Tolerance Stackup Analysis.</h>
 
 ***
-# In progress
+# Tolerance Stackup
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Content](#no-spaces-in-tag)
+- [What is Tolerance Stack Up](#What-is-Tolerance-Stack-Up)
+- [Methods for Analysis](#Methods-for-Analysis)
+  - [Statistical Tolerance Analysis](#Statistical-Tolerance-Analysis)
+  - [Worst Case Tolerance Analysis](#Worst-Case-Tolerance-Analysis)
+- [Tolerance Stacking Best Practices](#Tolerance-Stacking-Best-Practices)
+- [References](#References)
+
 
 # Prerequisites
 To understand the content on this page, you should know how to
 - Taken Engineering Statistics
 
 ***
-## What is Tolerance Stack Up?
+## What is Tolerance Stack Up
 Tolerance stack up is the process of adding individual tolerances of components to understand their cumulative effect on the final assembly. This analysis is crucial to ensure that all parts fit together properly and function as intended.
 
-## Example
+### Example
 <img src="https://isopara.com/admin_uploads/webcourses/applied-course-in-tolerance-stack-up-beginner.webp" width=50% height=50%>
 
 In this example, each component's tolerance is considered to ensure the final assembly meets the required specifications.
 
 # Methods for Analysis
 
-## Statistical Tolerance Analysis / RSS – Root Sum-Squared
+## Statistical Tolerance Analysis
 The statistical tolerance stack analysis method takes a slightly more realistic and methodical approach to tolerance stacking. It uses statistical analysis to estimate the probability distribution of deviations in each tolerance dimension.
 
 For this, the basic hypothesis is that each dimension will be different. Some will be less off, some more, exactly like it is in a real factory. Consequently, it is widely applicable in mass production environments where a small number of errors are acceptable.
@@ -81,7 +87,7 @@ The worse case method guarantees that all parts will be within tolerance and ach
 - Use software tools like CETOL 6 Sigma, VSA (Variation Simulation Analysis), and GEGCalculators for accurate tolerance stack up analysis.
 - Leverage statistical methods and simulations to predict and control variations.
 
-# References
+## References
 - [WayKen: What is Tolerance Stacking?](https://waykenrm.com/blogs/what-is-tolerance-stacking/)
 
 
