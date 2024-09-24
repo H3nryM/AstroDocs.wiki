@@ -113,6 +113,9 @@ If you have a Linux host, you don't need to do anything. The `devcontainer.json`
   - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
 - Create a new VM using VMWare and select your operating system disk image (`.iso`)
 - Click next until you hit install
+- If VMware is having trouble loading Ubuntu try changing the settings by right clicking on myComputer - hardware option. 
+-Settings can be changed by unchecking the 1. Accelerate 3D graphics box in Display option in settings. 2. NAT Adapter should be bridged and check the replicate box. 
+-In case of Wi-Fi troubles. You can change the NAT adapter settings after Ubuntu is completely installed in your VM.
   - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
 - Once it's done, you should have a fully functioning virtual machine!
 
