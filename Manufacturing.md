@@ -7,6 +7,7 @@
   - [[Horizontal Bandsaw]]
   - [[Vertical Mill]]
   - [[Lathe]]
+  - [[Hurco CNC Mill]]
 - [[Ware Lab Weld Shop]]
 - [[Ware Lab Material Prep Bay]]
   - [[Bend Brake]]
