@@ -5,3 +5,4 @@
 - [[Horizontal Bandsaw]]
 - [[Vertical Mill]]
 - [[Lathe]]
+- [[Hurco CNC Mill]]
