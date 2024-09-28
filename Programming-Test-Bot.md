@@ -23,7 +23,7 @@ you'll just need to write the code for the middle section and this guide will le
 after you write your code you can build it with colcon build.
 after that you need to let ROS find your package so you can run
 
-``` source install/setup.sh ```
+``` source install/setup.sh ``` Make sure you do this at the top level install
 
 you'll need to learn what a publisher/subscriber is, the best documentation for that is the [ROS2 documentation itself](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
 # FAQ
