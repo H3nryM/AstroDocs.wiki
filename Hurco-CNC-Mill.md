@@ -10,7 +10,18 @@
 Setting up the machine
 - Sign in on the paper on the HURCO
 - Turn the button on the back of the HURCO to ON.
-
+- Calibrate Machine 
+  - 
+  - 
+- Warming up the machine
+  -
+  -
 
 # Tool Setup
-Oh yeah, this is content time.
+Setting up the tools
+- Check Tools in automatic tool changer
+  - Click "Auto" under "Tool Changer"
+  - Forgor, will add later 
+- Setup Tools and Probe
+  - Also forgor, will add later
+
