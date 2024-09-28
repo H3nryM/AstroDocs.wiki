@@ -20,6 +20,11 @@ it has comments inside to tell you where things go.
 you'll need to look in [this file in your cloned repo](https://github.com/VTAstrobotics/TestBotTeaching/blob/main/drivetrain/src/drivesub.cpp)
 you'll just need to write the code for the middle section and this guide will lead you through doing that.
 
+after you write your code you can build it with colcon build.
+after that you need to let ROS find your package so you can run
+
+``` source install/setup.sh ```
+
 you'll need to learn what a publisher/subscriber is, the best documentation for that is the [ROS2 documentation itself](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
 # FAQ
 Q: It says `Make sure the Docker daemon is running`. What do I do?
