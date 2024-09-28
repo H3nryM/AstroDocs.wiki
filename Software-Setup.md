@@ -107,7 +107,16 @@ If you have a Linux host, you don't need to do anything. The `devcontainer.json`
 * Step 13 - Choose the “Use VMware Workstation 17 for Personal Use” option.
 * Step 14 - After finishing downloading the Workstation. Select create a new Virtual machine. And proceed to download Ubuntu. 
 
-
+You then may choose to complete these steps in your VM. If you do, please follow the post-install Docker steps. That is, after you install Docker Engine (Docker Desktop has DE), run
+```bash
+docker usermod -aG docker $USER
+```
+```bash
+sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
+```
+```bash
+sudo chmod g+rwx "/home/$USER/.docker" -R
+```
 
   - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
 - Download the latest LTS (Long Term Service) version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
