@@ -9,13 +9,13 @@
 # Machine Setup
 Setting up the machine
 - Sign in on the paper on the HURCO
-- Turn the button on the back of the HURCO to ON.
+- Turn the knob on the back of the HURCO to ON.
 - Calibrate Machine 
-  - 
-  - 
+  - Press the physical manual button under the "Machine Mode" section. This should bring up a screen with several options.
+  - Select the `Calibrate Machine` button on the screen.
+
 - Warming up the machine
-  -
-  -
+  - After calibration, the machine needs about 20 minutes to warm up. On the same screen as calibrate, select `Warm Up Machine`
 
 # Tool Setup
 Setting up the tools
