@@ -6,9 +6,11 @@
 - [Prerequisites](#prerequisites)
 - [Content](#no-spaces-in-tag)
 
-# Prerequisites
-To understand the content on this page, you should know how to
-- Read
+# Machine Setup
+Setting up the machine
+- Sign in on the paper on the HURCO
+- Turn the button on the back of the HURCO to ON.
 
-# No spaces in tag
+
+# Tool Setup
 Oh yeah, this is content time.
