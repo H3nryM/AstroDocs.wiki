@@ -29,3 +29,6 @@ you'll need to learn what a publisher/subscriber is, the best documentation for 
 # FAQ
 Q: It says `Make sure the Docker daemon is running`. What do I do?
 A: Launch Docker Desktop. This starts the daemon (background process that lets Docker work).
+
+Q: How do I actually get data from the messahe
+A: you need to take in the joystick message in the callback and you can look up exactly how the data inside the message is broken down in the ROS2 documentation for the joy message type
