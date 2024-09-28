@@ -33,7 +33,7 @@ For our low-level programming, all you need is an IDE to put code on a microcont
 
 For our high-level programming, rather than installing a virtual machine and each dependency manually, you only need
 - an IDE (place for you to write code)
-- Docker Desktop (a tool that lets you run that code as if you had a different computer)
+- Docker Desktop (a tool that lets you run that code as if you had a different computer) (Install this on your actually PC not the VM)
 - The current Astrobotics repository (our codebase)
 
 > Note: this is the most basic software documentation. The intent is for anyone to be able to read it, use it, and learn from it. If that is not the case, we've failed. Please reach out to someone for help setting up, and then come back here to improve this page for the next person.
@@ -41,6 +41,7 @@ For our high-level programming, rather than installing a virtual machine and eac
 # High-level programming
 ## Download VSC and Docker
 Download [Visual Studio Code](https://code.visualstudio.com/download/) and download Docker Desktop for [Mac](https://docs.docker.com/desktop/install/mac-install/), [Windows](https://docs.docker.com/desktop/install/windows-install/), or [Linux](https://docs.docker.com/desktop/install/linux-install/)
+(Install these on your actually PC not the VM)
 
 ## VSC setup
 - Install remote development extension pack
