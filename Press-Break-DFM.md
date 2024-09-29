@@ -5,7 +5,7 @@
 ### Contents
 - [Prerequisites](#prerequisites)
 - [Content](#no-spaces-in-tag)
-- [Introduction] (#introduction)
+
 
 # Prerequisites
 To understand the content on this page, you should know how to
