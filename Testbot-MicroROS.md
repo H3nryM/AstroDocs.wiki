@@ -26,8 +26,11 @@ after that we're ready ready to actually write code.
 # Code
 
 one helpful resource is this (vulcanNexus)[https://docs.vulcanexus.org/en/iron/rst/microros_documentation/getting_started/getting_started.html] page. note they've added some check macros called 
-`#define RCCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){ printf("Failed status on line %d: %d. Aborting.\n", __LINE__, (int) temp_rc); return 1; }}
-#define RCSOFTCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){ printf("Failed status on line %d: %d. Continuing.\n", __LINE__, (int) temp_rc); }}`
+
+`#define RCCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){ printf("Failed status on line %d: %d. Aborting.\n", __LINE__, (int) temp_rc); return 1; }}`
+
+`#define RCSOFTCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){ printf("Failed status on line %d: %d. Continuing.\n", __LINE__, (int) temp_rc); }}`
+
 I reccomend removing all references to them as you progress.
 you will need to make a left and right subscriber to get the data being published from your other node.
 
