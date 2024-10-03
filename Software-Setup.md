@@ -119,7 +119,7 @@ sudo chmod g+rwx "/home/$USER/.docker" -R
 ```
 
   - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
-- Download the latest LTS (Long Term Service) version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
+- Download the 22.04version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
   - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
 - Create a new VM using VMWare and select your operating system disk image (`.iso`)
 - Click next until you hit install
