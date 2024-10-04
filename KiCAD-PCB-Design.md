@@ -13,6 +13,8 @@
 [[KiCad Schematic Design]]
 # KiCad PCB Basics
 While it is possible to manually manage the creation of a PCB entirely manually, doing everything yourself, it is also possible to integrate everything together with the schematic in order to save time, reduce error and make it easier to edit. This section is dedicated to that latter process, involving the modification of some schematics slightly to enable them to forward edit the PCBs. 
+A demonstration can be found below:
+https://drive.google.com/drive/u/2/folders/12cfIS6J14FzGBSDxnJZdtPBbDrg4W0i6
 
 ## Importing-Footprints
 1. When you downloaded and extracted the schematic symbol, you should also have downloaded the footprint for that specific part as well. When extracted it should remain in a very similar location to the symbol's.
