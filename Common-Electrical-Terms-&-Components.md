@@ -1,4 +1,12 @@
-<h2 align="center">Objective: To list common electrical components and their uses (largely for new people).</h>
+<h2 align="center">Objective: To list common electrical components and their uses (largely for new people, but also for other subteams).</h>
+
+
+Basic Terms:
+Resistance - How much a material resists the flow of current through it
+Capacitance - How much a material resists chance of voltage across it
+Inductance - How much a material resists chance of current through it
+
+Filter - A capacitor/or inductor in series or parallel with a resistor to allow signals of only certain frequencies to pass.
 
 
 ***
