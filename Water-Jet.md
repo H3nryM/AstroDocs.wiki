@@ -132,6 +132,10 @@ Put on the required PPE:
 - Gloves
 - Respirator (if cutting composites)
 
+Note: 
+-Make sure pressure is set to 50 psi MAX
+-Make sure pressure is set to 15 psi MIN
+
 While it's cutting, monitor the machine. If anything goes wrong, **spacebar is your stop button.** You can also press either of the two big red emergency stop buttons (one on the machine, one on the computer).
 
 Click the play button to begin cutting. Recall that spacebar is your stop button.
