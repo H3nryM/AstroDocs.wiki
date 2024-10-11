@@ -7,3 +7,4 @@
 - [[2022 SE Seminar]]
 - [[2024 Perfect SEP Seminar]]
 - [[2024 System design Seminar]]
+- [[SE Rationales]]
