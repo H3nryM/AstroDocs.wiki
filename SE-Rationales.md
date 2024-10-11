@@ -6,6 +6,8 @@
 - [Prerequisites](#prerequisites)
 - [Motor selection](#motor-selection)
   - [Motor recommendations](#motor-recommendations)
+  - [REV motors and controllers](#rev-motors-and-controllers)
+  - [CTRE motors and controllers](#ctre-motors-and-controllers)
   - [Electric skateboard motors and controllers](#electric-skateboard-motors-and-controllers)
     - [Flipsky motors: a mechanical problem](#flipsky-motors-a-mechanical-problem)
     - [ODrive Motor Controllers: a software nightmare](#odrive-motor-controllers-a-software-nightmare)
@@ -24,6 +26,14 @@ Based on our experience, here are the recommendations we have for the future:
 - Select motors with more power than the team expects to need because power can always be reduced. Yes, it costs more money and mass, so within reason.
 - Design with adjustable planetary gearboxes to easily account for unexpected changes in torque and speed without affecting the rest of the system.
 - Determine the exact motors before PDR, likely using trade studies. Review this decision at PDR. Stick to it.
+
+## REV motors and controllers
+Seems to be mostly focused on FRC teams, but beginning to be a little more open. They actually sent another team their CAN protocols, and we got it through that team.
+
+## CTRE motors and controllers
+Seems to be friendly to non-FRC teams.
+
+Other teams have shared that you cannot use different versions of Phoenix Tuner (i.e. 5 and 6) on the same system. This means no Talon SRX and TalonFX.
 
 ## Electric skateboard motors and controllers
 Some teams use electric skateboard motors due to their compactness, high speed, and relatively high torque. If these motors are strong enough to propel a human being at 25 mph, they should be about right to drive a robot.
