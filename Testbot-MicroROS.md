@@ -24,6 +24,7 @@ NOTE: only import if you need to.
 
 after that we're ready ready to actually write code.
 # Code
+you are editing this (file)[https://github.com/VTAstrobotics/TestBotTeaching/blob/features/teaching/micro_ros_working/pico2subDriving.c]
 
 one helpful resource is this (vulcanNexus)[https://docs.vulcanexus.org/en/iron/rst/microros_documentation/getting_started/getting_started.html] page. note they've added some check macros called 
 
