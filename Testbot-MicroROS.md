@@ -14,7 +14,7 @@ To understand the content on this page, you should know how to
 You luckily have already cloned the git repo you'll need in the previous Doc. 
 
 
-You'll need to open the micro_ros_working folder as the top level in VS Code. This means you go to file>open folder and then open it. Open the docker container when prompted and let it build. 
+You'll need to open the micro_ros_working folder on the features/teaching branch as the top level in VS Code. This means you go to file>open folder and then open it. Open the docker container when prompted and let it build. 
 # configure enviroment
 The first thing you now should do is click on the little pico board on the left pane
 ![image](https://github.com/user-attachments/assets/0c794b32-cb4f-4e0d-991d-36db15a118e7)
