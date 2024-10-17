@@ -30,6 +30,9 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
   - **TODO**
   - [Tool setup video](<https://www.youtube.com/watch?v=SrSfBH8lQPM>)
   - [Tool probing video](<https://www.youtube.com/watch?v=P5vnzdigePE>)
+  -TEst
+
+
 
 ## Program Setup
 
