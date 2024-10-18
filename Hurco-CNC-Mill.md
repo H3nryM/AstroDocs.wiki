@@ -13,6 +13,8 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
 ## Machine Setup
 - Sign in on the paper on the HURCO
 - Turn the knob on the back of the HURCO to ON.
+-Check oil level is not below minimum line.
+-Sign in on monitor (Password: hurco)
 - Calibrate Machine 
   - Press the physical manual button under the "Machine Mode" section. This should bring up a screen with several options.
   - Select the `Calibrate Machine` button on the screen. It should take only a few seconds.
@@ -30,7 +32,6 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
   - **TODO**
   - [Tool setup video](<https://www.youtube.com/watch?v=SrSfBH8lQPM>)
   - [Tool probing video](<https://www.youtube.com/watch?v=P5vnzdigePE>)
-  -TEst
 
 
 
