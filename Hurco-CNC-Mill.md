@@ -9,7 +9,7 @@
 # Prerequisites
 To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Badge]]) with machine shop access (see [[Getting Machine Shop Access]]). Then, you schedule a time with Phil to complete the Hurco orientation. It is at this point that this page becomes relevant to you.
 
-# Setup
+# How to use
 ## Machine Setup
 - Sign in on the paper on the HURCO
 - Turn the knob on the back of the HURCO to ON.
