@@ -1,3 +1,8 @@
+**Troubleshooting Intel RealSense D435i on Jetson Orin Nano**
+
+**Overview**
+This document outlines the troubleshooting process, and the challenges encountered while setting up Intel RealSense D435i cameras on the Jetson Orin Nano. The primary issues relate to compatibility with Jetpack 6.0 and permission errors when running ROS2 RealSense nodes. Below is a summary of steps taken, errors encountered, and the potential solutions identified.
+
 
 
 
