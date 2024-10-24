@@ -55,7 +55,7 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
   - `Slow feed`: 5
 - Display: `Probe current tool now` -> green `Start cycle` button.
 - Repeat steps until all needed tools are probed.
--Here is a video for a reference: 
+- Here is a video for a reference: 
   - [Tool probing video](<https://www.youtube.com/watch?v=P5vnzdigePE>)
 
 ## Part Setup
