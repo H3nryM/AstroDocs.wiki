@@ -12,7 +12,8 @@ To understand the content in this page, you should
 - Get your ware lab badge
 
 # Weld Lab Access
-You will need to complete a 1 credit class (ALCE 3494) in order to gain weld lab access. This class is offered in both the fall and spring and meets once a week for 3 hours. You will learn how to use oxy-fuel, stick, mig and tig welding mechanics. And after the completion if the class you will be allowed to use the weld lab. The class is self paced, so it can take as little as 7-8 weeks depending on your previous experience, but you have the whole semester to complete it.
+Take and complete: ALCE 3494 - Advanced Welding Technology
+You will need to complete this 1 credit class in order to gain weld lab access. This class is offered in both the fall and spring and meets once a week for 3 hours. You will learn how to use oxy-fuel, stick, mig and tig welding mechanics. And after the completion if the class you will be allowed to use the weld lab. The class is self paced, so it can take as little as 7-8 weeks depending on your previous experience, but you have the whole semester to complete it.
 
 ## Signing Up
 - Ask your team lead to give you the link for the class registration
