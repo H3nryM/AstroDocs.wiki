@@ -92,7 +92,7 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
 
 # Shutting down
 - Return to where you can select `Tool Setup`
-- Display: `Next tool` -> `input tool number -> `Move tool to spindle` 
+- Display: `Next tool` -> input tool number -> `Move tool to spindle` 
 - Make sure where display says `Tool in spindle`, that it is set to `Manual`. To toggle between auto/manual, press `Toggle tool Auto/Manual` on the display.
 - Display: `Clear tool in spindle`.
 - Repeat steps until all inserted tools are removed.
