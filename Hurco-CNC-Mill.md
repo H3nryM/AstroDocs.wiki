@@ -11,7 +11,7 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
 
 # How to use
 ## Machine Setup
-- Sign in on the paper on the HURCO
+- Sign in on the clipboard on the HURCO
 - Turn the knob on the back of the HURCO to ON.
 - Check oil level is not below minimum line.
 - Sign in on monitor (Password: hurco)
@@ -42,6 +42,7 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
   - [Tool setup video](<https://www.youtube.com/watch?v=SrSfBH8lQPM>)
   
 ## Tool Probing
+- Probing is necessary for the machine to know an accurate length of each tool.
 - Display: `Next tool` -> input desired tool number -> `Move tool to spindle` -> green `Start cycle` button.
 - Display: `Tool setup` -> `More` -> `Tool Probing`.
 - Offsets; On Display: press `Length` tab. 
@@ -58,7 +59,6 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
   - [Tool probing video](<https://www.youtube.com/watch?v=P5vnzdigePE>)
 
 ## Part Setup
-- Probing is necessary for the machine to know an accurate length of each tool.
 - Display: 'Part setup` -> `More` -> `Stock geometry` -> `Set target type` -> insert dimensions of part.
 - Control Panel: `Manual` under **Machine Mode** 
 - Display: `Tool management` -> `Next tool` -> select ***9999 Probe**** tool from the dropdown menu -> `Move tool to spindle` -> green `Start cycle` button.
@@ -70,19 +70,32 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
 - Perform probe for each axis.
 
 ## Program Setup
-- 
+- Sign into computer (Password: hurcovm20)
+- Insert flash drive with toolpath file into computer.
+- Desktop: `File Explorer` -> `This PC:` -> `(T)' drive -> `CNCSHARE` -> `Astrobotics`.
+- Copy tool path file to this folder (files in this folder will appear on the Hurco)
+- Hurco: `Program manager` -> `Open`.
+- Press the "plus" sign next to `CNCSHARE` file, then click on `Astrobotics` folder.
+- Select your file to open -> `Load`.
+- Remove flash drive and sign out of computer.
 
 ## Verify Setup
-Check setup
-Draw part
-Check for errors
+- Control Panel: Press `Draw` to show part parameters. Press `Draw` again to show tool path.
+- Visually confirm that part and toolpath look correct.
+- Control Panel: `Auto` under ***Machine Mode***.
+- Display: check for errors by pressing `Check for errors`
+  - If there are errors, fix toolpath before continuing.  
 
 # Running it
-Dry run
-Run
+- Display: dry run by pressing `Dry run`.
+- Once everything looks correct, `Run program` (make sure coolant hose is directed toward the tip of the spindle and that the nozzle is open).
 
 # Shutting down
-Remove tools
-Clean machine
-Sign out
+- Return to where you can select `Tool Setup`
+- Display: `Next tool` -> `input tool number -> `Move tool to spindle` 
+- Make sure where display says `Tool in spindle`, that it is set to `Manual`. To toggle between auto/manual, press `Toggle tool Auto/Manual` on the display.
+- Display: `Clear tool in spindle`.
+- Repeat steps until all inserted tools are removed.
+- Clean inside of machine.
+- sign out on the clipboard on the HURCO.
 
