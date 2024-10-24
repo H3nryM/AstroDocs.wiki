@@ -97,5 +97,5 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
 - Display: `Clear tool in spindle`.
 - Repeat steps until all inserted tools are removed.
 - Clean inside of machine.
-- sign out on the clipboard on the HURCO.
+- Sign out on the clipboard on the HURCO.
 
