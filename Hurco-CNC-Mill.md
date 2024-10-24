@@ -37,7 +37,7 @@ To use the Hurco, you need to be a Ware Lab badge-holder (see [[Getting Your Bad
 - Make sure calculated **Speed** and **Feed** are accurate. (Use littlemachineshop.com) 
 - On Display: **Exit** -> **Clear tool in spindle** -> press green **start cycle** button.
 - Repeat steps until all needed tools are setup. 
--Here are videos for reference: 
+- Here are videos for reference: 
   - [Tool setup video](<https://www.youtube.com/watch?v=SrSfBH8lQPM>)
   - [Tool probing video](<https://www.youtube.com/watch?v=P5vnzdigePE>)
 
