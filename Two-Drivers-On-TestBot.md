@@ -4,8 +4,7 @@
 # Remember that everyone owns this documentation and if you find any errors or out of date information you should fix it.
 ### Contents
 - [Prerequisites](#prerequisites)
-- [How to run launch file](#no-spaces-in-tag)
-  - [Custom Small](#custom-tag)
+- [How to run launch file](#How to run launch file)
 
 # Prerequisites
 To understand the content on this page, you should know how to
