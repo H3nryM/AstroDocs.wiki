@@ -16,4 +16,3 @@ In order to get the device name for the launch files, plug in your controllers a
 ros2 run joy joy_enumerate_devices. This will give you the names of the devices and these will be your parameters for device name.
 After getting your device names, run colcon build, then "source install/setup.sh". Then run ros2 launch controls (name of your file).
 Then open a new terminal and run ros2 topic list and see if your two controllers are showing up on two separate topics. 
-## <a name="custom-tag">Whatever text you want</a>
