@@ -9,7 +9,7 @@
   - [[Software Member Role]]
 - Non-Engineers
   - [[Outreach Member Role]]
-  - [[Casie fill this out pls]]
+  - Casie fill this out pls
 - Leads
   - [[Subteam Lead Role]]
   - [[Team Lead Role]]
