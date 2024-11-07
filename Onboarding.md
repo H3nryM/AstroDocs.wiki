@@ -4,6 +4,7 @@
 # Remember that everyone owns this documentation and if you find any errors or out of date information you should fix it.
 ### Contents
 - [[General Onboarding]]
+- [[Understanding Your Role]]
 - [[CAD Onboarding]]
 - [[Electrical Onboarding]]
 - [[Software Onboarding]]
