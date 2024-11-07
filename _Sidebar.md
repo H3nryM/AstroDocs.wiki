@@ -21,6 +21,7 @@
 
 ### [[Onboarding]]
 - [[General Onboarding]]
+- [[Understanding Your Role]]
 - [[CAD Onboarding]]
 - [[Electrical Onboarding]]
 - [[Software Onboarding]]
