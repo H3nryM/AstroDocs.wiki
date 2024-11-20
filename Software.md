@@ -17,4 +17,5 @@
 - [[Using A realsense camera in a docker container running ROS]]
 - [[What is MicroRos and A Pi Pico]]
 - [[Software Rationales]]
-- [Intel RealSense D435i cameras compatibility Issues with Jetson Orin Nano](https://github.com/VTAstrobotics/Documentation/wiki/Intel-RealSense-D435i-cameras-compatibility-issues-with-Jetson-Orin-Nano)
+- [[Intel RealSense D435i cameras compatibility issues with Jetson Orin Nano]]
+- [[MicroROS]]
