@@ -92,11 +92,11 @@ For travel, get a complete list of all students' names in a given AirBnB. Reimbu
 ## Engineering Fund (EF)
 The Engineering Fund is a **use-it-or-lose-it** annually awarded sponsorship for AOE design teams. We are in the AOE because of our faculty advisor, Dr. Shinpaugh. We usually get a few thousand.
 
-Please note the EF
+Please note, if you use the EF **for reimbursement,** it
 - explicitly **banned Amazon** purchases
 - has a $10 order minimum
 
-To spend, use the AOE order form linked in [this document](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit).
+To directly spend, use the AOE order form linked in [this document](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit).
 
 ## Lockheed Martin (LMT) account
 I'm pretty sure this is exactly like [the Foundation account](#foundation-account) except we can also direct spend using the aforementioned AOE order form, which can be found [here](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit). Note that the direct spend for travel is the same (i.e. it can only prepay registration, airfare, and some specific rental cars).
