@@ -112,6 +112,9 @@
 - [[Programming naming conventions]]
 - [[Testbot MicroROS]]
 - [[Two Drivers On TestBot]]
+- [[Intel RealSense D435i cameras compatibility issues with Jetson Orin Nano]]
+- [[MicroROS]]
+
 ### [[Marketing]]
 - [[Social Media]]
 - [[Useful Marketing Tools]]
