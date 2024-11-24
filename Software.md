@@ -19,3 +19,4 @@
 - [[Software Rationales]]
 - [[Intel RealSense D435i cameras compatibility issues with Jetson Orin Nano]]
 - [[MicroROS]]
+- [[Onboard Computer Setup]]
