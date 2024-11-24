@@ -114,6 +114,7 @@
 - [[Two Drivers On TestBot]]
 - [[Intel RealSense D435i cameras compatibility issues with Jetson Orin Nano]]
 - [[MicroROS]]
+- [[Onboard Computer Setup]]
 
 ### [[Marketing]]
 - [[Social Media]]
