@@ -90,26 +90,42 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 If you have a Linux host, you don't need to do anything. The `devcontainer.json` file should start the container with the appropriate flags to share USB devices.
 
 ## How to get a working VM
-*Optional*
+*Optional:* This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
+
 - Download [VMWare](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) or a virtual machine platform of your choice.
-* Step 1 - Create a Broadcom account. https://support.broadcom.com/
-* Step 2 - Go to the VMWare download link above and click on download workstation. And sign in to your Broadcom account. 
-* Step 3 - Click on the software menu or search for VMware Cloud Foundation on the My dashboard menu on your Broadcom account.
-* Step 4 - Click on VMware Workstation Pro from the right side.
-* Step 5 - Click the “VMware Workstation Pro 17.0 for Personal Use (Windows)” option.
-* Step 6 - Click the latest version available, for example, 17.5.2.
-* Step 7 - Check the “I agree” option to make the installer downloadable.
-* Step 8 - Click the Download button.
-* Step 9 - Click the download file of the VMWare workstation and give it some time to download.
-* Step 10 - Click the Next button. And click the Install button.
-* Step 11 - Click the Finish button.
-* Step 12 - Click the Yes button to restart the computer.
-* Step 13 - Choose the “Use VMware Workstation 17 for Personal Use” option.
-* Step 14 - After finishing downloading the Workstation. Select create a new Virtual machine. And proceed to download Ubuntu. 
+  - Create a Broadcom account. https://support.broadcom.com/
+  - Go to the VMWare download link above and click on download workstation. And sign in to your Broadcom account. 
+  - Click on the software menu or search for VMware Cloud Foundation on the My dashboard menu on your Broadcom account.
+  - Click on VMware Workstation Pro from the right side.
+  - Click the “VMware Workstation Pro 17.0 for Personal Use (Windows)” option.
+  - Click the latest version available, for example, 17.5.2.
+  - Check the “I agree” option to make the installer downloadable.
+  - Click the Download button.
+  - Click the download file of the VMWare workstation and give it some time to download.
+  - Click the Next button. And click the Install button.
+  - Click the Finish button.
+  - Click the Yes button to restart the computer.
+  - Choose the “Use VMware Workstation 17 for Personal Use” option.
+  - Download.
+- Download the 22.04 version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
+  - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
+- Create a new VM using VMWare and select your operating system disk image (`.iso`)
+- Click next until you hit install
+  - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
+  - If VMware is having trouble loading Ubuntu try disabling 3D graphics acceleration.
+    - Settings can be changed by unchecking the 1. Accelerate 3D graphics box in Display option in settings.
+  - NAT Adapter should be bridged and check the replicate box.
+    - In case of Wi-Fi troubles. You can change the NAT adapter settings per [this post](https://superuser.com/a/1857246) (`Edit->Virtual Network Editor`, select `Change Settings`, select `Yes`, on `VMnet0` select `Automatic Settings...` and deselect unnecessary adapters that may confuse your VM.
+
+You should now have a fully functioning virtual machine!
+
+> Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's mostly just a GUI, but the CLI is plenty.
+
+> Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
 
 You then may choose to complete these steps in your VM. If you do, please follow the post-install Docker steps. That is, after you install Docker Engine (Docker Desktop has DE), run
 ```bash
-docker usermod -aG docker $USER
+sudo usermod -aG docker $USER
 ```
 ```bash
 sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
@@ -117,21 +133,6 @@ sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
 ```bash
 sudo chmod g+rwx "/home/$USER/.docker" -R
 ```
-
-  - This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
-- Download the 22.04version of [Ubuntu Desktop](https://ubuntu.com/download/desktop).
-  - This is just like downloading Windows or MacOS. You are downloading an entire operating system, which can take a bit of time and space.
-- Create a new VM using VMWare and select your operating system disk image (`.iso`)
-- Click next until you hit install
-- If VMware is having trouble loading Ubuntu try changing the settings by right clicking on myComputer - hardware option. 
--Settings can be changed by unchecking the 1. Accelerate 3D graphics box in Display option in settings. 2. NAT Adapter should be bridged and check the replicate box. 
--In case of Wi-Fi troubles. You can change the NAT adapter settings after Ubuntu is completely installed in your VM.
-  - Default settings are usually fine, but there may be some minor settings you have to change. Luckily, you can always change settings later.
-- Once it's done, you should have a fully functioning virtual machine!
-
-> Note: we don't recommend installing Docker Desktop because it doesn't play nicely with VMs. It's mostly just a GUI, but the CLI is plenty.
-
-> Note: you may find [this Docker cheat sheet](https://drive.google.com/file/d/1Ub7Q92fiGT8g2cuGeIDa8RPFepUFRsph/view?usp=drive_link) useful.
 
 # What is all this stuff?
 The goal of this section is to provide an intuition for this setup and to explain the need for all the software in this document.
