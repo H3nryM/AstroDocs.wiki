@@ -58,6 +58,8 @@ To power on the machine, reference [the aforementioned training manual by other 
 ***
 </details>
 
+In addition, there is a second, white handle that supplies water to the water jet. This must be turned on our the very expensive pump will be damaged.
+
 ## Abrasive setup
 Look into the abrasive hopper to see how much material is in it. If you need more, [load the abrasive hopper](#load-the-abrasive). If not, [seal the abrasive hopper](#seal-the-hopper).
 
@@ -145,6 +147,18 @@ Then, deburr edges with a deburring tool.
 
 # Shutting down
 Reverse the [Setup](#Setup) steps. Write the displayed number of machine hours (look for the dial on the electrical box).
+<details>
+  <summary>Machine Shutdown Steps</summary>
+
+1. In FlowCUT, move the cutting head to the machine home and the Z-axis to its home.
+2. Place the orange silicon mat under the waterjet cutting head.
+3. Shut down the computer.
+4. Turn the switch on the back of the water jet to the ON position.
+5. Turn the (upper right) switch to the OFF position.
+6. Turn the water and air valves to the CLOSED position.
+
+***
+</details>
 
 # Tips
 BE VERY CAREFUL NOT TO DROP ANYTHING IN THE TANK. It is as deep as it looks, so it is not fun to fish for a lost part, clamp, etc.
