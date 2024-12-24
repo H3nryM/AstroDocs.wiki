@@ -1,7 +1,7 @@
-<h2 align="center">Objective: To summarize the 2023-2024 NASA RMC guidebook</h>
+<h2 align="center">Objective: To summarize the NASA Lunabotics guidebook</h>
 
 ***
-Version Note: from the 2024 guidebook draft released 8-11-23. **This means this document is currently outdated! Please help update it :)**
+Version Note: from the 2024 NASA guidebook draft released 8-11-23 and version 1.0 of CoSMiC. **This means this document is currently outdated! Please help update it :)**
 ### Contents
 - [Deliverables](#deliverables)
   - [Project Management Plan (PMP)](#project-management-plan-pmp)
@@ -30,7 +30,8 @@ Version Note: from the 2024 guidebook draft released 8-11-23. **This means this 
     - [Mechanical Point Reductions](#mechanical-point-reductions)
     - [Controls Point Reductions](#controls-point-reductions)
   - [Attending Competition Neet-To-Knows](#attending-competition-need-to-knows)
-
+- [CoSMiC](#cosmic)
+  - [Important differences](#important-differences)
 
 # Deliverables
 
@@ -229,4 +230,26 @@ Scored based on a **volumetric** scan of the berm building area only.
 - Arena team members cannot point out obstacles to mission control
 - "The NASA Prototype Development Laboratory’s (PDL) Bot Shop is a “mobile machine shop” with grinding, sanding, mini-mill and mini-lathe, band saw, drill press and hand tools. There is no welding capability."
   - Only NASA machinists can use the equipment
+
+# CoSMiC
+The Collegiate Space Mining Competition (CoSMiC) is being held by Iowa State University as an alternative to NASA Lunabotics. 2024-2025 is its inaugural year, due to NASA rejecting many teams entry into the competition, including ISU, the winners (tying with U of Al) of the 2024 competition.
+
+It is clear to me, from reading the CoSMiC guidebook, that they copied the Lunabotics guidebook and used a Find-and-Replace command. Then, they made some modifications they felt was necessary. This resulted in many old artifacts from the NASA guidebook that do not belong, and in some cases it is not clear to me whether one remains intentionally or not.
+
+## Important differences
+It is run by students on Iowa State University's Lunabotics team and not affiliated with NASA. Its on-site is scheduled from 5/21/25 to 5/24/25 at ISU.
+Systems Engineering Paper is optional.
+Presentation and Demonstration is optional, and on-site, not virtual. Also, the demonstration aspect is scored based on the competition runs or a video, not a live demo.
+STEM Engagement Report is optional.
+Send inquiries to csmc_isu@iastate.edu
+No prize money (awards for top 3 in construction, autonomy, innovation, systems, and outreach)
+Need a pit identification sign (under 6' tall)
+Arena is a bit different but the guidebook is currently unclear as to how.
+Dust scoring is different: no dust-tolerant design points and no dust-free operation points; instead there is a penalty for dust created *at the discretion of the judges*. That means there is no measurement of dust. If you look dusty, you lose points.
+1 robot runs at a time (UCF is 2 at a time, KSC is 1 at a time)
+Competition runs are 30 minutes (like KSC; UCF's are 15) each. 2 runs, just like both UCF and KSC.
+PMP and SOS due 12/31/24.
+POL due 3/31/25.
+SEP and STEM due 5/1/25.
+In person waivers due at the competition (just like normal, but worth a mention).
 
