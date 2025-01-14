@@ -56,10 +56,12 @@ Floating point vs fixed point is probably one of the most irritating aspects of 
 2. Use Matlab to generate the coefficients of your filter. Look at MATLAB's documentation to use the proper functions. 
 
 Ex 1: (SAMPLING_FREQUENCY, ORDER, LOW_CUTOFF, HIGH_CUTOFF are all standins)
+
 s = SAMPLING_FREQUENCY/2;
 [b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]/s,'bandpass');
 
 Ex 2: (SAMPLING_FREQUENCY, ORDER, RIPPLE, LOW_CUTOFF, HIGH_CUTOFF are all standins)
+
 s = SAMPLING_FREQUENCY/2;
 [b,a] = cheby1(ORDER,RIPPLE,[LOW_CUTOFF HIGH_CUTOFF]/s,'stop');
 
