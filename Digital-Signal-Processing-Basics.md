@@ -35,5 +35,15 @@ Do note that for 90% of applications, Butterworth and Chebyshev have sufficient 
 
 ## Digital Signal Processing
 Digital Signal Processing's goal is to filter using a computer instead of analog components (resistors, capacitors, inductors). Instead of the number of components that are used being a limiting factor, the issue is generally precision (in terms of bits) and memory usage. 
+For digital filters there are two subtypes of filters: Finite Impulse Response (FIR) and Infinite Impulse Response (IIR). 
+Category | IIR | FIR
+-- | -- | -- 
+Memory Efficiency | Better | Worse
+Computational Efficiency | Better | Worse
+Phase in Passband | Varies | Linear
+Distortion | More distortion | Less distortion
+Stability | Could be an issue | Always stable
+
+
 
 # How to
