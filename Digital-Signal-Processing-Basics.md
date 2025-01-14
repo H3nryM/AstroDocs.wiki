@@ -9,6 +9,8 @@ Do note that this various parts of this is covered in various Sophomore-Senior E
   - [Types of Filters](#Types-of-Filters)
   - [Digital Signal Processing](#Digital-Signal-Processing)
 - [How to](#How-to)
+  - [Designing Your Filter](#Designing-Your-Filter)
+
 
 # Prerequisites
 The basics of Filtering are covered below, but having taken Signals and Systems is essential to understanding much of this.
@@ -21,7 +23,7 @@ Every signal is composed of various components with different frequencies and am
 ## Types of Filters
 Filters are first defined by what frequencies they attenuate. Ones that suppress high frequencies relative to the passband are high pass, ones that do the same for low frequencies are low pass. Filters that suppress frequencies that are both above and below a frequency range are bandpass, whereas those that suppress frequencies between two points are band reject. 
 
-Then there is the mathematics of the filters (what polynomial they use). The main impact this has is the shape of the bode plot and where ripples are. They are summarized below in order of how quickly they transition from passband to stopband. 
+Then there is the mathematics of the filters (what polynomial they use). The main impact this has is the shape of the bode plot and where ripples are. They are summarized below in order of how quickly they transition from passband to stopband. Do note that these are all IIR filters. 
 
 Filter Type | Passband Ripple | Stopband Ripple | Attenuation Speed Rank| Notes
 -- | -- | -- | -- | --
@@ -34,8 +36,8 @@ Elliptic | Yes | Yes | 1 | --
 Do note that for 90% of applications, Butterworth and Chebyshev have sufficient attenuation speeds. 
 
 ## Digital Signal Processing
-Digital Signal Processing's goal is to filter using a computer instead of analog components (resistors, capacitors, inductors). Instead of the number of components that are used being a limiting factor, the issue is generally precision (in terms of bits) and memory usage. 
-For digital filters there are two subtypes of filters: Finite Impulse Response (FIR) and Infinite Impulse Response (IIR). 
+Digital Signal Processing's goal is to filter using a computer instead of analog components (resistors, capacitors, inductors). Instead of the number of components that are used being a limiting factor, the issue is generally precision (in terms of bits) and memory usage. Do note that you need to know your system's sampling frequency in addition to the input and output frequencies of the system. 
+For digital filters there are two subtypes of filters: Finite Impulse Response (FIR) and Infinite Impulse Response (IIR), compared below. 
 Category | IIR | FIR
 -- | -- | -- 
 Memory Efficiency | Better | Worse
@@ -44,6 +46,23 @@ Phase in Passband | Varies | Linear
 Distortion | More distortion | Less distortion
 Stability | Could be an issue | Always stable
 
-
+Fixed Point vs Floating Point
+Floating point vs fixed point is probably one of the most irritating aspects of DSP. Floating point is in every sense of the word better, at least in terms of filtering. However, it requires far more expensive microcontrollers compared to floating point, and consumes far more power. 
 
 # How to
+## Designing Your Filter
+1. You need the type of filter (low pass, high pass, etc.), frequency range you want preserved, the frequency range you want removed, the sampling frequency of the system, the order of the filter, FIR or IIR and the shape of the bode plot (butterworth, chebyshev, etc.). 
+
+2. Use Matlab to generate the coefficients of your filter. Look at MATLAB's documentation to use the proper functions. 
+
+Ex 1: (SAMPLING_FREQUENCY, ORDER, LOW_CUTOFF, HIGH_CUTOFF are all standins)
+s = SAMPLING_FREQUENCY/2;
+[b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]/s,'bandpass');
+
+Ex 2: (SAMPLING_FREQUENCY, ORDER, RIPPLE, LOW_CUTOFF, HIGH_CUTOFF are all standins)
+s = SAMPLING_FREQUENCY/2;
+[b,a] = cheby1(ORDER,RIPPLE,[LOW_CUTOFF HIGH_CUTOFF]/s,'stop');
+
+3. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos.
+
+4. 
