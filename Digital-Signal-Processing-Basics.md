@@ -28,9 +28,11 @@ Bessel | No | No | 5 | Linear phase delay in transition band
 Butterworth | No | No | 4 | --
 Chebyshev Type 1 | Yes | No | 2 | --
 Chebyshev Type 2 | No | Yes | 2 | --
-Elliptic | Yes | Yes | 1| --
+Elliptic | Yes | Yes | 1 | --
 
-
+Do note that for 90% of applications, Butterworth and Chebyshev have sufficient attenuation speeds. 
 
 ## Digital Signal Processing
 Digital Signal Processing's goal is to filter using a computer instead of analog components (resistors, capacitors, inductors). Instead of the number of components that are used being a limiting factor, the issue is generally precision (in terms of bits) and memory usage. 
+
+# How to
