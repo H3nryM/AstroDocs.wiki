@@ -69,4 +69,4 @@ s = SAMPLING_FREQUENCY/2;
 
 3. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos.
 
-4. 
+4. From here you will likely need to implement it in direct form II to save memory. https://www.dsprelated.com/freebooks/filters/Direct_Form_II.html
