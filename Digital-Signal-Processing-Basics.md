@@ -5,6 +5,6 @@ Do note that this various parts of this is covered in various Sophomore-Senior E
 - [Prerequisites](#prerequisites)
 - [Filtering](#Filtering)
   - [Goals of Filtering](#Goals-of-Filtering)
-  - [Types of Filters](#Types of Filters)
+  - [Types of Filters](#Types-of-Filters)
   - [Digital Signal Processing](#Digital Signal Processing)
 - [How to](#How to)
