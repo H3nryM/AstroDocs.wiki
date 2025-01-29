@@ -55,29 +55,26 @@ Floating point vs fixed point is probably one of the most irritating aspects of 
 
 2. Use Matlab to generate the coefficients of your filter. Look at MATLAB's documentation to use the proper functions. 
 
-Ex 1: 
-```
-s = SAMPLING_FREQUENCY/2;
-
-[b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]/s,'bandpass');
-```
-
-Ex 2: 
-```
-s = SAMPLING_FREQUENCY/2;
-
-[b,a] = cheby1(ORDER,RIPPLE,[LOW_CUTOFF HIGH_CUTOFF]/s,'stop');
-```
 3. Simulate your filter's frequency response with the coefficients.
+
+4. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos. Do note that if you use tf2sos you will see need to compensate the gain at the end (as it does introduce gain).
+
+
+Example of design code:
 ```
-s = SAMPLING_FREQUENCY/2;
+s = SAMPLING_FREQUENCY/2; % sampling frequency is dependent on your system
 
 [b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]/s,'bandpass'); % replace this with whatever function & filter you're actually using
 
-freqz(b,a,[],SAMPLING_FREQUENCY)
-```
+freqz(b,a,[],SAMPLING_FREQUENCY) % displays the bode plot
 
-4. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos.
+[ss,gn] = tf2sos(b,a);% gets it in 2 second order stages
+
+numers = [conv(ss(1,1:3),ss(2,1:3))*gn;nm] % displays the numerators
+
+denoms = [conv(ss(1,4:6),ss(2,4:6));dn] % displays the denominators
+
+```
 
 5. From here you will likely need to implement it in direct form II to save memory. https://www.dsprelated.com/freebooks/filters/Direct_Form_II.html
 Do note that Direct form I (the standard difference equation) can be more reliable if overflow is an issue in fixed point. But you can also just reduce the number of precision bits. 
