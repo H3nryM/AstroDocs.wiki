@@ -68,9 +68,17 @@ s = SAMPLING_FREQUENCY/2;
 
 [b,a] = cheby1(ORDER,RIPPLE,[LOW_CUTOFF HIGH_CUTOFF]/s,'stop');
 ```
+3. Simulate your filter's frequency response with the coefficients.
+```
+s = SAMPLING_FREQUENCY/2;
 
-3. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos.
+[b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]/s,'bandpass'); % replace this with whatever function & filter you're actually using
 
-4. From here you will likely need to implement it in direct form II to save memory. https://www.dsprelated.com/freebooks/filters/Direct_Form_II.html
+freqz(b,a,[],SAMPLING_FREQUENCY)
+```
 
-5. That output if everything went flawlessly should be the filter's output. I suggest simulating this to debug. 
+4. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos.
+
+5. From here you will likely need to implement it in direct form II to save memory. https://www.dsprelated.com/freebooks/filters/Direct_Form_II.html
+
+6. That output if everything went flawlessly should be the filter's output. I suggest simulating this to debug. 
