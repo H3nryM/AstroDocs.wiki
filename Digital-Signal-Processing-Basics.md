@@ -62,11 +62,11 @@ Floating point vs fixed point is probably one of the most irritating aspects of 
 
 Example of design code:
 ```
-s = SAMPLING_FREQUENCY/2; % sampling frequency is dependent on your system
+s = 100000; % replace 100000 with your sampling frequency
 
-[b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]/s,'bandpass'); % replace this with whatever function & filter you're actually using
+[b,a] = butter(ORDER,[LOW_CUTOFF HIGH_CUTOFF]*2/s,'bandpass'); % replace this with whatever function & filter you're actually using
 
-freqz(b,a,[],SAMPLING_FREQUENCY) % displays the bode plot
+freqz(b,a,[],s) % displays the bode plot
 
 [ss,gn] = tf2sos(b,a);% gets it in 2 second order stages
 
@@ -77,6 +77,6 @@ denoms = [conv(ss(1,4:6),ss(2,4:6));dn] % displays the denominators
 ```
 
 5. From here you will likely need to implement it in direct form II to save memory. https://www.dsprelated.com/freebooks/filters/Direct_Form_II.html
-Do note that Direct form I (the standard difference equation) can be more reliable if overflow is an issue in fixed point. But you can also just reduce the number of precision bits. 
+Do note that Direct form I (the standard difference equation) can be more reliable if overflow is an issue in fixed point. But you can also just reduce the number of precision bits because you're in fixed point. 
 
 6. That output if everything went flawlessly should be the filter's output. I suggest simulating this to debug. 
