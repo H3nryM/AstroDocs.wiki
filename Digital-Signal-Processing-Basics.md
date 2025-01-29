@@ -80,5 +80,6 @@ freqz(b,a,[],SAMPLING_FREQUENCY)
 4. If you are using Fixed Point you should consider making your larger filter (order 4+) into a series of smaller second order stages to reduce error and distortion. Matlab Function tf2sos.
 
 5. From here you will likely need to implement it in direct form II to save memory. https://www.dsprelated.com/freebooks/filters/Direct_Form_II.html
+Do note that Direct form I (the standard difference equation) can be more reliable if overflow is an issue in fixed point. But you can also just reduce the number of precision bits. 
 
 6. That output if everything went flawlessly should be the filter's output. I suggest simulating this to debug. 
