@@ -80,6 +80,8 @@ The analogy breaks down a little with the snake because SEs prepare for surprise
 ***
 </details>
 
+Another way to think of SE is like vaccines. If you take a vaccine, you guarantee getting a little sick (spending extra time/energy), but you greatly decrease your risk of getting very sick (running into a major problem late in the project). Like vaccines, most people in modern society (an engineering design team) have never seen the effects of the diseases vaccines prevent (managed a large engineering project without SE), so they might assume vaccines (SE) aren't worth it, because they just see themselves getting a little sick (spending extra time/energy) for no reason.
+
 ***
 </details>
 
