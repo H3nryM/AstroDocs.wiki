@@ -112,3 +112,8 @@ To spend, you either need a debit or credit card. It will be in your name. To ga
 To receive more donations, you should instruct sponsors to donate via [the Student Affairs online giving page](https://apps.es.vt.edu/onlinegiving/gift) and then [selecting Astrobotics at Virginia Tech](https://drive.google.com/file/d/15LUr-JbXF7Z0Q04bGIv213Ux6NWQyjyl/view?usp=drive_link). Though this adds delays over receiving directly to the bank account, I'm not sure if that would let corporations get their tax write-offs, so I've always just gone through Student Affairs.
 
 See more information [here](https://docs.google.com/document/d/1K3_3wvMUxRXbP9151A7D1AO9_61de5KfhY77a5mWNEA/edit#heading=h.y5ln325dzch).
+
+# Giving Day
+
+This is a day
+Strats: Inform/ give fliers to parents and kids that attend events such as FFL/ other Lego outreach events; im pretty sure we are allowed but double check with elementry school
