@@ -12,6 +12,7 @@
   - [Engineering Fund (EF)](#engineering-fund-ef)
   - [Lockheed Martin (LMT) account](#lockheed-martin-lmt-account)
 - [Off-campus bank account (AstroBank)](#off-campus-bank-account-astro-bank)
+- [Giving Day](#giving-day)
 
 # Prerequisites
 To understand the content on this page, you should be on admin and thus have access to the private [Resources folder](https://drive.google.com/drive/u/0/folders/1zaRPYj_Ak4goBTJT5B5RnEE38wrqAOLV).
