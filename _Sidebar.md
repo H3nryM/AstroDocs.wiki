@@ -149,5 +149,8 @@
 - [[PD Advice]]
 ### [[Money]]
 - [[Funds and Restrictions]]
+  - [[Engineering Organization Fund (EOF)]]
+  - [[Lynn Nystrom Fund (LNF)]]
+  - 
 - [[Fundraising]]
   - [[Giving Day]]
