@@ -112,7 +112,7 @@ Internally, it is an operating ENG fund just like an Engineering Fund, but they 
 There are travel per diem rules so don't do it. Just do reimbursement.
 
 ## Punchout vendors
-These are basically the "premium" vendors that VT has deals with for faster/cheaper shipping and no sales tax:
+These are basically the "premium" vendors that VT has deals with for faster/cheaper shipping and no sales tax. This means if you direct spend to purchase from one of these companies, you will almost certainly get the items faster and cheaper.
 - Amazon
 - Apple
 - McMaster-Carr
