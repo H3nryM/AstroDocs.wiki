@@ -150,4 +150,4 @@
 ### [[Money]]
 - [[Funds and Restrictions]]
 - [[Fundraising]]
- - [[Giving Day]]
+  - [[Giving Day]]
