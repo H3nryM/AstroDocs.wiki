@@ -4,11 +4,12 @@ This is the biggest fundraising event that VT hosts. The goal is to get as many 
 
 - Strategies and Suggestions
   -  Make fliers to hand out at different events or to families interested in donating (have a general template and then customize it w/photos and info relevant to that year)
-  - inform/ give fliers to parents and kids that attend events such as FFL/ other Lego outreach events (I'm pretty sure we are allowed but double-check with the elementary school)
-  - and more (any other new ideas put here)
+  - Inform/ give fliers to parents and kids that attend events such as FFL/ other Lego outreach events (I'm pretty sure we are allowed but double-check with the elementary school)
+  - Make a flier template for Giving Day that can be modified to fit the current year
+  - And more (any other new ideas put here)
 
 - Things That Worked: 
-  - Reached out to family and acquaintances 
+  - Reached out to family and acquaintances
 
 - Things That Didn't: 
   - N/A
