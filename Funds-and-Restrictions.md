@@ -31,9 +31,6 @@ To understand the content on this page, you should be on admin and thus have ac
 **Legend**
 - ✔️  Definitely yes
 - ❌  Definitely no
-- ✓   Probably yes
-- ☓   Probably no
-- ❔  No idea
 
 **Notes**
 - If ❌ `Direct Spend`, it's via reimbursement only
