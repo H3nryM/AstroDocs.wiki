@@ -11,6 +11,7 @@
   - [Foundation account](#foundation-account)
   - [Engineering Fund (EF)](#engineering-fund-ef)
   - [Lockheed Martin (LMT) account](#lockheed-martin-lmt-account)
+  - [Punchout vendors](#punchout-vendors)
 - [Off-campus bank account (AstroBank)](#off-campus-bank-account-astro-bank)
 
 
@@ -109,6 +110,45 @@ Internally, it is an operating ENG fund just like an Engineering Fund, but they 
 **No Amazon reimbursements,** but direct spend is fine.
 **$10 minimum to be reimbursed.**
 There are travel per diem rules so don't do it. Just do reimbursement.
+
+## Punchout vendors
+These are basically the "premium" vendors that VT has deals with for faster/cheaper shipping and no sales tax:
+- Amazon
+- Apple
+- McMaster-Carr
+- Fastenal
+- Grainger
+- Lowe's
+- B&H
+- COWG
+- CompleteBook
+- Daly
+- Dell
+- DigiKey
+- GuyBrown
+- Supply Room Companies
+- Technology Integration Group
+- America To Go
+- Capital Tristate
+- Ferguson
+- MSC
+- SE
+- Airgas
+- Biorad
+- Department Of Transportation
+- Fisher Scientific
+- Genesee Scientific
+- Henry Schein
+- IDT
+- Medline
+- Neta Scientific
+- Qiagen
+- Millipore Sigma
+- Spectrum
+- Thomas Scientific
+- USA Scientific
+- VWR
+- Cell Signaling Technology
 
 # Off-campus bank account (AstroBank)
 In the summer of 2023, Student Affairs informed the team of pending donations. To receive, we needed to open a bank account for our organization. We registered an EIN number and opened an account with Wells Fargo in October. By December, the funds had been transferred.
