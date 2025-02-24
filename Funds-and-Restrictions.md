@@ -132,7 +132,7 @@ This is the biggest fundraising event that VT hosts. The goal is to get as many 
   - and more (any other new ideas put here)
 
 - Things That Worked: 
-  - Ask Henry and admin
+  - Reached out to family and acquaintances 
 
 - Things That Didn't: 
-  - Fill out later
+  - N/A
