@@ -3,8 +3,8 @@ I'm pretty sure this is exactly like [the Foundation account](#foundation-accoun
 
 It's more difficult with LMT especially reimbursement.
 
-Internally, it is an operating ENG fund just like an Engineering Fund, but they wanted it to apply to things like team shirts. Behind the scenes, they spend it with a department fund and then use the LMT to reimburse to the department fund.
+Internally, it is an operating ENG fund just like the Engineering Fund, but they wanted it to apply to things like team shirts. Behind the scenes, they spend it with a department fund and then use the LMT to reimburse to the department fund.
 
-**No Amazon reimbursements,** but direct spend is fine.
-**$10 minimum to be reimbursed.**
-There are travel per diem rules so don't do it. Just do reimbursement.
+**No Amazon reimbursements,** but direct spending is fine. Do note that there is a **$10 minimum to be reimbursed.** 
+
+**Specific to travel spending**, there are a lot of per diem (each person has a daily/trip-long budget for food and personal expenditures) rules tied to this fund so don't do it, just do reimbursement to save the headache. 
