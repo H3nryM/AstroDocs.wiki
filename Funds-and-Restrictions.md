@@ -22,9 +22,9 @@ To understand the content on this page, you should be on admin and thus have ac
 |:-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |EOF       |❌|✔️|✔️|✔️|✓|✔️|❌|❌|❌|❌|❌|❌|❌|
 |LNF       |❌|✔️|❌|❌|❌|❌|❌|✔️|✔️|✔️|❌|❌|✔️|
-|Foundation|❌|❌|✔️|✔️|✓|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
-|EF        |✔️|✔️|✔️|✔️|✔️|❔|❌|❌|❌|❌|❌|❌|❌|
-|LMT       |✔️|❌|✔️|✔️|✓|✓|❌|✔️|✔️|✔️|✓|✓|✔️|
+|Foundation|❌|❌|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
+|EF        |✔️|✔️|✔️|✔️|✔️|✔️|❌|❌|❌|❌|❌|❌|❌|
+|LMT       |✔️|❌|✔️|✔️|✔️|✔️|❌|✔️|✔️|✔️|✔️|✔️|✔️|
 |AstroBank |✔️|❌|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|✔️|
 
 **Legend**
@@ -101,6 +101,14 @@ To directly spend, use the AOE order form linked in [this document](https://docs
 
 ## Lockheed Martin (LMT) account
 I'm pretty sure this is exactly like [the Foundation account](#foundation-account) except we can also direct spend using the aforementioned AOE order form, which can be found [here](https://docs.google.com/document/d/1VHorDjMUVdLjT5ey_PK5c0baPrG4aWAdEA4mAqFWHnE/edit). Note that the direct spend for travel is the same (i.e. it can only prepay registration, airfare, and some specific rental cars).
+
+It's more difficult with LMT especially reimbursement.
+
+Internally, it is an operating ENG fund just like an Engineering Fund, but they wanted it to apply to things like team shirts. Behind the scenes, they spend it with a department fund and then use the LMT to reimburse to the department fund.
+
+**No Amazon reimbursements,** but direct spend is fine.
+**$10 minimum to be reimbursed.**
+There are travel per diem rules so don't do it. Just do reimbursement.
 
 # Off-campus bank account (AstroBank)
 In the summer of 2023, Student Affairs informed the team of pending donations. To receive, we needed to open a bank account for our organization. We registered an EIN number and opened an account with Wells Fargo in October. By December, the funds had been transferred.
