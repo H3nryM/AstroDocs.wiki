@@ -5,7 +5,7 @@
 - [Prerequisites](#prerequisites)
 - [Overview](#overview)
 - [Student Engineers' Council (SEC)](#student-engineers-council-sec)
-  - [Engineering Organization Fund (EOF)](#engineering-organization-fund-eof)
+  - [[Engineering Organization Fund (EOF)]]
   - [Lynn Nystrom Fund (LNF)](#lynn-nystrom-fund-lnf)
 - [Aerospace and Ocean Engineering (AOE) Department](#aerospace-and-ocean-engineering-aoe-department)
   - [Foundation account](#foundation-account)
