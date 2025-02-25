@@ -148,7 +148,7 @@
 - [[Outreach Advice]]
 - [[PD Advice]]
 ### [[Money]]
-- [[Funds and Restrictions]]
+- [[Overview of Relevant VT Bodies and Fund Information]]
   - [[Engineering Organization Fund (EOF)]]
   - [[Lynn Nystrom Fund (LNF)]]
   - [[Foundation Account]]
