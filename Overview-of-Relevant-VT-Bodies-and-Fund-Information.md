@@ -1,19 +1,4 @@
-<h2 align="center">Objective: To document all funds and their restrictions in one place.</h>
-
 ***
-### Contents
-- [Prerequisites](#prerequisites)
-- [Overview of Fund Information](#overview-of-Fund-Information)
-- [Student Engineers' Council (SEC)](#student-engineers-council-sec)
-  - [[Engineering Organization Fund (EOF)]]
-  - [[Lynn Nystrom Fund (LNF)]]
-- [Aerospace and Ocean Engineering (AOE) Department](#aerospace-and-ocean-engineering-aoe-department)
-  - [[Foundation account]]
-  - [[Engineering Fund (EF)]]
-  - [[Lockheed Martin Fund (LMT)]]
-  - [Punchout vendors](#punchout-vendors)
-- [[AstroBank]]
-
 
 # Prerequisites
 To understand the content on this page, you should be on admin and thus have access to the private [Resources folder](https://drive.google.com/drive/u/0/folders/1zaRPYj_Ak4goBTJT5B5RnEE38wrqAOLV).
