@@ -55,40 +55,9 @@ These are basically the "premium" vendors that VT has deals with for faster/chea
 
 To be crystal clear, the university has deals that benefit us with hundreds of other vendors as well. These are just the extra special ones.
 
-- Amazon
-- Apple
-- McMaster-Carr
-- Fastenal
-- Grainger
-- Lowe's
-- B&H
-- COWG
-- CompleteBook
-- Daly
-- Dell
-- DigiKey
-- GuyBrown
-- Supply Room Companies
-- Technology Integration Group
-- America To Go
-- Capital Tristate
-- Ferguson
-- MSC
-- SE
-- Airgas
-- Biorad
-- Department Of Transportation
-- Fisher Scientific
-- Genesee Scientific
-- Henry Schein
-- IDT
-- Medline
-- Neta Scientific
-- Qiagen
-- Millipore Sigma
-- Spectrum
-- Thomas Scientific
-- USA Scientific
-- VWR
-- Cell Signaling Technology
 
+
+![Punchout Vendors](https://github.com/user-attachments/assets/a530bb76-ca64-45c8-8a65-be1de372aa5f)
+
+
+## To view a complete list please click here.
