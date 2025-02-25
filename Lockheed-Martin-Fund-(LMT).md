@@ -7,4 +7,4 @@ Internally, it is an operating ENG fund just like the Engineering Fund, but they
 
 **No Amazon reimbursements,** but direct spending is fine. Do note that there is a **$10 minimum to be reimbursed.** 
 
-**Specific to travel spending**: there are a lot of per diem (each person has a daily/trip-long budget for food and personal expenditures) rules tied to this fund so don't do it, just do reimbursement to save the headache. 
+**Specific to travel spending**: there are a lot of per diem (each person has a daily/trip-long budget for food and personal expenditures) rules tied to this fund so don't do it, just do reimbursement to save the headache. Just make sure that you have receipts of everything that happened, and the best rule of thumb is the fewer receipts, the better. 
