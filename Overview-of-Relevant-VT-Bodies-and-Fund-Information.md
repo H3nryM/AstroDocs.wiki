@@ -45,7 +45,7 @@ Historically, they had a funding packet, a PDF filled with all the need-to-know 
 
 
 # Aerospace and Ocean Engineering (AOE) Department
-The AOE Financial Services Coordinator (FSC), Erin, is your main point of contact with the AOE department funds. She is your biggest advocate! Her email address is on [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm) in the Resources folder.
+The AOE Financial Services Coordinator (FSC), Erin, is your main point of contact with the AOE department funds, which are the (Engineering)[[Engineering Fee (EF)]], Foundation, and Lockheed funds.  She is your biggest advocate! Her email address is on [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm) in the Resources folder.
 
 
 ## Punchout Vendors
