@@ -45,7 +45,9 @@ Historically, they had a funding packet, a PDF filled with all the need-to-know 
 
 
 # Aerospace and Ocean Engineering (AOE) Department
-The AOE Financial Services Coordinator (FSC), Erin, is your main point of contact with the AOE department funds, which are the (Engineering)[[Engineering Fee (EF)]], Foundation, and Lockheed funds.  She is your biggest advocate! Her email address is on [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm) in the Resources folder.
+The AOE Financial Services Coordinator (FSC), Erin, is your main point of contact with the AOE department funds, which are the [Engineering](https://github.com/VTAstrobotics/Documentation/wiki/Engineering-Fund-%28EF%29), [Foundation](https://github.com/VTAstrobotics/Documentation/wiki/Foundation-Account), and [Lockheed](https://github.com/VTAstrobotics/Documentation/wiki/Lockheed-Martin-Fund-%28LMT%29) funds. She is your biggest advocate! Her email address is on [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm) in the Resources folder.
+
+Also, when planning for any travel, you will need to meet with her and Lisa (who handles all travel and is also really nice!) to discuss your plans, such as what fund money you will use, how much travelers will have for food, etc. These meetings are really quick (less than an hour) and serve to make sure that we are on the right track. Her contact info can also be found on [this document](https://docs.google.com/document/d/1CMIFU8cilqnxigSZWTjB6oY2LhHCsBPKlnxR9udn_Ok/edit#heading=h.27au0avhievm) in the Resources folder.
 
 
 ## Punchout Vendors
