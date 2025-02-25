@@ -6,13 +6,13 @@
 - [Overview](#overview)
 - [Student Engineers' Council (SEC)](#student-engineers-council-sec)
   - [[Engineering Organization Fund (EOF)]]
-  - [Lynn Nystrom Fund (LNF)](#lynn-nystrom-fund-lnf)
+  - [[Lynn Nystrom Fund (LNF)]]
 - [Aerospace and Ocean Engineering (AOE) Department](#aerospace-and-ocean-engineering-aoe-department)
-  - [Foundation account](#foundation-account)
-  - [Engineering Fund (EF)](#engineering-fund-ef)
-  - [Lockheed Martin (LMT) account](#lockheed-martin-lmt-account)
+  - [[Foundation account]]
+  - [[Engineering Fund (EF)]]
+  - [[Lockheed Martin Fund (LMT)]]
   - [Punchout vendors](#punchout-vendors)
-- [Off-campus bank account (AstroBank)](#off-campus-bank-account-astro-bank)
+- [[AstroBank]]
 
 
 # Prerequisites
