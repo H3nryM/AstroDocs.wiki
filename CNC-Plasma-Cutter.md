@@ -151,3 +151,9 @@ If you get some message about an Ohm sensor error or Ohmic sensor fault somethin
 - One last thing is the tool head is actually held on by some magnets. You can sort of twist the whole thing off. This will expose a place where the sensor bridges between the tool head and the rest of the machine. This area may need some cleaning, for which I use a wire brush.
 
 If you get some kind of a crash error, I have only found that this can be resolved by restarting and retrying.
+
+If your G-code is generating strangely, double check in Dynatorch Converter that you are set to `Plasma Conversion` mode. Another team, I think FSAE, likes to use `Kerf Compensation`, but we've found it better to compensate for the kerf in SolidWorks.
+
+![image](https://github.com/user-attachments/assets/1e897226-c30e-45f6-81ff-5e2ffb760dde)
+![image](https://github.com/user-attachments/assets/dab0caed-037a-46c8-a3db-c6f2463496f2)
+
