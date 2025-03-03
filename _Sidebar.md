@@ -70,6 +70,7 @@
   - [[Intro to ANSYS]]
   - [[Design Calculations Guidelines]]
   - [[FEA Standards]]
+  - [[Creating an URDF]]
 
 ### [[Manufacturing]]
 - [[Ware Lab]]    
