@@ -28,6 +28,11 @@ If it isn't already in the repository, clone it.
 git clone https://github.com/xiaoming-sun6/sw2urdf_ros2.git
 ```
 
+Install dependencies:
+```sh
+cd sw2urdf_ros2; pip3 install -r requirements.txt; cd ..
+```
+
 ### Convert to ROS2
 Add your ROS1 package to the container. You can drag and drop on Windows or use `docker cp` on Linux.
 
