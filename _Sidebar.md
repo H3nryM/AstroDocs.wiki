@@ -117,6 +117,7 @@
 - [[Intel RealSense D435i cameras compatibility issues with Jetson Orin Nano]]
 - [[MicroROS]]
 - [[Onboard Computer Setup]]
+- [[URDF to RViZ]]
 
 ### [[Marketing]]
 - [[Social Media]]
@@ -148,6 +149,7 @@
 - [[PMP Advice]]
 - [[Outreach Advice]]
 - [[PD Advice]]
+
 ### [[Money]]
 - [[Overview of Relevant VT Bodies and Fund Information]]
   - [[Engineering Organization Fund (EOF)]]
