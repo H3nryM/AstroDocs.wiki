@@ -12,6 +12,7 @@
   - [USB devices in dev container](#usb-devices-in-dev-container)
     - [Windows USB setup](#windows-usb-setup)
     - [Linux USB setup](#linux-usb-setup)
+  - [UIs in dev container](#uis-in-dev-container)
   - [How to get a working VM](#how-to-get-a-working-vm)
 - [What is all this stuff?](#what-is-all-this-stuff)
   - [Why Linux](#why-linux)
@@ -88,6 +89,24 @@ Now, follow [these instructions](https://learn.microsoft.com/en-us/windows/wsl/c
 
 ### Linux USB setup
 If you have a Linux host, you don't need to do anything. The `devcontainer.json` file should start the container with the appropriate flags to share USB devices.
+
+## UIs in dev container
+### Windows UI setup
+[Download VcXsrv](https://sourceforge.net/projects/vcxsrv/) or another Windows X server. Install.
+
+Run `XLaunch` to set up your configurations, and ensure the following:
+- Display Settings: Select "Multiple windows" and click "Next".
+- Client Startup: Select "Start no client" and click "Next".
+- Extra Settings: Check "Disable access control" and click "Next".
+- Finish Configuration: Click "Finish" to start the X server with the selected settings.
+
+### Linux UI setup
+Run in terminal
+
+```sh
+sudo apt update && sudo apt install -y xhost
+xhost +local:root
+```
 
 ## How to get a working VM
 *Optional:* This software lets you run other operating systems on top of your current one and tricks them into thinking they're a real computer.
