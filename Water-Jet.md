@@ -63,6 +63,13 @@ In addition, there is a second, white handle that supplies water to the water je
 ## Abrasive setup
 Look into the abrasive hopper to see how much material is in it. If you need more, [load the abrasive hopper](#load-the-abrasive). If not, [seal the abrasive hopper](#seal-the-hopper).
 
+> How do I know if I need more?
+Simple. Is it filled to the top (with a little room to seal it, of course)? If yes, then you don't need more. Otherwise, fill it.
+
+**If the abrasive gets low** (not even empty), **you will damage the machine.**
+
+During long cuts, stop it and refill it. It's so easy to stop and restart, there is no excuse. Read "a long cut" here as over an hour of machine time since last filled. To stop, push the stop button or space bar. To restart it, it's something like `Cutting->Cut from a point` and then just click where you want to start. I always wait until it finishes the feature and then restart it on the next travel line.
+
 ### Load the abrasive
 First, note that you are using a bag of garnet on the sign-in sheet.
 
