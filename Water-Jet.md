@@ -31,7 +31,9 @@ Consider watching [my video walkthrough](https://youtu.be/7DNuODGEeWE) on YouTub
 ## Booking time
 The water jet, currently, is subject to reservations shown on [this calendar](https://outlook.office365.com/calendar/published/e269c2b152cc4793a4a2d3c7a3c707a4@vt.edu/0423b449bd51496cb0b83fcbb9ce54ea9872188882869202095/calendar.html).
 
-To make a reservation, email the AEDL manager, [Bob Schoner](https://www.aoe.vt.edu/people/staff/bob-schoner.html) (bschoner56@vt.edu) with the Ware Lab manager [Dewey Spangler](https://eng.vt.edu/about/biographies/dewey-spangler.html) (spangler@vt.edu) and Ware Lab assistant manager [Phillip Ratcliff](https://eng.vt.edu/about/biographies/phillip-ratcliff.html) (pratclif@vt.edu) cc'd. The email should just be a day and time window that is available on [the calendar](https://outlook.office365.com/calendar/published/e269c2b152cc4793a4a2d3c7a3c707a4@vt.edu/0423b449bd51496cb0b83fcbb9ce54ea9872188882869202095/calendar.html).
+To make a reservation, email the AEDL manager, [Bob Schoner](https://www.aoe.vt.edu/people/staff/bob-schoner.html) (bschoner56@vt.edu) with the Ware Lab manager [Dewey Spangler](https://eng.vt.edu/about/biographies/dewey-spangler.html) (spangler@vt.edu) and Ware Lab assistant manager [Phillip Ratcliff](https://eng.vt.edu/about/biographies/phillip-ratcliff.html) (pratclif@vt.edu) cc'd. The email should just be a day and time window that is available on [the calendar](https://outlook.office365.com/calendar/published/e269c2b152cc4793a4a2d3c7a3c707a4@vt.edu/0423b449bd51496cb0b83fcbb9ce54ea9872188882869202095/calendar.html). It should also include the type of material you are cutting, grade and thickness. 
+
+Example: 0.125" 6061 Aluminum.
 
 ## Stuff to bring
 - Your water jet badge
@@ -40,80 +42,73 @@ To make a reservation, email the AEDL manager, [Bob Schoner](https://www.aoe.vt.
 - Flash drive with your DXF(s) **(know the units that it was/they were exported in)**
 
 # Setup
-First, sign in on the sign-in sheet.
+First, sign in on the sign-in sheet. Located near the electrical panel.
 
 ## Machine setup
 
-To power on the machine, reference [the aforementioned training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link) **BUT DO NOT DO STEP 6.** Also, notice that a new water valve was added at the bottom (it's much easier to reach). The air valve to the machine is on the right.
+To power on the machine, follow the steps below:
 
-<details>
-  <summary>Reproduced steps without pictures</summary>
+> You can reference [the aforementioned training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link), but it may be out of date. **DO NOT DO STEP 6.** 
 
+### Steps:
 1. Raise the (upper left) switch to the ON position.
 2. Raise the (lower left) switch to the ON position.
 3. Turn the (upper right) switch to the ON position. Please turn it carefully because it is already breaking from students turning it past the ON position.
 4. Turn the switch on the back of the water jet to the ON position.
-5. Turn the water and air valves to the OPEN position.
+5. Turn the water and air valve to the OPEN position.
+
+<img src="https://i.imgur.com/nOo6ehc.png" width=75% height=75%>
 
 ***
-</details>
-
-In addition, there is a second, white handle that supplies water to the water jet. This must be turned on our the very expensive pump will be damaged.
 
 ## Abrasive setup
-Look into the abrasive hopper to see how much material is in it. If you need more, [load the abrasive hopper](#load-the-abrasive). If not, [seal the abrasive hopper](#seal-the-hopper).
+1. Look into the abrasive hopper to see how much material is in it. If you need more, [load the abrasive hopper](#load-the-abrasive). If not, [seal the abrasive hopper](#seal-the-hopper).
+
+> Note: If the abrasive gets **low** (not even empty), **you will damage the machine.**
 
 > How do I know if I need more?
 Simple. Is it filled to the top (with a little room to seal it, of course)? If yes, then you don't need more. Otherwise, fill it.
 
-**If the abrasive gets low** (not even empty), **you will damage the machine.**
-
-During long cuts, stop it and refill it. It's so easy to stop and restart, there is no excuse. Read "a long cut" here as over an hour of machine time since last filled. To stop, push the stop button or space bar. To restart it, it's something like `Cutting->Cut from a point` and then just click where you want to start. I always wait until it finishes the feature and then restart it on the next travel line.
+> During long cuts, stop it and refill it. It's so easy to stop and restart, there is no excuse. Read "a long cut" here as over an hour of machine time since last filled. To stop and start a program mid cut, refer to the [cutting](#cutting) section.
 
 ### Load the abrasive
-First, note that you are using a bag of garnet on the sign-in sheet.
+1. First, note that you are using a bag of garnet on the sign-in sheet.
 
-If the hopper is sealed, turn the air valve to depressurize it. Hold the lid by its handle so it doesn't fall.
+2. If the hopper is sealed, turn the air valve to depressurize it. Hold the lid by its handle so it doesn't fall.
 
-Pour a bag of garnet into the hopper. They are currently in a pile in the corner. Since they are 55 lbs each, you could put one on the rolling chair to help you. **If you overfill the hopper, you will have a bad time.** Be careful to fill it with enough room to seal it.
+3. Pour a bag of garnet into the hopper. They are currently in a pile in the corner. Since they are 55 lbs each, you could put one on the rolling chair to help you. **If you overfill the hopper, you will have a bad time.** Be careful to fill it with enough room to seal it.
 
-Brush any excess garnet from the top into the hopper.
+4. Brush any excess garnet from the top into the hopper.
 
 ### Seal the hopper
-Lift the lid by its handle. Shake or brush any remaining garnet off of it, otherwise you will not get a good seal.
+1. Lift the lid by its handle. Shake or brush any remaining garnet off of it, otherwise you will not get a good seal.
 
-With the lid centered at the top, turn the air valve back on to pressurize the hopper.
+2. With the lid centered at the top, turn the air valve back on to pressurize the hopper.
 
 ## FlowPATH
-Plug in your flash drive to the computer with your DXF files. Ideally, they should have the units that they were exported in their file name.
+1. Plug in your flash drive to the computer with your DXF files. Ideally, they should have the units that they were exported in their file name.
 
-Launch FlowPATH.
+2. Launch FlowPATH.
 
-<details>
-  <summary>Changing units</summary>
+> > Note: Since the machine operates in imperial units (i.e. inches), if your DXF was exported in SI units (i.e. centimeters), you will need to convert them.
 
-Since the machine operates in imperial units (i.e. inches), if your DXF was exported in SI units (i.e. centimeters), you will need to convert them.
+3. Before you open the DXF file, select the right system of units (Imperial or SI) by choosing "Inch" or "Millimeter" in the bottom left corner of FlowPATH. For example, if your DXF was exported in centimeters, select "Millimeter".
 
-Before you open the DXF file, select the right system of units (Imperial or SI) by choosing "Inch" or "Millimeter" in the bottom left corner of FlowPATH. For example, if your DXF was exported in centimeters, select "Millimeter".
+4. Open your DXF using `File -> Open`. It is now being interpreted in whatever unit you selected. 
 
-Open your DXF using `File -> Open`. It is now being interpreted in whatever unit you selected. So, to continue the example, if my part is 30 cm long, it is now reading as 30 mm long.
+> > Note: To scale a dxf select all of the lines in your part. You can click and drag a box around it or click on the button at the top of FlowPATH that selects all cut lines. Now, at the right side of your screen, select "Scale by factor" and enter your factor. 
 
-Change the unit back to Imperial by selecting "Inch" in the bottom left corner of FlowPATH. So my part is now displayed at 1.18 inches long.
+5. Move your DXF onto the grid. This represents the water jet's bed, where the bottom left corner will be your user-defined home position. Therefore, it would be a good idea to keep your part near this point so you will have an easy time finding a home position, but give a small amount of room because the path will automatically generate a lead-in. If you place your part too close, the lead-in might go off of the table (at least, according to your future zero).
 
-Select all of the lines in your part. You can click and drag a box around it or click on the button at the top of FlowPATH that selects all cut lines. Now, at the right side of your screen, select "Scale by factor" and enter your factor. Since there are 10 millimeters in a centimeter, I would use 10. My example part is now shown at 11.8 inches (30 cm!) long.
+6. Select all cut lines using the button at the top of the screen. Then, choose the intensity of cut by clicking a preset at the bottom left. I used magenta (80) for 1/16" and 1/8" 6061 aluminum.
 
-***
-</details>
+7. Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen.
 
-Open your DXF using `File -> Open`.
+> > Note: To change the side of the line the path is cutting
 
-Move your DXF onto the grid. This represents the water jet's bed, where the bottom left corner will be your user-defined home position. Therefore, it would be a good idea to keep your part near this point so you will have an easy time finding a home position, but give a small amount of room because the path will automatically generate a lead-in. If you place your part too close, the lead-in might go off of the table (at least, according to your future zero).
+> > Note: To change the direction of the lead in
 
-Select all cut lines using the button at the top of the screen. Then, choose the intensity of cut by clicking a preset at the bottom left. I used magenta (80) for 1/16" and 1/8" 6061 aluminum.
-
-Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen.
-
-Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
+8. Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
 
 ## FlowCUT
 Launch FlowCUT and open your path (`.ord` file).
@@ -141,11 +136,13 @@ Put on the required PPE:
 - Gloves
 - Respirator (if cutting composites)
 
-Note: Make sure pressure is set to 50 psi MAX or 15 psi MIN.
+Note: Make sure pressure is set to 50 psi MAX or 15 psi MIN. 
+
+To adjust the pressure, adjust the knob on the pump itself. Ensure the pump is running as you do this.
 
 While it's cutting, monitor the machine. If anything goes wrong, **spacebar is your stop button.** You can also press either of the two big red emergency stop buttons (one on the machine, one on the computer).
 
-Click the play button to begin cutting. Recall that spacebar is your stop button.
+To restart it, it's something like `Cutting->Cut from a point` and then just click where you want to start. I always wait until it finishes the feature and then restart it on the next travel line.
 
 # Postprocessing
 Use the hose to wash the abrasive material right off.
