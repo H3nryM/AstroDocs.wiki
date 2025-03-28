@@ -104,11 +104,13 @@ Simple. Is it filled to the top (with a little room to seal it, of course)? If y
 
 7. Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen.
 
-> > Note: To change the side of the line the path is cutting
+> > Note: To change the side of the line the path is cutting, go to `Preprocess -> Auto Path Settings`. Then switch offset type.
 
-> > Note: To change the direction of the lead in
+> > Note: To change the direction of the lead in go to  `Lead-in/lead-out properties` on the left toolbar. Change the lead-in angle, +/- 180 will reverse the current direction.
 
 8. Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
+
+<img src="https://i.imgur.com/elh4dry.png" width=75% height=75%>
 
 ## FlowCUT
 Launch FlowCUT and open your path (`.ord` file).
