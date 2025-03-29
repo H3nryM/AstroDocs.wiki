@@ -3,7 +3,7 @@
 ***
 ### Contents
 - [Prerequisites](#prerequisites)
-- [Before you go](#before-you-go)
+- [Before you go to the AEDL](#before-you-go-to-the-AEDL)
   - [Booking time](#booking-time)
   - [Stuff to bring](#stuff-to-bring)
 - [Setup](#setup)
@@ -21,7 +21,7 @@ Consider watching [my video walkthrough](https://youtu.be/7DNuODGEeWE) on YouTub
 
 ***
 
-# Before you go
+# Before you go to the AEDL
 ## Booking time
 The water jet, currently, is subject to reservations shown on [this calendar](https://outlook.office365.com/calendar/published/e269c2b152cc4793a4a2d3c7a3c707a4@vt.edu/0423b449bd51496cb0b83fcbb9ce54ea9872188882869202095/calendar.html).
 
