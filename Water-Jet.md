@@ -21,7 +21,7 @@
 ***
 
 # Prerequisites
-    You must be Ware Lab machine shop certified (preferably Hurco too). Then, you may be trained and approved to use the water jet.
+You must be Ware Lab machine shop certified (preferably Hurco too). Then, you may be trained and approved to use the water jet.
 
 Once you are given access to the FLOW water jet, refer to this page to help remember how to use it.
 
