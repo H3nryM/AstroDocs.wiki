@@ -18,6 +18,8 @@
 - [Shutting down](#shutting-down)
 - [Tips](#tips)
 
+***
+
 # Prerequisites
 You must be Ware Lab machine shop certified (preferably Hurco too). Then, you may be trained and approved to use the water jet.
 
@@ -26,6 +28,8 @@ Once you are given access to the FLOW water jet, refer to this page to help reme
 Also, there is a [training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link) that this page expands upon.
 
 Consider watching [my video walkthrough](https://youtu.be/7DNuODGEeWE) on YouTube. It does not show a lot of the setup, so you will still need this document.
+
+***
 
 # Before you go
 ## Booking time
@@ -38,24 +42,20 @@ Example: 0.125" 6061 Aluminum.
 ## Stuff to bring
 - Your water jet badge
 - Safety glasses
-- Material to cut
+- Material to cut (handle with gloves)
 - Flash drive with your DXF(s) **(know the units that it was/they were exported in)**
 
+***
+
 # Setup
-First, sign in on the sign-in sheet. Located near the electrical panel.
-
-## Machine setup
-
-To power on the machine, follow the steps below:
-
 > You can reference [the aforementioned training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link), but it may be out of date. **DO NOT DO STEP 6.** 
 
-### Steps:
-1. Raise the (upper left) switch to the ON position.
-2. Raise the (lower left) switch to the ON position.
+First, sign in on the sign-in sheet. Located near the electrical panel.
+1. Raise the (upper left) switch to the ON position. (Do not turn OFF after use, this remains ON)
+2. Raise the (lower left) switch to the ON position. (Do not turn OFF after use, this remains ON)
 3. Turn the (upper right) switch to the ON position. Please turn it carefully because it is already breaking from students turning it past the ON position.
 4. Turn the switch on the back of the water jet to the ON position.
-5. Turn the water and air valve to the OPEN position.
+5. Turn the water and air valve to the OPEN position. (Do not turn the **air** valve OFF after use, this remains ON)
 
 <img src="https://i.imgur.com/nOo6ehc.png" width=75% height=75%>
 
@@ -67,16 +67,20 @@ To power on the machine, follow the steps below:
 > Note: If the abrasive gets **low** (not even empty), **you will damage the machine.**
 
 > How do I know if I need more?
-Simple. Is it filled to the top (with a little room to seal it, of course)? If yes, then you don't need more. Otherwise, fill it.
+Simple. Is it filled almost to the top (leave 3" from the top)? If yes, then you don't need more. Otherwise, fill it.
 
-> During long cuts, stop it and refill it. It's so easy to stop and restart, there is no excuse. Read "a long cut" here as over an hour of machine time since last filled. To stop and start a program mid cut, refer to the [cutting](#cutting) section.
+> During long cuts (> 1hr), stop it and refill it. It's so easy to stop and restart, there is no excuse. To stop and start a program mid cut, refer to the [cutting](#cutting) section.
 
 ### Load the abrasive
 1. First, note that you are using a bag of garnet on the sign-in sheet.
 
 2. If the hopper is sealed, turn the air valve to depressurize it. Hold the lid by its handle so it doesn't fall.
 
-3. Pour a bag of garnet into the hopper. They are currently in a pile in the corner. Since they are 55 lbs each, you could put one on the rolling chair to help you. **If you overfill the hopper, you will have a bad time.** Be careful to fill it with enough room to seal it.
+3. Pour a bag of garnet into the hopper. They are currently in a pile in the corner. 
+
+> Note: Make sure to use the garnet is poured through the screen to prevent clogging.
+
+> Note: Since they are 55 lbs each, you could put one on the rolling chair to help you. **If you overfill the hopper, you will have a bad time.** Be careful to fill it with enough room to seal it.
 
 4. Brush any excess garnet from the top into the hopper.
 
@@ -85,30 +89,49 @@ Simple. Is it filled to the top (with a little room to seal it, of course)? If y
 
 2. With the lid centered at the top, turn the air valve back on to pressurize the hopper.
 
+<img src="https://i.imgur.com/yZ9gbn4.png" width=33% height=33%>
+
+***
+
 ## FlowPATH
+
+> The official documentation can be found here: [FlowPATH Manual](https://drive.google.com/file/d/13osQ3uKPY7iCbOlPZpHOg0VRppebwCK5/view?usp=drive_link)
+
 1. Plug in your flash drive to the computer with your DXF files. Ideally, they should have the units that they were exported in their file name.
 
 2. Launch FlowPATH.
 
-> > Note: Since the machine operates in imperial units (i.e. inches), if your DXF was exported in SI units (i.e. centimeters), you will need to convert them.
+3. Before you open the DXF file, select the right system of units (Imperial or SI) by choosing "Inch" or "Millimeter" in the bottom left corner of FlowPATH (reference figure below).
 
-3. Before you open the DXF file, select the right system of units (Imperial or SI) by choosing "Inch" or "Millimeter" in the bottom left corner of FlowPATH. For example, if your DXF was exported in centimeters, select "Millimeter".
+4. Open your DXF using `File -> Open`. It is now being interpreted in whatever unit you selected. If your DXF was exported in centimeters, you will need to select "Millimeter" and then scale accordingly
 
-4. Open your DXF using `File -> Open`. It is now being interpreted in whatever unit you selected. 
+> Note: To scale a dxf select all of the lines in your part. You can click and drag a box around it or click on the button at the top of FlowPATH that selects all cut lines. Now, at the right side of your screen, select "Scale by factor" and enter your factor. 
 
-> > Note: To scale a dxf select all of the lines in your part. You can click and drag a box around it or click on the button at the top of FlowPATH that selects all cut lines. Now, at the right side of your screen, select "Scale by factor" and enter your factor. 
+5. Understand the workspace lines.
+* The red-dotted square is the maximum cutting area (i.e. the table size ~51x51”).
+* The white grid squares (2”x 2”) represent the current coordinate system. **Bottom left is (0,0)**
+* Solid lines are cut paths (various colors)
+* Blue dotted lines are transverse (non-cutting) paths
 
-5. Move your DXF onto the grid. This represents the water jet's bed, where the bottom left corner will be your user-defined home position. Therefore, it would be a good idea to keep your part near this point so you will have an easy time finding a home position, but give a small amount of room because the path will automatically generate a lead-in. If you place your part too close, the lead-in might go off of the table (at least, according to your future zero).
+6. Select all (Ctrl+A) and move (right menu bar) the part model to bottom left corner of white grid with ~0.1-0.25” of clearance along X and Y axes. 
 
-6. Select all cut lines using the button at the top of the screen. Then, choose the intensity of cut by clicking a preset at the bottom left. I used magenta (80) for 1/16" and 1/8" 6061 aluminum.
+> Note: You will need to follow the instructions in the command window after selecting the command
 
-7. Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen.
+7. Delete all unnecessary lines and comments imported with the .dxf.
 
-> > Note: To change the side of the line the path is cutting, go to `Preprocess -> Auto Path Settings`. Then switch offset type.
+8. OPTIONAL:  For small, thin, or long parts, tabs should be added to ensure the parts don’t deflect while being cut, rotate upward into the trajectory of the cutting nozzle, or fall into the catch tank.  If in doubt, always add tabs to the part to prevent expensive machine damage.  Add tabs to your part by first clicking on the Draw Tab Lines icon, then the Snap Nearest icon on the left hand side of the screen.
+* Click along an outside edge to place the tab, and make sure that the tab is facing the proper direction 
+* If the color of the tab cut lines are not consistent with all other cut lines, the following section on adjusting cutting speeds will correct this
 
-> > Note: To change the direction of the lead in go to  `Lead-in/lead-out properties` on the left toolbar. Change the lead-in angle, +/- 180 will reverse the current direction.
+9. Select all cut lines using the button at the top of the screen. Then, choose the intensity of cut by clicking a preset at the bottom left. I used magenta (80) for 1/16" and 1/8" 6061 aluminum.
 
-8. Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
+10. Select all cut lines again, This time, click the AutoPath (AP) button on the right side of the screen.
+
+> Note: To change the side of the line the path is cutting, go to `Preprocess -> Auto Path Settings`. Then switch offset type.
+
+> Note: To change the direction of the lead in go to  `Lead-in/lead-out properties` on the left toolbar. Change the lead-in angle, +/- 180 will reverse the current direction.
+
+11. Export (`Ctrl + E` or `File -> Export Path As...`) your path as a `.ord` file. Save to either the `Desktop -> Astro` folder or to your flash drive. The upside of saving to the desktop is that you can unplug your flash drive and the file will probably be there next time for anyone to use. The downside is that someone might delete it.
 
 <img src="https://i.imgur.com/elh4dry.png" width=75% height=75%>
 
