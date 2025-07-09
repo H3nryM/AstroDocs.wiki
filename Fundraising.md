@@ -1,0 +1,3 @@
+If you want to be able to keep the club running, buy the things you need to buy, and go to all of the competitions you want, you need to have funding. This is one of the roles of the person in charge of **company outreach**.
+
+Specific to on-campus fundraising...

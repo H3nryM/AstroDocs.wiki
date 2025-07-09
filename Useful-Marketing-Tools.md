@@ -1,0 +1,1 @@
+[QR Code Generator](https://www.qr-code-generator.com/)
