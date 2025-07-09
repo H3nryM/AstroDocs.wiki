@@ -60,4 +60,4 @@ To be crystal clear, the university has deals that benefit us with hundreds of o
 ![Punchout Vendors](https://github.com/user-attachments/assets/a530bb76-ca64-45c8-8a65-be1de372aa5f)
 
 
-## To view a complete list please click here.
+
