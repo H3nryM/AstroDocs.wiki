@@ -18,8 +18,6 @@
 - [Shutting down](#shutting-down)
 - [Tips](#tips)
 
-***
-
 # Prerequisites
 You must be Ware Lab machine shop certified (preferably Hurco too). Then, you may be trained and approved to use the water jet.
 
@@ -28,8 +26,6 @@ Once you are given access to the FLOW water jet, refer to this page to help reme
 Also, there is a [training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link) that this page expands upon.
 
 Consider watching [my video walkthrough](https://youtu.be/7DNuODGEeWE) on YouTube. It does not show a lot of the setup, so you will still need this document.
-
-***
 
 # Before you go
 ## Booking time
@@ -45,8 +41,6 @@ Example: 0.125" 6061 Aluminum.
 - Material to cut (handle with gloves)
 - Flash drive with your DXF(s) **(know the units that it was/they were exported in)**
 
-***
-
 # Setup
 > You can reference [the aforementioned training manual by other Ware Lab teams](https://docs.google.com/document/d/1pr9Ws_DVR7j11u15VdsV0Mt4YE1oI73gxyzDyBHe6Bo/edit?usp=drive_link), but it may be out of date. **DO NOT DO STEP 6.** 
 
@@ -59,10 +53,8 @@ First, sign in on the sign-in sheet. Located near the electrical panel.
 
 <img src="https://i.imgur.com/nOo6ehc.png" width=75% height=75%>
 
-***
-
 ## Abrasive setup
-1. Look into the abrasive hopper to see how much material is in it. If you need more, [load the abrasive hopper](#load-the-abrasive). If not, [seal the abrasive hopper](#seal-the-hopper).
+Look into the abrasive hopper to see how much material is in it. If you need more, [load the abrasive hopper](#load-the-abrasive). If not, [seal the abrasive hopper](#seal-the-hopper).
 
 > Note: If the abrasive gets **low** (not even empty), **you will damage the machine.**
 
@@ -90,8 +82,6 @@ Simple. Is it filled almost to the top (leave 3" from the top)? If yes, then you
 2. With the lid centered at the top, turn the air valve back on to pressurize the hopper.
 
 <img src="https://i.imgur.com/yZ9gbn4.png" width=33% height=33%>
-
-***
 
 ## FlowPATH
 
@@ -151,8 +141,6 @@ Now, verify your home by moving the head using the arrow keys to trace the profi
 To set your Z home, locate the Z home piece of metal. This piece's thickness is the gap recommended between the tool head and the material. In LOW JOG MODE, lower your Z axis until it is quite close to the material. Try to slide the Z-setting piece underneath the tool head. It should not fit. Tap `pg up` and continue trying to slide the Z-setting piece underneath the tool head. Once you can, you have located your Z-home. Set the home once again using the exact same procedure as before.
 
 > Note: Do NOT lower the Z axis with the Z-setting piece directly underneath it. This can shove the tool head up in the machine, which can mean the machine's hard stop does not allow you to get low enough to reach the material. To fix it, you have to open the tool head, remove this piece, and mount it in a vice to slide these rings on it back to their proper location. Ask Bob for help because you are not allowed to do this.
-
-
 
 # Cutting
 Put on the required PPE:
